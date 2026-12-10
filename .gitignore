@@ -209,3 +209,6 @@ __marimo__/
 _to_delete/
 build/relating-intelligently/out/
 !docs/downloads/
+!build/relating-intelligently/
+build/relating-intelligently/out/
+build/relating-intelligently/__pycache__/
