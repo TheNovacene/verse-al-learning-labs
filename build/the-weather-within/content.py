@@ -214,6 +214,7 @@ MODULES = [
             "title": "The Siblings and the Animal That Wasn’t Late",
             "text": story("the-animal-that-wasnt-late.txt"),
             "source": source("the-animal-that-wasnt-late.txt"),
+            "image": ("../media/the-weather-within/ruth-at-the-sunken-ark-door.jpg", "Ruth the tortoise at the small door at the back of the sunken ark"),
         },
         "principle": [
             "Everyone assumed Ruth was late. She wasn’t. She was going the other way, at the pace the day actually needed, holding a wheel steady in the mud. There isn’t one right speed for living, and it’s worth asking whose clock you’re measuring yourself against. Healthy systems move in rhythms, not straight lines. Verse-Nerves, the agent version of this course, uses a four-part cycle that you can borrow to notice your own rhythm:",

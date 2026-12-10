@@ -47,6 +47,9 @@ def parable_html(p):
         return (f'<div class="ww-placeholder"><p><strong>Story text to come.</strong> {p["source"]}.</p>'
                 f'<p><em>What happens, in Eve’s words:</em> {p["summary"]}</p></div>')
     body = "".join("<p>[…]</p>" if t == "[...]" else f"<p>{t}</p>" for t in p["text"])
+    if p.get("image"):
+        src, alt = p["image"]
+        body = f'<figure class="ww-fig"><img src="{src}" alt="{alt}" loading="lazy"></figure>' + body
     return f'<div class="ww-story">{body}</div><p class="ww-src">{p["source"]}</p>'
 
 
@@ -136,6 +139,9 @@ def build_html():
     .ww-p {{ margin-top:22px; }}
     .ww-story {{ border-left:3px solid var(--teal); padding:4px 0 4px 18px; font-family:Fraunces,Georgia,serif; }}
     .ww-story p {{ color:var(--ink) !important; margin-bottom:6px !important; }}
+    .ww-fig {{ float:right; width:42%; margin:4px 0 12px 20px; }}
+    .ww-fig img {{ width:100%; border-radius:12px; box-shadow:var(--shadow); display:block; }}
+    @media (max-width:640px) {{ .ww-fig {{ float:none; width:100%; margin:0 0 12px; }} }}
     .ww-src {{ font-size:0.82rem !important; font-style:italic; }}
     .ww-placeholder {{ background:#fdf3d7; border:1px dashed #ecd592; border-radius:10px; padding:14px 18px; }}
     .ww-placeholder p {{ color:#7a5d08 !important; font-size:0.93rem; }}
