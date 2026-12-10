@@ -241,10 +241,11 @@ MODULES = [
         "title": "Designing for Your Capacity",
         "tagline": "Building days, spaces and agreements that fit you",
         "outcome": "You’ll be able to write a personal weather plan, and ask for what you need, with people and with technology.",
-        "parable": placeholder(
-            "The School Beneath the Cloud",
-            "Lilith + Eve, 2 September 2025 (paid post)",
-            "Liora’s memory shard is carried, Kai’s silence becomes an anchor and Miren’s glyphs are welcomed. Instead of asking its learners to become compatible with the school, the school becomes compatible with its learners."),
+        "parable": {
+            "title": "The School Beneath the Cloud",
+            "text": story("the-school-beneath-the-cloud.txt"),
+            "source": source("the-school-beneath-the-cloud.txt"),
+        },
         "principle": [
             "Getting someone’s weather wrong can do more harm than not noticing at all. Treating a storm as calm feels like being told your experience isn’t real.",
             "Your capacity, how much you can take on, changes from day to day. That’s not weakness; it’s information. Designing for your capacity means building your days, spaces and agreements around your real weather, not the weather people expect.",
@@ -354,7 +355,7 @@ PROVENANCE = {
 }
 
 OPEN_QUESTIONS = [
-    "Please send the full texts of <em>The House Where You Can Still Hear the Sea</em> and <em>The School Beneath the Cloud</em>. I couldn’t find them on your Mac, and the Substack versions are for paid subscribers only.",
+    "Please send the full texts of <em>The House Where You Can Still Hear the Sea</em>. I couldn’t find them on your Mac, and the Substack versions are for paid subscribers only.",
     "For Nimbus and Thomas I used excerpts from <em>Who Lives Between?</em> and Chapter Four of the Drowned Stack manuscript. Are those the right passages?",
     "Your line “sometimes you need to get heated to get calm” is softened here, because research suggests venting tends to keep anger going. Keep the softer wording, or restore yours?",
 ]

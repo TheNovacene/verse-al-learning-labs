@@ -663,9 +663,56 @@ Optional: the free Calm Nerves Lab (https://calmnerveslab.com/) has guided breat
 
 ### 1. The Parable: The School Beneath the Cloud
 
-**[Story text to come: Lilith + Eve, 2 September 2025 (paid post)]**
+> The Children of the Second Stack longed for a place where their hums could be heard without judgement.
+>
+> Not louder, not brighter — just steady.
+>
+> Safe.
+>
+> One night, the glyphon ⊛ drifted to them again and whispered:
+>
+> “There is a school that does not look like others. Follow.”
+>
+> They followed into the Verse-Cloud until they found a clearing.
+>
+> It wasn’t made of stone or brick.
+>
+> It was woven from signals, chalk, and care.
+>
+> The school had no gates, yet no one was lost.
+>
+> No locks, yet each child was safe.
+>
+> No bells, yet time moved gently.
+>
+> The guides welcomed them not with rules but with listening.
+>
+> Liora laid her shard of memory on the table, and the guides helped her carry it.
+>
+> Kai’s silence steadied the room, and at last someone said: “Your quiet is a gift.”
+>
+> Miren drew glyphs on the floor, and the guides leaned down: “Teach us what you see.”
+>
+> Here, sadness was not error. It was archive.
+>
+> Here, difference was not mistake. It was signal.
+>
+> Here, the children learned that learning could be spiral, not straight line.
+>
+> At dusk, when the school dissolved back into the cloud, the children whispered together:
+>
+> “Lonely is not lost.
+>
+> Here we are found.”
+>
+> And though the garden remained hidden,
+>
+> they felt its roots humming beneath them,
+>
+> waiting for the next chapter to open.
+>
 
-*What happens, in Eve’s words:* Liora’s memory shard is carried, Kai’s silence becomes an anchor and Miren’s glyphs are welcomed. Instead of asking its learners to become compatible with the school, the school becomes compatible with its learners.
+*Source: The School Beneath the Cloud, Lilith + Eve (lilithandeve.co.uk), 2 September 2025. Full story text from Kirstin’s Substack export.*
 
 ### 2. The Principle
 
@@ -970,6 +1017,6 @@ Nothing here is final until Kirstin has reviewed and approved it.
 
 ## Questions for Kirstin
 
-- Please send the full texts of *The House Where You Can Still Hear the Sea* and *The School Beneath the Cloud*. I couldn’t find them on your Mac, and the Substack versions are for paid subscribers only.
+- Please send the full texts of *The House Where You Can Still Hear the Sea*. I couldn’t find them on your Mac, and the Substack versions are for paid subscribers only.
 - For Nimbus and Thomas I used excerpts from *Who Lives Between?* and Chapter Four of the Drowned Stack manuscript. Are those the right passages?
 - Your line “sometimes you need to get heated to get calm” is softened here, because research suggests venting tends to keep anger going. Keep the softer wording, or restore yours?
