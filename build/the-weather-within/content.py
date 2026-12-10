@@ -115,6 +115,7 @@ MODULES = [
             "title": "Nimbus",
             "text": story("nimbus.txt"),
             "source": source("nimbus.txt"),
+            "image": ("../media/the-weather-within/nimbus-weather-hair.jpg", "Nimbus with eyes closed, hair rising into clouds, rain and sun"),
         },
         "principle": [
             "Your weather shows up in three places: your <strong>body</strong> (tight shoulders, a fast heart, tiredness), your <strong>feelings</strong> (worried, flat, excited, cross) and your <strong>thinking</strong> (racing, foggy, stuck, sharp). Reading your weather means noticing these signals <em>before</em> you decide what they mean. A racing heart might be fear, or excitement, or too much coffee.",
@@ -175,10 +176,12 @@ MODULES = [
             "title": "The Door That Knocked Back",
             "text": story("the-door-that-knocked-back.txt"),
             "source": source("the-door-that-knocked-back.txt"),
+            "image": ("../media/the-weather-within/keeper-of-almosts.jpg", "The Keeper of Almosts standing on a coat full of pockets by the sea, holding a key"),
         },
         "companion": {
             "title": "Colin Inspects the Moon",
             "label": "A companion parable, guest-written for this course",
+            "image": ("../media/the-weather-within/colin-and-the-biscuit.jpg", "Colin the pigeon in a flat cap and waistcoat, with a biscuit"),
             "text": [
                 "Colin the pigeon is the house’s Inspector of the Moon. Every night he checks it is still there. Tonight he checks, and comes back. Then he checks again.",
                 "Then he asks Bracken: “Is it still there?” “Yes.” He asks Nimbus. “Yes.” He asks the radio, which tells him about the weather in Norway. He feels better for a minute. Then he goes to check again.",
@@ -357,7 +360,6 @@ PROVENANCE = {
 }
 
 OPEN_QUESTIONS = [
-    "Nimbus is ‘she’ in <em>Who Lives Between?</em> and ‘he’ in The House Where You Can Still Hear the Sea. Which should the course use?",
     "For Nimbus and Thomas I used excerpts from <em>Who Lives Between?</em> and Chapter Four of the Drowned Stack manuscript. Are those the right passages?",
     "Your line “sometimes you need to get heated to get calm” is softened here, because research suggests venting tends to keep anger going. Keep the softer wording, or restore yours?",
 ]

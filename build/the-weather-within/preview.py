@@ -59,7 +59,7 @@ def module_html(m):
     comp = ""
     if m.get("companion"):
         c = m["companion"]
-        comp = f'<section class="ww-p"><h3><span>+</span> {c["title"]}</h3><p class="ww-src">{c["label"]}</p><div class="ww-story">{"".join(f"<p>{t}</p>" for t in c["text"])}</div></section>'
+        comp = f'<section class="ww-p"><h3><span>+</span> {c["title"]}</h3><p class="ww-src">{c["label"]}</p><div class="ww-story">{(f'<figure class="ww-fig"><img src="{c["image"][0]}" alt="{c["image"][1]}" loading="lazy"></figure>' if c.get("image") else "")}{"".join(f"<p>{t}</p>" for t in c["text"])}</div></section>'
     steps = "".join(f"<li>{s}</li>" for s in m["practice"]["steps"])
     return f'''
       <article class="ww-module" id="module-{m["n"]}">

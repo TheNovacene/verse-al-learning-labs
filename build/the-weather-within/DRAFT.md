@@ -1032,6 +1032,5 @@ Nothing here is final until Kirstin has reviewed and approved it.
 
 ## Questions for Kirstin
 
-- Nimbus is ‘she’ in *Who Lives Between?* and ‘he’ in The House Where You Can Still Hear the Sea. Which should the course use?
 - For Nimbus and Thomas I used excerpts from *Who Lives Between?* and Chapter Four of the Drowned Stack manuscript. Are those the right passages?
 - Your line “sometimes you need to get heated to get calm” is softened here, because research suggests venting tends to keep anger going. Keep the softer wording, or restore yours?
