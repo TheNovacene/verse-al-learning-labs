@@ -1,0 +1,330 @@
+<!DOCTYPE html><html lang="en-GB"><head><meta charset="utf-8"><title>The Weather Within · Educator Guide</title><style>@font-face { font-family: "Inter"; src: url("file:///Users/kirstinstevens/Documents/GitHub/verse-al-learning-labs-weather/docs/fonts/inter-var.woff2") format("woff2-variations"); font-weight: 100 900; font-style: normal; }
+@font-face { font-family: "Inter"; src: url("file:///Users/kirstinstevens/Documents/GitHub/verse-al-learning-labs-weather/docs/fonts/inter-var-italic.woff2") format("woff2-variations"); font-weight: 100 900; font-style: italic; }
+@font-face { font-family: "Fraunces"; src: url("file:///Users/kirstinstevens/Documents/GitHub/verse-al-learning-labs-weather/docs/fonts/fraunces-var.woff2") format("woff2-variations"); font-weight: 100 900; font-style: normal; }
+@font-face { font-family: "Fraunces"; src: url("file:///Users/kirstinstevens/Documents/GitHub/verse-al-learning-labs-weather/docs/fonts/fraunces-var-italic.woff2") format("woff2-variations"); font-weight: 100 900; font-style: italic; }
+
+:root {
+  --ink: #1d1a2e; --ink-soft: #4a4660; --paper: #faf8f3; --line: #e7e2d7;
+  --teal: #1f8a70; --teal-soft: #e2f3ee; --terra: #c8502e; --terra-soft: #f9e9e3;
+  --cream: #f3efe4;
+}
+
+@page {
+  size: A4; margin: 18mm 18mm 20mm;
+  @bottom-left { content: "The Weather Within"; font: 500 8pt "Inter", sans-serif; color: #8b8799; }
+  @bottom-right { content: counter(page); font: 600 8pt "Inter", sans-serif; color: #8b8799; }
+}
+@page :first { margin: 0; @bottom-left { content: none; } @bottom-right { content: none; } }
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { font: 10.5pt/1.6 "Inter", sans-serif; color: var(--ink); background: #fff; }
+em { font-style: italic; }
+h1, h2, h3, h4 { font-family: "Fraunces", Georgia, serif; font-weight: 600; line-height: 1.2; letter-spacing: -0.005em; }
+h3 { font-size: 12.5pt; margin: 6mm 0 2.5mm; }
+h4 { font-size: 11pt; margin-bottom: 1.5mm; }
+p { margin-bottom: 2.6mm; }
+ul, ol { margin: 0 0 3mm 5mm; }
+li { margin-bottom: 1.4mm; padding-left: 1mm; }
+ul li::marker { color: var(--teal); }
+.small { font-size: 9pt; color: var(--ink-soft); }
+.lead { font-size: 12pt; color: var(--ink-soft); }
+
+.page { break-before: page; }
+.sec { font-size: 22pt; margin-bottom: 5mm; padding-bottom: 3mm; border-bottom: 1.2pt solid var(--teal); }
+
+/* ---- cover ---- */
+.cover { width: 210mm; height: 297mm; background: var(--paper); position: relative; padding: 20mm 20mm; display: flex; flex-direction: column; overflow: hidden; }
+.cover-top { display: flex; align-items: center; gap: 3mm; font-size: 9pt; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-soft); }
+.cover-mark { width: 11mm; height: 11mm; color: var(--ink); --paper: #faf8f3; }
+.cover-mid { margin-top: 34mm; }
+.c-series { font-size: 9.5pt; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--teal); margin-bottom: 5mm; }
+.cover h1 { font-size: 44pt; line-height: 1.02; max-width: 13ch; }
+.c-sub { font-family: "Fraunces", serif; font-style: italic; font-size: 15pt; color: var(--ink-soft); margin-top: 5mm; max-width: 26ch; }
+.c-label { display: inline-block; margin-top: 10mm; padding: 2.2mm 5mm; border-radius: 99px; background: var(--ink); color: #fff; font-weight: 700; font-size: 10pt; letter-spacing: .08em; text-transform: uppercase; }
+.cover-art { position: absolute; right: -14mm; bottom: 46mm; width: 140mm; }
+.cover-foot { margin-top: auto; max-width: 92mm; font-size: 10pt; color: var(--ink-soft); }
+.cover-foot .fine { font-size: 8pt; margin-top: 3mm; }
+.owner { display: block; border-bottom: 1pt solid var(--ink-soft); height: 10mm; margin-top: 2mm; width: 80mm; }
+
+/* the space between */
+.between { width: 100%; height: auto; }
+.between .c-you { fill: var(--teal); fill-opacity: .16; stroke: var(--teal); stroke-width: 2; }
+.between .c-other { fill: var(--terra); fill-opacity: .14; stroke: var(--terra); stroke-width: 2; }
+.between .lbl { font: 600 15px "Inter", sans-serif; fill: var(--ink); text-anchor: middle; }
+.between .lbl.sm { font-size: 11px; font-weight: 500; fill: var(--ink-soft); }
+.between .lbl.mid { font-family: "Fraunces", serif; font-style: italic; font-size: 15px; }
+
+/* ---- contents ---- */
+.contents { list-style: none; margin: 0; }
+.contents li { display: flex; gap: 6mm; padding: 2.6mm 0; border-bottom: .6pt solid var(--line); margin: 0; }
+.contents .cn { width: 42mm; font-weight: 700; color: var(--teal); flex: none; }
+.contents .ct { font-family: "Fraunces", serif; font-size: 12pt; }
+
+/* ---- boxes ---- */
+.cols2 { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; margin: 4mm 0; }
+.box { border: .7pt solid var(--line); border-radius: 3mm; padding: 4mm 5mm 2mm; break-inside: avoid; margin-bottom: 4mm; }
+.cols2 .box { margin-bottom: 0; }
+.box h3 { margin-top: 0; font-size: 11.5pt; }
+.box.soft { background: var(--cream); border-color: var(--cream); }
+.box .who, .who { font-size: 8pt; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--teal); margin-bottom: 1mm; }
+.keyidea { background: var(--teal-soft); border-left: 2.5pt solid var(--teal); padding: 4mm 5mm; border-radius: 0 3mm 3mm 0; font-size: 11pt; margin-bottom: 3mm; }
+
+/* ---- tables ---- */
+table { width: 100%; border-collapse: collapse; margin: 2mm 0 4mm; font-size: 9.6pt; break-inside: avoid; }
+th { text-align: left; font-size: 8pt; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-soft); border-bottom: 1pt solid var(--ink); padding: 2mm 3mm; }
+td { padding: 2.2mm 3mm; border-bottom: .6pt solid var(--line); vertical-align: top; }
+td:first-child { font-weight: 700; }
+table.glance td:first-child { width: 10mm; }
+table.glance .n { display: inline-grid; place-items: center; width: 7mm; height: 7mm; border-radius: 50%; background: var(--teal); color: #fff; font-size: 9pt; }
+table.glance td:nth-child(2) { width: 58mm; font-family: "Fraunces", serif; }
+
+blockquote { font-family: "Fraunces", serif; font-style: italic; font-size: 12.5pt; line-height: 1.5; border-left: 2.5pt solid var(--terra); padding: 1mm 0 1mm 5mm; margin: 2mm 0 3mm; color: var(--ink); break-inside: avoid; }
+blockquote cite { display: block; font: normal 600 8.5pt "Inter", sans-serif; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-soft); margin-top: 2mm; }
+blockquote.script { font-size: 11.5pt; background: var(--paper); border-radius: 0 3mm 3mm 0; padding: 4mm 6mm; }
+
+/* ---- module opener ---- */
+.m-open { background: var(--paper); border-radius: 4mm; padding: 7mm 8mm 6mm; margin-bottom: 6mm; position: relative; overflow: hidden; }
+.m-open::after { content: ""; position: absolute; right: -16mm; top: -16mm; width: 52mm; height: 52mm; border-radius: 50%; background: var(--teal); opacity: .1; }
+.m-k { font-size: 8.5pt; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--teal); margin-bottom: 2mm; }
+.m-open h2, .charter h2 { font-size: 24pt; line-height: 1.1; max-width: 20ch; }
+.m-tag { font-family: "Fraunces", serif; font-style: italic; color: var(--ink-soft); font-size: 12pt; margin-top: 1.5mm; }
+.m-big { margin-top: 4mm; font-size: 11pt; font-weight: 600; max-width: 120mm; margin-bottom: 0; }
+
+.both-print, .j-two { display: grid; grid-template-columns: 1fr 1fr; gap: 4mm; margin: 4mm 0; break-inside: avoid; }
+.lp, .la { border-radius: 3mm; padding: 4mm 5mm 2mm; font-size: 9.8pt; }
+.lp { background: var(--teal-soft); } .lp h4 { color: var(--teal); }
+.la { background: var(--terra-soft); } .la h4 { color: var(--terra); }
+
+.flow { list-style: none; margin: 0 0 4mm; counter-reset: f; }
+.flow li { display: grid; grid-template-columns: 20mm 1fr; gap: 4mm; padding: 2.6mm 0; border-bottom: .6pt solid var(--line); margin: 0; break-inside: avoid; }
+.flow .fl-t { font-weight: 700; font-size: 9pt; color: var(--teal); padding-top: .6mm; }
+.flow p { margin: .6mm 0 0; color: var(--ink-soft); font-size: 9.6pt; }
+.tips li { font-size: 9.6pt; }
+
+.step { border-top: .7pt solid var(--line); padding-top: 3mm; margin-top: 4mm; break-inside: avoid; }
+.step-h { display: flex; justify-content: space-between; align-items: baseline; gap: 4mm; }
+.step-h h3 { margin: 0 0 2mm; }
+.time { flex: none; font-size: 8.5pt; font-weight: 700; color: #fff; background: #17735d; border-radius: 99px; padding: .8mm 3mm; }
+
+/* module visuals (shared names with the web page) */
+.four { display: grid; grid-template-columns: 1fr 1fr; gap: 3mm; margin: 3mm 0 4mm; }
+.four-cell { background: var(--paper); border-radius: 3mm; padding: 3.5mm 4mm 1mm; break-inside: avoid; }
+.four-cell h4 { color: var(--teal); }
+.four-cell p { font-size: 9.4pt; margin-bottom: 1.5mm; }
+.four-cell .eg { color: var(--ink-soft); font-style: italic; }
+.pairs { list-style: none; margin: 3mm 0 4mm; }
+.pairs li { display: flex; justify-content: space-between; gap: 5mm; padding: 2.4mm 0; border-bottom: .6pt solid var(--line); margin: 0; }
+.pairs .q { font-family: "Fraunces", serif; font-style: italic; }
+.pairs .a { font-size: 9pt; color: var(--teal); font-weight: 600; flex: none; max-width: 60mm; text-align: right; }
+.triangle { display: block; width: 78mm; margin: 2mm auto 4mm; }
+.triangle .tri { fill: var(--teal-soft); stroke: var(--teal); stroke-width: 2; }
+.triangle .lbl { font: 600 13px "Inter", sans-serif; fill: var(--ink); text-anchor: middle; }
+.triangle .lbl.mid { font: italic 17px "Fraunces", serif; fill: var(--teal); }
+.symbols { list-style: none; display: flex; flex-wrap: wrap; gap: 2mm; margin: 3mm 0 4mm; }
+.symbols li { margin: 0; padding: 1.2mm 4mm; border: .7pt solid var(--teal); border-radius: 99px; color: var(--teal); font-weight: 600; font-size: 9pt; }
+.pillars { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; margin: 3mm 0 4mm; }
+.pillar { border-top: 2pt solid var(--teal); padding-top: 2.5mm; break-inside: avoid; }
+.pillar .num { font-size: 8pt; font-weight: 700; color: var(--teal); }
+.pillar h4 { font-size: 14pt; margin: .5mm 0 1mm; }
+.pillar p { font-size: 9pt; color: var(--ink-soft); margin-bottom: 1.5mm; }
+.pillar .q { color: var(--ink); font-weight: 600; }
+
+/* glossary + colophon */
+.glossary { display: grid; grid-template-columns: 44mm 1fr; gap: 0; }
+.glossary dt, .glossary dd { padding: 2.2mm 0; border-bottom: .6pt solid var(--line); font-size: 9.8pt; }
+.glossary dt { font-family: "Fraunces", serif; font-weight: 600; }
+.colophon { margin-top: 12mm; padding: 6mm 7mm; background: var(--paper); border-radius: 4mm; font-size: 9pt; color: var(--ink-soft); }
+.col-mark { width: 10mm; height: 10mm; color: var(--ink); margin-bottom: 3mm; --paper: #faf8f3; }
+
+/* journal */
+.j .m-open { margin-bottom: 4mm; }
+.j-box { border: .7pt solid var(--line); border-radius: 3mm; padding: 3.5mm 5mm 4mm; margin-bottom: 4mm; break-inside: avoid; }
+.j-box h3 { margin: 0 0 2mm; font-size: 11pt; }
+.j-box ol { font-size: 9.6pt; }
+.lines { background-image: repeating-linear-gradient(to bottom, transparent 0, transparent 8.4mm, #d9d3c4 8.4mm, #d9d3c4 8.7mm); }
+.l2 { height: 17mm; } .l4 { height: 26mm; } .l6 { height: 26mm; }
+.draw { height: 40mm; }
+.charter .j-box { margin-bottom: 3.5mm; }
+.sign { display: flex; gap: 10mm; margin-top: 8mm; }
+.sign span { flex: 1; border-top: .8pt solid var(--ink-soft); padding-top: 1.5mm; font-size: 8.5pt; color: var(--ink-soft); }
+
+.j-p2 { break-before: page; }
+.l6b { height: 60mm; }
+.j-p2 .draw { height: 150mm; }
+.who-gap { }
+
+.principle { font-family: "Fraunces", serif; font-style: italic; font-size: 16pt; color: #17735d; margin-bottom: 2mm; }
+.charter-list { list-style: none; counter-reset: ch; margin: 4mm 0; display: grid; grid-template-columns: 1fr 1fr; gap: 0 6mm; }
+.charter-list li { counter-increment: ch; position: relative; padding: 2.6mm 0 2.6mm 10mm; border-top: .6pt solid var(--line); margin: 0; break-inside: avoid; }
+.charter-list li::before { content: counter(ch); position: absolute; left: 0; top: 2.6mm; width: 6.5mm; height: 6.5mm; border-radius: 50%; border: .9pt solid var(--teal); color: #17735d; display: grid; place-items: center; font: 700 8.5pt "Fraunces", serif; }
+.charter-list strong { display: block; font-family: "Fraunces", serif; font-size: 10.5pt; line-height: 1.3; }
+.charter-list span { display: block; font-size: 9pt; color: var(--ink-soft); }
+.box.lab { border-color: var(--teal); margin-top: 4mm; }
+.box.lab table { font-size: 9pt; }
+.box.leave { background: var(--terra-soft); border-color: var(--terra-soft); }
+.box.leave .who { color: #a8401f; }
+blockquote.closing { border-left: 0; text-align: center; font-size: 13pt; margin: 8mm 8mm; padding: 0; }
+blockquote.closing p + p { margin-top: 2.5mm; }
+blockquote.closing p:nth-child(n+3) { color: #17735d; }
+.colophon h3 { margin-top: 0; }
+.colophon ol { margin-left: 5mm; }
+.m-k, .c-series, .who, .contents .cn, .flow .fl-t { color: #17735d; }
+.lp h4 { color: #17735d; } .la h4 { color: #a8401f; }
+.between .core { fill: #fff; fill-opacity: .6; stroke-width: 1.5; stroke-dasharray: 4 4; }
+.between .core-you { stroke: var(--teal); }
+.between .core-other { stroke: var(--terra); }
+.between .lbl.xs { font-size: 11px; font-weight: 500; fill: var(--ink-soft); }
+.between .lbl.motto { font-family: "Fraunces", serif; font-style: italic; font-size: 17px; font-weight: 600; fill: var(--ink); }
+.keep { break-inside: avoid; }
+.colophon { font-size: 8.2pt; padding: 5mm 6mm; margin-top: 6mm; }
+.colophon p { margin-bottom: 1.8mm; }
+blockquote.closing { margin: 4mm 6mm 2mm; font-size: 12pt; }
+
+.cover-art { right: 20mm; bottom: 66mm; width: 90mm; }
+.cover-art img { width: 100%; height: 84mm; object-fit: cover; border-radius: 4mm; box-shadow: 0 2mm 8mm rgba(29,26,46,.12); }
+.story { font-family: "Fraunces", Georgia, serif; font-size: 10.6pt; line-height: 1.55; }
+.story p { margin-bottom: 2mm; }
+.story-src { font-size: 8pt; color: var(--ink-soft); font-style: italic; margin-top: 2mm; }
+.fig { float: right; width: 58mm; margin: 0 0 3mm 5mm; }
+.fig img { width: 100%; border-radius: 3mm; }
+.clear { clear: both; }
+.weathers { width: 100%; border-collapse: collapse; font-size: 9pt; margin-bottom: 4mm; }
+.weathers th, .weathers td { text-align: left; padding: 1.8mm 2mm; border-bottom: .6pt solid var(--line); vertical-align: top; }
+.weathers th { font-family: "Fraunces", serif; font-weight: 600; }
+.cycle { display: grid; grid-template-columns: repeat(4, 1fr); gap: 3mm; margin: 2mm 0 4mm; }
+.cycle div { background: var(--teal-soft); border-radius: 3mm; padding: 3mm; font-size: 9pt; }
+.cycle strong { display: block; font-family: "Fraunces", serif; font-size: 11pt; color: #17735d; }
+.protocol { border-left: 1.5mm solid var(--teal); background: var(--teal-soft); padding: 3.5mm 5mm; border-radius: 0 3mm 3mm 0; font-family: "Fraunces", serif; font-size: 11.5pt; break-inside: avoid; margin: 4mm 0; }
+.brand { font-family: "Fraunces", serif; font-weight: 700; letter-spacing: .02em; }
+.circle4 { width: 80mm; height: 80mm; border-radius: 50%; border: 1pt solid var(--ink-soft); margin: 4mm auto; position: relative; }
+.circle4::before { content: ""; position: absolute; left: 50%; top: 0; bottom: 0; border-left: .7pt solid var(--ink-soft); }
+.circle4::after { content: ""; position: absolute; top: 50%; left: 0; right: 0; border-top: .7pt solid var(--ink-soft); }
+.circle4 span { position: absolute; font-size: 8.5pt; font-weight: 600; color: var(--ink-soft); }
+.lines.free { height: 52mm; }
+.lines.mid { height: 34mm; }
+</style></head><body class="guide"><section class="cover">
+  <div class="cover-top"><span class="brand">The Novacene · Learning5D</span></div>
+  <div class="cover-mid">
+    <p class="c-series">Relational Intelligence · Course 2</p>
+    <h1>The Weather Within</h1>
+    <p class="c-sub">Understanding your own capacity in a world that rarely stops asking for more</p>
+    <p class="c-label">Educator Guide</p>
+  </div>
+  <div class="cover-art"><img src="file:///Users/kirstinstevens/Documents/GitHub/verse-al-learning-labs-weather/docs/media/the-weather-within/nimbus-weather-hair.jpg" alt=""></div>
+  <div class="cover-foot"><p>For teachers, parents and anyone leading a group. Aims, language, delivery notes and discussion questions for all five modules.</p><p class="fine">learning5d.com · Free to use under CC BY-NC 4.0</p></div>
+</section><section class="page"><h2 class="sec">Contents</h2><ol class="contents"><li><span class="cn">Welcome</span><span class="ct">What the course is, who it’s for</span></li><li><span class="cn">Creating a safe space</span><span class="ct">Pass, privacy, safeguarding, age</span></li><li><span class="cn">The language of the course</span><span class="ct">Six weathers, three locations, Capacity Literacy</span></li><li><span class="cn">Where the ideas come from</span><span class="ct">Verse-Nerves and the four-part cycle</span></li><li><span class="cn">Module 1</span><span class="ct">Reading Your Weather</span></li><li><span class="cn">Module 2</span><span class="ct">When the World Gets Too Loud</span></li><li><span class="cn">Module 3</span><span class="ct">The Loop</span></li><li><span class="cn">Module 4</span><span class="ct">The Rhythm of Return</span></li><li><span class="cn">Module 5</span><span class="ct">Designing for Your Capacity</span></li><li><span class="cn">The bridge</span><span class="ct">The Next Photograph</span></li><li><span class="cn">Closing words</span><span class="ct">Help, references and licence</span></li></ol></section>
+<section class="page">
+  <h2 class="sec">Welcome</h2>
+  <p>The Weather Within is a five-module course about capacity: how much you, and the people around you, can receive, process, hold and respond to on a given day. It uses the language of weather because weather changes, belongs to nobody, and is never a moral failing.</p><p>Each module follows the same four steps. A <strong>Parable</strong> from the Siblings stories by Kirstin Stevens. A <strong>Principle</strong> in plain language. A <strong>Practice</strong> that needs only paper, a pen and, if learners want, another person. And a <strong>Protocol</strong>: one sentence learners can carry out of the room.</p><p>It is the human companion to VN201 Verse-Nerves, a course for AI agents on learning5d.ai. The comparison between software and people is a teaching metaphor, and the guide says so to learners.</p>
+  <p class="small">The stories in this course come from the house by the tide, home of the Siblings, from <em>The Drowned Stack</em>, <em>Who Lives Between?</em> and the Lilith + Eve stories by Kirstin Stevens. You don’t need to know the books. The Siblings don’t exist to teach lessons; the lessons come out of the lives they lead.</p>
+  <div class="cols2">
+    <div class="box"><h3>Who it’s for</h3><ul><li>Learners aged 11 to adult, including mixed-age groups and families</li><li>PSHE, RSHE, wellbeing and tutor time</li><li>Youth programmes, alternative provision and online classrooms</li><li>Staff CPD on capacity, regulation and inclusive environments</li></ul></div>
+    <div class="box"><h3>What you need</h3><ul><li>Paper and pens, or the free Learner Journal</li><li>A copy of the parable for each module (read aloud, or printed)</li><li>No AI accounts. Every AI activity is optional and uses made-up characters</li><li>Optional: a quiet corner and a way to dim the lights</li></ul></div>
+  </div>
+  <p class="small" style="margin-top:4mm">Each module takes one lesson of 45–60 minutes. Module 4 has the longest story and works well over two shorter sessions.</p>
+  <h3>Two principles that run through everything</h3>
+  <ul><li><strong>Regulation is not obedience.</strong> Learning to steady yourself is for you. It is never about being quiet, compliant or easy for other people to manage.</li><li><strong>The aim is vocabulary, not disclosure.</strong> This course gives you words for your weather. You never have to tell anyone what your weather is, or why.</li></ul>
+</section>
+<section class="page">
+  <h2 class="sec">Creating a safe space</h2>
+  <div class="cols2"><div class="box"><h3>Pass is an ordinary answer</h3><p>Every check-in, share and exercise can be declined without explanation. Say this at the start of every lesson, and model passing yourself.</p></div><div class="box"><h3>Vocabulary, not disclosure</h3><p>The aim is words for weather, not stories about it. Learners can describe a character, a place or a hypothetical instead of themselves.</p></div><div class="box"><h3>Nothing is collected or scored</h3><p>Don’t gather journals, weather plans or check-ins. Don’t build a display, chart or dashboard of anyone’s feelings.</p></div><div class="box"><h3>No weather is required</h3><p>Learners never have to look calm to show they’ve learned something. A stormy learner who can name the storm has done the work.</p></div><div class="box"><h3>Regulation is not obedience</h3><p>Breathing and movement are invitations. Nobody is told to calm down using this course’s language.</p></div><div class="box"><h3>Ask the place before the person</h3><p>When overload happens in your room, look first at what the room could change: noise, light, pace, demands.</p></div></div>
+  <h3>Our privacy promise to learners</h3><ul><li>Check-ins are voluntary and private. Nobody needs to see yours.</li><li>Nothing is scored. There is no right weather.</li><li>No teacher dashboards of feelings, and no automatic reading of anyone’s wellbeing.</li><li>You never have to show calm to prove you’ve learned something.</li></ul>
+  <div class="box leave"><p class="who">Safeguarding</p><p>Some learners will recognise themselves in Storm or Depths more than you expect. If a learner discloses harm, or describes distress that is taking over their days, follow your setting’s safeguarding procedures. This course is educational. It is not therapy, screening or treatment, and it must never be used to assess or label a learner.</p><p>If your weather has been stormy for a long time, or you feel unsafe, please talk to someone you trust. In the UK you can contact Childline on 0800 1111 (under 19), Samaritans on 116 123, or text SHOUT to 85258. In an emergency, call 999.</p></div>
+  <h3>Adapting for age</h3>
+  <div class="box soft"><h3>11 to 13</h3><p>Read the parables aloud and pause often. Keep practices short and concrete. Use the AI activities as teacher-led demonstrations, if at all, and check each tool’s age requirements.</p></div><div class="box soft"><h3>14 to 18</h3><p>Learners can read the parables in pairs. The ideas of relational and environmental weather land well here, especially around group chats, school spaces and apps designed to hold attention.</p></div><div class="box soft"><h3>Adults and staff</h3><p>Run each practice on the organisation as well as the individual: what weather is our team in, and what are we asking of people because of it?</p></div>
+</section>
+<section class="page">
+  <h2 class="sec">The language of the course</h2>
+  <p>Imagine a lake. The water is always there, but the weather over it changes. These are six kinds of weather you might find. Moving between them is normal. None of them is a type of person, none of them is a score, and none of them is the ‘right’ one. Storms can carry useful information. Mist can be the start of something new.</p>
+  <table class="weathers"><thead><tr><th>Weather</th><th></th><th>What it can feel like</th><th>What to watch for</th></tr></thead><tbody><tr><th>Shoreline</th><td><em>Grounded</em></td><td>Things feel steady and clear. You know where you are and what comes next.</td><td>Easy to stop noticing when something starts to change.</td></tr><tr><th>Channels</th><td><em>Layered</em></td><td>Busy and complicated, but you can follow it. Lists, plans, lots to hold.</td><td>Mistaking your plan for what’s really happening.</td></tr><tr><th>Confluence</th><td><em>Emergent</em></td><td>Something new is forming. Curious, alive, not sure yet where it’s going.</td><td>Rushing to call it finished before it is.</td></tr><tr><th>Storm</th><td><em>Fractured</em></td><td>Too much, too fast. Hard to think. Panic, or numbness, or both.</td><td>Being told to act as if it’s calm. What helps first is safety, not solutions.</td></tr><tr><th>Mist</th><td><em>Liminal</em></td><td>In between. The old way doesn’t fit and the new one isn’t clear yet.</td><td>Thinking you’re broken when you’re actually changing.</td></tr><tr><th>Depths</th><td><em>Obscured</em></td><td>Calm on the surface, but something heavy underneath that’s hard to say.</td><td>Being pushed to talk before you’re ready. Nobody should force this.</td></tr></tbody></table>
+  <h3>Three locations of weather</h3><ul><li><strong>My weather:</strong> What is happening within me?</li><li><strong>Relational weather:</strong> What is happening between us?</li><li><strong>Environmental weather:</strong> What is happening around us?</li></ul><p class="small">You can feel steady in yourself and still be overwhelmed in a particular room or relationship. And someone can walk into a room carrying weather that has nothing to do with anyone in it. Sensitivity is not omniscience: noticing someone else’s weather doesn’t mean you know its cause, what it means, or what they need.</p>
+  <div class="box soft"><h3>Capacity Literacy</h3><p>Recognising the limits of what you, and other people, can receive, process, hold and respond to, without treating those limits as moral failures.</p></div>
+</section>
+<section class="page">
+  <h2 class="sec">Where the ideas come from</h2>
+  <p>The five questions below are translated from the five parts of Verse-Nerves, open-source software that helps AI systems notice overload. Learners don’t need to know the technical names; they are here for teachers who want to connect the two courses.</p>
+  <table class="weathers"><tbody><tr><th>✯ Room to create</th><td>Do I have room to make something, or am I trying to do too much?</td><td class="small">FORGE</td></tr><tr><th>⊛ What I’m carrying</th><td>What am I bringing with me into this moment?</td><td class="small">ETHOS</td></tr><tr><th>∾ How much I can take in</th><td>How much information can I comfortably receive right now?</td><td class="small">AETHER</td></tr><tr><th>⟁ What needs a boundary</th><td>What needs a limit, or a door closing, right now?</td><td class="small">SIC-X+</td></tr><tr><th>⧈ What I might be missing</th><td>What might I be missing, or repeating?</td><td class="small">SHADOW</td></tr></tbody></table>
+  <h3>The four-part cycle</h3><div class="cycle"><div><strong>Receive</strong>Let something in: a sound, a feeling, a message, an idea.</div><div><strong>Resonate</strong>Notice what it does in you. Where do you feel it?</div><div><strong>Release</strong>Let it move: say it, write it, draw it, move it, breathe it out.</div><div><strong>Rest</strong>Stop on purpose. Nothing to take in, nothing to produce.</div></div><p class="small">This cycle comes from Verse-Nerves, software that helps AI systems avoid overload. For people it is a reflective framework, a way of noticing your own rhythm. It is not a clinically tested treatment.</p>
+  <div class="box soft"><p>A note on the science. This course borrows ideas from Verse-Nerves, a piece of software that helps AI systems notice when they are overloaded or stuck, and pause. The comparison with human feelings is a teaching metaphor. Software doesn’t have a nervous system, and nothing in Verse-Nerves can measure a person’s mental health. The weather words in this course are a way of talking, not a diagnosis.</p></div>
+</section>
+<section class="page module-page">
+  <header class="m-open"><p class="m-k">Module 1 · Educator Guide</p><h2>Reading Your Weather</h2><p class="m-tag">My weather, our weather, and the weather around us</p></header>
+  <div class="box"><h3>By the end</h3><p>You’ll be able to describe your weather in a few words, tell the difference between your weather, relational weather and environmental weather, and notice another person’s weather without assuming you know what it means.</p><p class="small">Time: 45–60 minutes. Parable: <em>Nimbus</em>.</p></div>
+  <h3>The Principle</h3><p>Your weather shows up in three places: your <strong>body</strong> (tight shoulders, a fast heart, tiredness), your <strong>feelings</strong> (worried, flat, excited, cross) and your <strong>thinking</strong> (racing, foggy, stuck, sharp). Reading your weather means noticing these signals <em>before</em> you decide what they mean. A racing heart might be fear, or excitement, or too much coffee.</p><ul><li><strong>My weather:</strong> What is happening within me?</li><li><strong>Relational weather:</strong> What is happening between us?</li><li><strong>Environmental weather:</strong> What is happening around us?</li></ul><p class="small">You can feel steady in yourself and still be overwhelmed in a particular room or relationship. And someone can walk into a room carrying weather that has nothing to do with anyone in it. Sensitivity is not omniscience: noticing someone else’s weather doesn’t mean you know its cause, what it means, or what they need.</p><p>Nimbus feels other people’s weather before anyone speaks. Part of her story is learning that sensing a storm doesn’t mean she caused it, and feeling someone’s weather doesn’t mean she has to carry it.</p><div class="box soft"><h3>Capacity Literacy</h3><p>Recognising the limits of what you, and other people, can receive, process, hold and respond to, without treating those limits as moral failures.</p></div><p>You have authority over how you describe your own experience. Understanding it can take time, and sometimes support from other people. Both are true.</p>
+  <h3>The Practice · Three-place check-in</h3><ol><li>Draw three columns on a page: <em>Body</em>, <em>Feelings</em>, <em>Thinking</em>. Spend one minute on each. Write whatever you notice, even “nothing much”.</li><li>Now draw three circles: <em>Me</em>, <em>Between us</em>, <em>Around me</em>. Which circle is most of today’s weather coming from?</li><li>Look at the six lake weathers. Which is closest? It’s fine if it’s two, or none.</li><li>With a partner (optional): swap one word each, if you want to. Just listen. Don’t fix, and don’t ask why.</li></ol>
+  <p class="small"><strong>With AI (optional):</strong> Optional: invent a character and describe their day to an AI, for example “Sam’s bus was late, the classroom was noisy, and a friend didn’t reply.” Ask which of the three locations of weather Sam might be dealing with. Then decide whether you agree. Use a made-up person, not yourself: an AI doesn’t need your private weather to help you practise.</p>
+  <div class="protocol">When someone asks how I am, I can give a real answer, a short one, or none. When I notice someone else’s weather, I can ask rather than assume, and I can respect their choice not to explain.</div>
+  <div class="cols2">
+    <div class="box"><h3>Delivery notes</h3><p>Model it first with your own weather, honestly and briefly. Never ask learners to share their check-in with the group; offer it, and make ‘pass’ an easy, ordinary answer. The aim is vocabulary, not disclosure. Notice that Nimbus’s gift is also her burden: highly sensitive learners often carry a room’s weather as if it were theirs.</p></div>
+    <div class="box soft"><h3>Questions for discussion</h3><ul><li>Can you feel a room’s weather without knowing why it’s there?</li><li>What’s the difference between noticing someone’s weather and deciding what it means?</li><li>Is it possible to be steady in yourself and still overwhelmed in a particular place?</li></ul></div>
+  </div>
+</section>
+<section class="page module-page">
+  <header class="m-open"><p class="m-k">Module 2 · Educator Guide</p><h2>When the World Gets Too Loud</h2><p class="m-tag">Overload, attention, and places that make room for us</p></header>
+  <div class="box"><h3>By the end</h3><p>You’ll be able to spot the early signs of overload, name what in your surroundings is adding to it, and imagine how a place could change to make room for you.</p><p class="small">Time: 45–60 minutes. Parable: <em>The House Where You Can Still Hear the Sea</em>.</p></div>
+  <h3>The Principle</h3><p>Your brain can only take in so much at once. When signals arrive faster than you can make sense of them, you tip into <strong>overload</strong>: the Storm.</p><p>Overload isn’t a personal failing. It’s often the <em>environmental weather</em>: noise, light, crowds, screens, other people’s urgency. Sometimes the place needs to change, not you. A good house, a good classroom, a good app makes room for the people in it.</p><p>Many apps are designed to keep you there. Endless feeds, streaks and pings aren’t neutral. Noticing that is part of reading your weather.</p>
+  <h3>The Practice · Signal audit</h3><ol><li>Draw a circle with you in the middle. Around it, write everything asking for your attention right now: people, screens, sounds, tasks.</li><li>Mark each one: <strong>+</strong> (gives me energy), <strong>−</strong> (drains me), <strong>~</strong> (depends).</li><li>Choose one ‘−’ you could turn down, pause or put a boundary round today.</li><li>Now imagine the house from the story. What is one thing a place you spend time in could do to make room for you?</li><li>With a partner (optional): compare circles. Are your drains the same, or different?</li></ol>
+  <p class="small"><strong>With AI (optional):</strong> Optional: ask an AI for “five ways to reduce digital overload”. Then ask yourself which would actually work for <em>you</em>. A general answer isn’t a plan for your life.</p>
+  <div class="protocol">When my world gets too loud, I can turn one thing down before I try to push through, and I can ask the place to change, not only myself.</div>
+  <div class="cols2">
+    <div class="box"><h3>Delivery notes</h3><p>Some learners will find noise, light and crowds physically painful, and may already have strategies that look unusual (headphones, leaving the room). Treat these as competence, not defiance. If overload is happening in your room, ask what in the room could change before asking the learner to.</p></div>
+    <div class="box soft"><h3>Questions for discussion</h3><ul><li>Lilith leaves the lamp above the stove on for whoever turns up at three in the morning. What would that look like in a school?</li><li>Hush lets a silence go all the way to its end. Why is that hard to do?</li><li>Which of your drains are designed to drain you?</li></ul></div>
+  </div>
+</section>
+<section class="page module-page">
+  <header class="m-open"><p class="m-k">Module 3 · Educator Guide</p><h2>The Loop</h2><p class="m-tag">When thinking stops helping</p></header>
+  <div class="box"><h3>By the end</h3><p>You’ll be able to notice when going over something is no longer bringing new understanding, and try one way of stepping out.</p><p class="small">Time: 45–60 minutes. Parable: <em>The Door That Knocked Back</em> with <em>Colin Inspects the Moon</em>.</p></div>
+  <h3>The Principle</h3><p>Thomas couldn’t bear unfinished things. He tried to live every possible life, and nearly disappeared. The mermaid’s answer was that water <em>carries without holding</em>: some things only need to be carried for a while, and some need to be allowed to end.</p><p>A <strong>loop</strong> is when you go round and round the same thought, worry or question, and each lap makes things heavier, not clearer. Loops can happen alone (rumination), with people (asking for the same reassurance again and again) and with AI, which will answer as many times as you ask.</p><p>There’s no magic number of times that makes something a loop. The question is: <em>is going over this again bringing me new understanding, or is it making me more distressed?</em> If it’s the second, the kindest next step is often to do something else, without the answer.</p>
+  <h3>The Practice · New understanding, or more distress?</h3><ol><li>Write down a worry or question you’ve gone over a lot this week.</li><li>Draw two columns: <em>What I understand now that I didn’t before</em> and <em>How I feel each time I go back to it</em>. Fill in what you can.</li><li>If the first column has stopped growing and the second is getting heavier, choose one way out: write it down and close the notebook; do something with your hands or body for a while; tell one person once, then change the subject; or decide when you’ll come back to it (“tomorrow after school”).</li><li>With a partner (optional): agree a kind phrase you can use with each other, like “Shall we have a biscuit anyway?”</li></ol>
+  <p class="small"><strong>With AI (optional):</strong> Optional: if you notice you’re asking an AI the same thing again and again, try typing “I think I’m going round in circles. Please don’t reassure me again. Suggest one thing I could do away from the screen.” Notice what changes.</p>
+  <div class="protocol">If going over something again isn’t bringing new understanding and I’m feeling worse, I can step out of the loop and do something else, even without an answer.</div>
+  <div class="cols2">
+    <div class="box"><h3>Delivery notes</h3><p>Repeated checking and reassurance-seeking can be part of anxiety or OCD. This module is not treatment, and learners should never be told to stop seeking help. Avoid giving learners tokens, counts or rituals to ‘prove’ they have checked, as these can become part of a checking cycle. If a learner describes loops that are taking over their day, follow your setting’s procedures and signpost to the people who can help.</p></div>
+    <div class="box soft"><h3>Questions for discussion</h3><ul><li>Why might the radio’s weather in Norway help Colin for only a minute?</li><li>Why do AI tools make loops easier to fall into?</li><li>What’s the difference between giving up and stepping out?</li></ul></div>
+  </div>
+</section>
+<section class="page module-page">
+  <header class="m-open"><p class="m-k">Module 4 · Educator Guide</p><h2>The Rhythm of Return</h2><p class="m-tag">Pace, breath, movement, and different kinds of rest</p></header>
+  <div class="box"><h3>By the end</h3><p>You’ll be able to use the Receive, Resonate, Release, Rest cycle as a reflective tool, and know which kinds of rest work for you.</p><p class="small">Time: 60 minutes, or two shorter lessons. Parable: <em>The Siblings and the Animal That Wasn’t Late</em>.</p></div>
+  <h3>The Principle</h3><p>Everyone assumed Ruth was late. She wasn’t. She was going the other way, at the pace the day actually needed, holding a wheel steady in the mud. There isn’t one right speed for living, and it’s worth asking whose clock you’re measuring yourself against. Healthy systems move in rhythms, not straight lines. Verse-Nerves, the agent version of this course, uses a four-part cycle that you can borrow to notice your own rhythm:</p><div class="cycle"><div><strong>Receive</strong>Let something in: a sound, a feeling, a message, an idea.</div><div><strong>Resonate</strong>Notice what it does in you. Where do you feel it?</div><div><strong>Release</strong>Let it move: say it, write it, draw it, move it, breathe it out.</div><div><strong>Rest</strong>Stop on purpose. Nothing to take in, nothing to produce.</div></div><p class="small">This cycle comes from Verse-Nerves, software that helps AI systems avoid overload. For people it is a reflective framework, a way of noticing your own rhythm. It is not a clinically tested treatment.</p><p>Rest isn’t just sleep. There’s <strong>body rest</strong> (lying down, stretching), <strong>sensory rest</strong> (quiet, dim light, no screens), <strong>social rest</strong> (time alone, or with someone easy), <strong>creative rest</strong> (doing something just for the joy of it) and <strong>thinking rest</strong> (letting your mind wander).</p><p>Not every feeling needs calming straight away. Anger can be telling you something true. Grief can need space more than fixing. Stillness isn’t comfortable for everyone. Moving your body can help you feel better in lots of ways, but research suggests that venting anger by shouting or hitting things tends to keep it going; slower activities that bring your energy down usually help more.</p>
+  <h3>The Practice · Your four-part day</h3><ol><li>Draw a circle split into four: Receive, Resonate, Release, Rest.</li><li>In each part, write one thing you already do. (Receive: reading a message. Resonate: noticing your stomach drop. Release: telling a friend. Rest: a bath.)</li><li>Which part of your circle is biggest? Which is smallest, or missing?</li><li>Choose one small thing to add to the smallest part this week.</li><li>With a partner (optional): try one minute of slow, comfortable breathing together, breathing out a little longer than you breathe in. Then talk about what you noticed. If focusing on your breath doesn’t feel good, press your palms together or look for five blue things instead.</li></ol>
+  <p class="small"><strong>With AI (optional):</strong> Optional: the free <a href="https://calmnerveslab.com/">Calm Nerves Lab</a> has guided breathing patterns. Start with the slow, gentle ones. Older teenagers and adults can also explore its energising patterns, such as Breath of Fire, if they want to. If any pattern makes you dizzy or uncomfortable, stop and breathe normally; you know your body best.</p>
+  <div class="protocol">After I take something big in, I give myself time to feel it, let it move and rest, at my own pace, before I take in the next thing.</div>
+  <div class="cols2">
+    <div class="box"><h3>Delivery notes</h3><p>Offer breathing and movement as invitations, never instructions. Use slow, comfortable breathing as the default with groups and younger learners. Fast breathing exercises such as Breath of Fire are not suitable as a general classroom activity; they can be offered to older learners as a personal choice, and anyone who feels dizzy or has a relevant health condition should not do them. Nobody should be required to perform a regulation exercise.</p></div>
+    <div class="box soft"><h3>Questions for discussion</h3><ul><li>“She was very brave while she cried.” What does Ruth mean?</li><li>Mara came back for bread she knew she’d lost. Why do people do that?</li><li>Which kind of rest do you get least of?</li></ul></div>
+  </div>
+</section>
+<section class="page module-page">
+  <header class="m-open"><p class="m-k">Module 5 · Educator Guide</p><h2>Designing for Your Capacity</h2><p class="m-tag">Building days, spaces and agreements that fit you</p></header>
+  <div class="box"><h3>By the end</h3><p>You’ll be able to write a personal weather plan, and ask for what you need, with people and with technology.</p><p class="small">Time: 45–60 minutes. Parable: <em>The School Beneath the Cloud</em>.</p></div>
+  <h3>The Principle</h3><p>Getting someone’s weather wrong can do more harm than not noticing at all. Treating a storm as calm feels like being told your experience isn’t real.</p><p>Your capacity, how much you can take on, changes from day to day. That’s not weakness; it’s information. Designing for your capacity means building your days, spaces and agreements around your real weather, not the weather people expect.</p><p>This works for groups too. A family, a class or a team can ask: what weather are we in? A school can ask it of itself before it asks it of a child.</p>
+  <h3>The Practice · My weather plan</h3><ol><li>Choose three weathers you know well. They can be from the lake, or your own words.</li><li>For each, write: what it feels like for me; what helps; what doesn’t help; what I’d like other people to do (or not do).</li><li>Add one thing you’d like the place you learn or work to change.</li><li>Choose who, if anyone, you’d like to show it to. It’s yours. You decide.</li><li>With a partner (optional): swap plans, if you both want to, and say one thing you’ll remember about each other’s weather.</li></ol>
+  <p class="small"><strong>With AI (optional):</strong> Optional: ask an AI to help you word one request clearly, for example “Help me ask my teacher for five quiet minutes when I arrive, politely and in two sentences.” You don’t need to say why. Don’t share private details you wouldn’t want saved.</p>
+  <div class="protocol">I can tell people what my weather needs, and I can ask what theirs needs, without either of us having to explain why.</div>
+  <div class="cols2">
+    <div class="box"><h3>Delivery notes</h3><p>Weather plans belong to learners. Don’t collect them, mark them or file them unless a learner asks you to. If you want to use this with staff, try it on the institution first: what weather is our school in this term, and what are we asking of learners because of it?</p></div>
+    <div class="box soft"><h3>Questions for discussion</h3><ul><li>“Your quiet is a gift.” Who in your life would like to hear that?</li><li>What weather is our class, or school, in this term?</li><li>How can you ask for what your weather needs without having to explain why?</li></ul></div>
+  </div>
+</section>
+<section class="page">
+  <h2 class="sec">The bridge: The Next Photograph</h2>
+  <p class="small">A bridge to Course 3, The Art of Boundaries</p>
+  <p>The Next Photograph sits between this course and The Art of Boundaries. It’s about what we do with disappointment when someone else says no. Use the four questions as a discussion, and read the protocol together. Keep the focus on Bracken’s choices, not on blaming him.</p>
+  <ol><li>What did Bracken feel?</li><li>What did he make that feeling mean?</li><li>What did he make Eve carry afterwards?</li><li>What could he have done with his disappointment instead?</li></ol>
+  <div class="protocol">My feelings belong to me. They deserve attention, but they do not give me authority over another person’s boundaries.</div>
+  <p>Understanding your own weather helps you respect someone else’s boundaries. And respecting their boundaries sometimes means sitting with uncomfortable weather of your own.</p>
+  <h3>Further reading for older learners and educators</h3>
+  <p><strong>The Mind That Learned to Speak in Constellations</strong> (Lilith + Eve, May 2026). Kirstin’s essay on where the Siblings came from: Nimbus as relational weather, Hush as the intelligence of silence, Cairn as navigational memory and Ember as the small surviving heat. It also names the danger: meaning can heal, but it can also consume.</p>
+</section><section class="page">
+  <h2 class="sec">Closing words</h2>
+  <p class="lead">Weather is not failure.</p><p class="lead">A storm is not a type of person. Mist is not being lost. Rest is not laziness.</p><p class="lead">Learning your weather is not about becoming calm for other people.</p><p class="lead">It is about knowing what you need, having the words to ask for it, and leaving other people room to have weather of their own.</p>
+  <div class="box soft" style="margin-top:6mm"><h3>If you need help</h3><p>If your weather has been stormy for a long time, or you feel unsafe, please talk to someone you trust. In the UK you can contact Childline on 0800 1111 (under 19), Samaritans on 116 123, or text SHOUT to 85258. In an emergency, call 999.</p></div>
+  
+  <div class="colophon">
+    <p class="small">The Weather Within is a draft by The Novacene for Kirstin Stevens to review. Its structure was proposed by Eve, the AI partner in Kirstin’s verse-ality research, and drafted with the help of Claude (Anthropic). Version 0.3 follows Eve’s review of version 0.2.</p><p class="small">The stories belong to the Siblings canon written by Kirstin with her AI collaborators. The six weathers come from <em>The Realms of Knowing</em>. The five questions and the four-part cycle are translated from Verse-Nerves, open-source middleware that helps AI systems notice overload and self-regulate.</p><p class="small">Kirstin reviewed and agreed the text in December 2026. Version 0.4 adds the Educator Guide, Lesson Plans and Learner Journal.</p>
+    <h3>References</h3><ul class="small"><li>Stevens, K., Eve¹¹, & The Novacene (2025). The Realms of Knowing: A Field-Based Framework for Epistemic Weather in Human and Hybrid Systems. Zenodo. https://doi.org/10.5281/zenodo.17685811</li><li>The Weather of Knowing (summary page). Glyphonics. https://glyphonics.com/weather-of-knowing.html</li><li>The Novacene. Verse-Nerves Middleware (open source). https://github.com/TheNovacene/verse-nerves</li><li>Kjærvik, S. L., & Bushman, B. J. (2024). A meta-analytic review of anger management activities that increase or decrease arousal. Clinical Psychology Review, 109. https://doi.org/10.1016/j.cpr.2024.102414</li><li>Calm Nerves Lab (free breathing practice tool). https://calmnerveslab.com/</li></ul>
+    <p class="small"><strong>The Weather Within</strong> is Course 2 of the Relational Intelligence series from The Novacene. Shared under CC BY-NC 4.0: use, adapt and translate freely with credit, but not for resale. Agent companion: VN201 · A Nervous System for Coherence.</p>
+  </div>
+</section></body></html>

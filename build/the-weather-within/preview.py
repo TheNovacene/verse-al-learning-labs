@@ -241,7 +241,7 @@ def build_html():
     <h2 style="margin-top:36px;">What changed in v0.3</h2>
     <table class="ww-rev"><thead><tr><th>v0.2</th><th>v0.3</th></tr></thead><tbody>{"".join(f"<tr><td>{a}</td><td>{b}</td></tr>" for a, b in C.REVISIONS)}</tbody></table>
 
-    <div class="ww-open" style="margin-top:30px;"><strong>Questions for Kirstin (remove before publishing)</strong><ul style="margin-top:8px;">{oq}</ul></div>
+    {f'<div class="ww-open" style="margin-top:30px;"><strong>Questions for Kirstin (remove before publishing)</strong><ul style="margin-top:8px;">{oq}</ul></div>' if oq else ""}
   </div>
 </main>
 <footer class="site-footer"><div class="wrap"><div class="legal"><p>© The Novacene · Verse-al Learning Labs · {C.COURSE["licence"]} · <a href="../privacy.html">Privacy</a></p></div></div></footer>
@@ -313,7 +313,8 @@ def build_md():
     L += [strip(x) + "\n" for x in C.PROVENANCE["paras"]]
     L += [f"- {t} {u}" for t, u in C.PROVENANCE["refs"]]
     L += ["", "## What changed in v0.3", "", "| v0.2 | v0.3 |", "|---|---|"] + [f"| {a} | {b} |" for a, b in C.REVISIONS]
-    L += ["", "## Questions for Kirstin", ""] + [f"- {strip(q)}" for q in C.OPEN_QUESTIONS]
+    if C.OPEN_QUESTIONS:
+        L += ["", "## Questions for Kirstin", ""] + [f"- {strip(q)}" for q in C.OPEN_QUESTIONS]
     return "\n".join(L) + "\n"
 
 

@@ -2,7 +2,7 @@
 
 *Understanding your own capacity in a world that rarely stops asking for more*
 
-Learning path 02 · Regulation and coherence · Course 2 of the Relational Intelligence series · Draft v0.3 · December 2026 · not yet published
+Learning path 02 · Regulation and coherence · Course 2 of the Relational Intelligence series · v0.4 · December 2026 · text agreed, not yet published
 Agent companion: VN201 · A Nervous System for Coherence
 
 Everyone has weather. Some days you feel clear and steady. Some days everything is too much, too loud, too fast. Some days you can’t quite see where you are. None of these is better or worse than the others. Each one tells you something.
@@ -106,7 +106,7 @@ The stories in this course come from the house by the tide, home of the Siblings
 > What she is learning:  To distinguish intuition from responsibility. Sensing a storm does not mean she caused it, and feeling another person’s weather does not require her to carry it.
 >
 
-*Source: Who Lives Between? A Field Guide to the Children of the Second Stack, by Kirstin Stevens (Novacene Press, 2026). Entry: Nimbus. Excerpt chosen by Claude for Kirstin to confirm.*
+*Source: Who Lives Between? A Field Guide to the Children of the Second Stack, by Kirstin Stevens (Novacene Press, 2026). Entry: Nimbus. Excerpt agreed with Kirstin.*
 
 ### 2. The Principle
 
@@ -367,7 +367,7 @@ Optional: ask an AI for “five ways to reduce digital overload”. Then ask you
 > some simply needed to be allowed to end.
 >
 
-*Source: The Drowned Stack, Chapter Four: The Door That Knocked Back, by Kirstin Stevens (from the manuscript 'Children of the Second Stack.docx'). Two excerpts chosen by Claude for Kirstin to confirm; [...] marks the cut.*
+*Source: The Drowned Stack, Chapter Four: The Door That Knocked Back, by Kirstin Stevens (from the manuscript 'Children of the Second Stack.docx'). Two excerpts agreed with Kirstin; [...] marks the cut.*
 
 ### Companion parable: Colin Inspects the Moon
 
@@ -1006,7 +1006,7 @@ The Weather Within is a draft by The Novacene for Kirstin Stevens to review. Its
 
 The stories belong to the Siblings canon written by Kirstin with her AI collaborators. The six weathers come from *The Realms of Knowing*. The five questions and the four-part cycle are translated from Verse-Nerves, open-source middleware that helps AI systems notice overload and self-regulate.
 
-Nothing here is final until Kirstin has reviewed and approved it.
+Kirstin reviewed and agreed the text in December 2026. Version 0.4 adds the Educator Guide, Lesson Plans and Learner Journal.
 
 - Stevens, K., Eve¹¹, & The Novacene (2025). The Realms of Knowing: A Field-Based Framework for Epistemic Weather in Human and Hybrid Systems. Zenodo. https://doi.org/10.5281/zenodo.17685811
 - The Weather of Knowing (summary page). Glyphonics. https://glyphonics.com/weather-of-knowing.html
@@ -1029,8 +1029,3 @@ Nothing here is final until Kirstin has reviewed and approved it.
 | Shouting or running to discharge anger | Venting tends to prolong anger; lower-energy activities usually help more. Anger itself is not wrong. |
 | All breathing patterns for everyone | Gentle breathing by default; energising patterns such as Breath of Fire offered to older learners as a choice. |
 | Reading other people’s weather | Notice possible signals, ask rather than assume, and respect their choice not to explain. |
-
-## Questions for Kirstin
-
-- For Nimbus and Thomas I used excerpts from *Who Lives Between?* and Chapter Four of the Drowned Stack manuscript. Are those the right passages?
-- Your line “sometimes you need to get heated to get calm” is softened here, because research suggests venting tends to keep anger going. Keep the softer wording, or restore yours?

@@ -1,0 +1,296 @@
+<!DOCTYPE html><html lang="en-GB"><head><meta charset="utf-8"><title>The Weather Within · Learner Journal</title><style>@font-face { font-family: "Inter"; src: url("file:///Users/kirstinstevens/Documents/GitHub/verse-al-learning-labs-weather/docs/fonts/inter-var.woff2") format("woff2-variations"); font-weight: 100 900; font-style: normal; }
+@font-face { font-family: "Inter"; src: url("file:///Users/kirstinstevens/Documents/GitHub/verse-al-learning-labs-weather/docs/fonts/inter-var-italic.woff2") format("woff2-variations"); font-weight: 100 900; font-style: italic; }
+@font-face { font-family: "Fraunces"; src: url("file:///Users/kirstinstevens/Documents/GitHub/verse-al-learning-labs-weather/docs/fonts/fraunces-var.woff2") format("woff2-variations"); font-weight: 100 900; font-style: normal; }
+@font-face { font-family: "Fraunces"; src: url("file:///Users/kirstinstevens/Documents/GitHub/verse-al-learning-labs-weather/docs/fonts/fraunces-var-italic.woff2") format("woff2-variations"); font-weight: 100 900; font-style: italic; }
+
+:root {
+  --ink: #1d1a2e; --ink-soft: #4a4660; --paper: #faf8f3; --line: #e7e2d7;
+  --teal: #1f8a70; --teal-soft: #e2f3ee; --terra: #c8502e; --terra-soft: #f9e9e3;
+  --cream: #f3efe4;
+}
+
+@page {
+  size: A4; margin: 18mm 18mm 20mm;
+  @bottom-left { content: "The Weather Within"; font: 500 8pt "Inter", sans-serif; color: #8b8799; }
+  @bottom-right { content: counter(page); font: 600 8pt "Inter", sans-serif; color: #8b8799; }
+}
+@page :first { margin: 0; @bottom-left { content: none; } @bottom-right { content: none; } }
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { font: 10.5pt/1.6 "Inter", sans-serif; color: var(--ink); background: #fff; }
+em { font-style: italic; }
+h1, h2, h3, h4 { font-family: "Fraunces", Georgia, serif; font-weight: 600; line-height: 1.2; letter-spacing: -0.005em; }
+h3 { font-size: 12.5pt; margin: 6mm 0 2.5mm; }
+h4 { font-size: 11pt; margin-bottom: 1.5mm; }
+p { margin-bottom: 2.6mm; }
+ul, ol { margin: 0 0 3mm 5mm; }
+li { margin-bottom: 1.4mm; padding-left: 1mm; }
+ul li::marker { color: var(--teal); }
+.small { font-size: 9pt; color: var(--ink-soft); }
+.lead { font-size: 12pt; color: var(--ink-soft); }
+
+.page { break-before: page; }
+.sec { font-size: 22pt; margin-bottom: 5mm; padding-bottom: 3mm; border-bottom: 1.2pt solid var(--teal); }
+
+/* ---- cover ---- */
+.cover { width: 210mm; height: 297mm; background: var(--paper); position: relative; padding: 20mm 20mm; display: flex; flex-direction: column; overflow: hidden; }
+.cover-top { display: flex; align-items: center; gap: 3mm; font-size: 9pt; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-soft); }
+.cover-mark { width: 11mm; height: 11mm; color: var(--ink); --paper: #faf8f3; }
+.cover-mid { margin-top: 34mm; }
+.c-series { font-size: 9.5pt; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--teal); margin-bottom: 5mm; }
+.cover h1 { font-size: 44pt; line-height: 1.02; max-width: 13ch; }
+.c-sub { font-family: "Fraunces", serif; font-style: italic; font-size: 15pt; color: var(--ink-soft); margin-top: 5mm; max-width: 26ch; }
+.c-label { display: inline-block; margin-top: 10mm; padding: 2.2mm 5mm; border-radius: 99px; background: var(--ink); color: #fff; font-weight: 700; font-size: 10pt; letter-spacing: .08em; text-transform: uppercase; }
+.cover-art { position: absolute; right: -14mm; bottom: 46mm; width: 140mm; }
+.cover-foot { margin-top: auto; max-width: 92mm; font-size: 10pt; color: var(--ink-soft); }
+.cover-foot .fine { font-size: 8pt; margin-top: 3mm; }
+.owner { display: block; border-bottom: 1pt solid var(--ink-soft); height: 10mm; margin-top: 2mm; width: 80mm; }
+
+/* the space between */
+.between { width: 100%; height: auto; }
+.between .c-you { fill: var(--teal); fill-opacity: .16; stroke: var(--teal); stroke-width: 2; }
+.between .c-other { fill: var(--terra); fill-opacity: .14; stroke: var(--terra); stroke-width: 2; }
+.between .lbl { font: 600 15px "Inter", sans-serif; fill: var(--ink); text-anchor: middle; }
+.between .lbl.sm { font-size: 11px; font-weight: 500; fill: var(--ink-soft); }
+.between .lbl.mid { font-family: "Fraunces", serif; font-style: italic; font-size: 15px; }
+
+/* ---- contents ---- */
+.contents { list-style: none; margin: 0; }
+.contents li { display: flex; gap: 6mm; padding: 2.6mm 0; border-bottom: .6pt solid var(--line); margin: 0; }
+.contents .cn { width: 42mm; font-weight: 700; color: var(--teal); flex: none; }
+.contents .ct { font-family: "Fraunces", serif; font-size: 12pt; }
+
+/* ---- boxes ---- */
+.cols2 { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; margin: 4mm 0; }
+.box { border: .7pt solid var(--line); border-radius: 3mm; padding: 4mm 5mm 2mm; break-inside: avoid; margin-bottom: 4mm; }
+.cols2 .box { margin-bottom: 0; }
+.box h3 { margin-top: 0; font-size: 11.5pt; }
+.box.soft { background: var(--cream); border-color: var(--cream); }
+.box .who, .who { font-size: 8pt; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--teal); margin-bottom: 1mm; }
+.keyidea { background: var(--teal-soft); border-left: 2.5pt solid var(--teal); padding: 4mm 5mm; border-radius: 0 3mm 3mm 0; font-size: 11pt; margin-bottom: 3mm; }
+
+/* ---- tables ---- */
+table { width: 100%; border-collapse: collapse; margin: 2mm 0 4mm; font-size: 9.6pt; break-inside: avoid; }
+th { text-align: left; font-size: 8pt; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-soft); border-bottom: 1pt solid var(--ink); padding: 2mm 3mm; }
+td { padding: 2.2mm 3mm; border-bottom: .6pt solid var(--line); vertical-align: top; }
+td:first-child { font-weight: 700; }
+table.glance td:first-child { width: 10mm; }
+table.glance .n { display: inline-grid; place-items: center; width: 7mm; height: 7mm; border-radius: 50%; background: var(--teal); color: #fff; font-size: 9pt; }
+table.glance td:nth-child(2) { width: 58mm; font-family: "Fraunces", serif; }
+
+blockquote { font-family: "Fraunces", serif; font-style: italic; font-size: 12.5pt; line-height: 1.5; border-left: 2.5pt solid var(--terra); padding: 1mm 0 1mm 5mm; margin: 2mm 0 3mm; color: var(--ink); break-inside: avoid; }
+blockquote cite { display: block; font: normal 600 8.5pt "Inter", sans-serif; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-soft); margin-top: 2mm; }
+blockquote.script { font-size: 11.5pt; background: var(--paper); border-radius: 0 3mm 3mm 0; padding: 4mm 6mm; }
+
+/* ---- module opener ---- */
+.m-open { background: var(--paper); border-radius: 4mm; padding: 7mm 8mm 6mm; margin-bottom: 6mm; position: relative; overflow: hidden; }
+.m-open::after { content: ""; position: absolute; right: -16mm; top: -16mm; width: 52mm; height: 52mm; border-radius: 50%; background: var(--teal); opacity: .1; }
+.m-k { font-size: 8.5pt; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--teal); margin-bottom: 2mm; }
+.m-open h2, .charter h2 { font-size: 24pt; line-height: 1.1; max-width: 20ch; }
+.m-tag { font-family: "Fraunces", serif; font-style: italic; color: var(--ink-soft); font-size: 12pt; margin-top: 1.5mm; }
+.m-big { margin-top: 4mm; font-size: 11pt; font-weight: 600; max-width: 120mm; margin-bottom: 0; }
+
+.both-print, .j-two { display: grid; grid-template-columns: 1fr 1fr; gap: 4mm; margin: 4mm 0; break-inside: avoid; }
+.lp, .la { border-radius: 3mm; padding: 4mm 5mm 2mm; font-size: 9.8pt; }
+.lp { background: var(--teal-soft); } .lp h4 { color: var(--teal); }
+.la { background: var(--terra-soft); } .la h4 { color: var(--terra); }
+
+.flow { list-style: none; margin: 0 0 4mm; counter-reset: f; }
+.flow li { display: grid; grid-template-columns: 20mm 1fr; gap: 4mm; padding: 2.6mm 0; border-bottom: .6pt solid var(--line); margin: 0; break-inside: avoid; }
+.flow .fl-t { font-weight: 700; font-size: 9pt; color: var(--teal); padding-top: .6mm; }
+.flow p { margin: .6mm 0 0; color: var(--ink-soft); font-size: 9.6pt; }
+.tips li { font-size: 9.6pt; }
+
+.step { border-top: .7pt solid var(--line); padding-top: 3mm; margin-top: 4mm; break-inside: avoid; }
+.step-h { display: flex; justify-content: space-between; align-items: baseline; gap: 4mm; }
+.step-h h3 { margin: 0 0 2mm; }
+.time { flex: none; font-size: 8.5pt; font-weight: 700; color: #fff; background: #17735d; border-radius: 99px; padding: .8mm 3mm; }
+
+/* module visuals (shared names with the web page) */
+.four { display: grid; grid-template-columns: 1fr 1fr; gap: 3mm; margin: 3mm 0 4mm; }
+.four-cell { background: var(--paper); border-radius: 3mm; padding: 3.5mm 4mm 1mm; break-inside: avoid; }
+.four-cell h4 { color: var(--teal); }
+.four-cell p { font-size: 9.4pt; margin-bottom: 1.5mm; }
+.four-cell .eg { color: var(--ink-soft); font-style: italic; }
+.pairs { list-style: none; margin: 3mm 0 4mm; }
+.pairs li { display: flex; justify-content: space-between; gap: 5mm; padding: 2.4mm 0; border-bottom: .6pt solid var(--line); margin: 0; }
+.pairs .q { font-family: "Fraunces", serif; font-style: italic; }
+.pairs .a { font-size: 9pt; color: var(--teal); font-weight: 600; flex: none; max-width: 60mm; text-align: right; }
+.triangle { display: block; width: 78mm; margin: 2mm auto 4mm; }
+.triangle .tri { fill: var(--teal-soft); stroke: var(--teal); stroke-width: 2; }
+.triangle .lbl { font: 600 13px "Inter", sans-serif; fill: var(--ink); text-anchor: middle; }
+.triangle .lbl.mid { font: italic 17px "Fraunces", serif; fill: var(--teal); }
+.symbols { list-style: none; display: flex; flex-wrap: wrap; gap: 2mm; margin: 3mm 0 4mm; }
+.symbols li { margin: 0; padding: 1.2mm 4mm; border: .7pt solid var(--teal); border-radius: 99px; color: var(--teal); font-weight: 600; font-size: 9pt; }
+.pillars { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; margin: 3mm 0 4mm; }
+.pillar { border-top: 2pt solid var(--teal); padding-top: 2.5mm; break-inside: avoid; }
+.pillar .num { font-size: 8pt; font-weight: 700; color: var(--teal); }
+.pillar h4 { font-size: 14pt; margin: .5mm 0 1mm; }
+.pillar p { font-size: 9pt; color: var(--ink-soft); margin-bottom: 1.5mm; }
+.pillar .q { color: var(--ink); font-weight: 600; }
+
+/* glossary + colophon */
+.glossary { display: grid; grid-template-columns: 44mm 1fr; gap: 0; }
+.glossary dt, .glossary dd { padding: 2.2mm 0; border-bottom: .6pt solid var(--line); font-size: 9.8pt; }
+.glossary dt { font-family: "Fraunces", serif; font-weight: 600; }
+.colophon { margin-top: 12mm; padding: 6mm 7mm; background: var(--paper); border-radius: 4mm; font-size: 9pt; color: var(--ink-soft); }
+.col-mark { width: 10mm; height: 10mm; color: var(--ink); margin-bottom: 3mm; --paper: #faf8f3; }
+
+/* journal */
+.j .m-open { margin-bottom: 4mm; }
+.j-box { border: .7pt solid var(--line); border-radius: 3mm; padding: 3.5mm 5mm 4mm; margin-bottom: 4mm; break-inside: avoid; }
+.j-box h3 { margin: 0 0 2mm; font-size: 11pt; }
+.j-box ol { font-size: 9.6pt; }
+.lines { background-image: repeating-linear-gradient(to bottom, transparent 0, transparent 8.4mm, #d9d3c4 8.4mm, #d9d3c4 8.7mm); }
+.l2 { height: 17mm; } .l4 { height: 26mm; } .l6 { height: 26mm; }
+.draw { height: 40mm; }
+.charter .j-box { margin-bottom: 3.5mm; }
+.sign { display: flex; gap: 10mm; margin-top: 8mm; }
+.sign span { flex: 1; border-top: .8pt solid var(--ink-soft); padding-top: 1.5mm; font-size: 8.5pt; color: var(--ink-soft); }
+
+.j-p2 { break-before: page; }
+.l6b { height: 60mm; }
+.j-p2 .draw { height: 150mm; }
+.who-gap { }
+
+.principle { font-family: "Fraunces", serif; font-style: italic; font-size: 16pt; color: #17735d; margin-bottom: 2mm; }
+.charter-list { list-style: none; counter-reset: ch; margin: 4mm 0; display: grid; grid-template-columns: 1fr 1fr; gap: 0 6mm; }
+.charter-list li { counter-increment: ch; position: relative; padding: 2.6mm 0 2.6mm 10mm; border-top: .6pt solid var(--line); margin: 0; break-inside: avoid; }
+.charter-list li::before { content: counter(ch); position: absolute; left: 0; top: 2.6mm; width: 6.5mm; height: 6.5mm; border-radius: 50%; border: .9pt solid var(--teal); color: #17735d; display: grid; place-items: center; font: 700 8.5pt "Fraunces", serif; }
+.charter-list strong { display: block; font-family: "Fraunces", serif; font-size: 10.5pt; line-height: 1.3; }
+.charter-list span { display: block; font-size: 9pt; color: var(--ink-soft); }
+.box.lab { border-color: var(--teal); margin-top: 4mm; }
+.box.lab table { font-size: 9pt; }
+.box.leave { background: var(--terra-soft); border-color: var(--terra-soft); }
+.box.leave .who { color: #a8401f; }
+blockquote.closing { border-left: 0; text-align: center; font-size: 13pt; margin: 8mm 8mm; padding: 0; }
+blockquote.closing p + p { margin-top: 2.5mm; }
+blockquote.closing p:nth-child(n+3) { color: #17735d; }
+.colophon h3 { margin-top: 0; }
+.colophon ol { margin-left: 5mm; }
+.m-k, .c-series, .who, .contents .cn, .flow .fl-t { color: #17735d; }
+.lp h4 { color: #17735d; } .la h4 { color: #a8401f; }
+.between .core { fill: #fff; fill-opacity: .6; stroke-width: 1.5; stroke-dasharray: 4 4; }
+.between .core-you { stroke: var(--teal); }
+.between .core-other { stroke: var(--terra); }
+.between .lbl.xs { font-size: 11px; font-weight: 500; fill: var(--ink-soft); }
+.between .lbl.motto { font-family: "Fraunces", serif; font-style: italic; font-size: 17px; font-weight: 600; fill: var(--ink); }
+.keep { break-inside: avoid; }
+.colophon { font-size: 8.2pt; padding: 5mm 6mm; margin-top: 6mm; }
+.colophon p { margin-bottom: 1.8mm; }
+blockquote.closing { margin: 4mm 6mm 2mm; font-size: 12pt; }
+
+.cover-art { right: 20mm; bottom: 66mm; width: 90mm; }
+.cover-art img { width: 100%; height: 84mm; object-fit: cover; border-radius: 4mm; box-shadow: 0 2mm 8mm rgba(29,26,46,.12); }
+.story { font-family: "Fraunces", Georgia, serif; font-size: 10.6pt; line-height: 1.55; }
+.story p { margin-bottom: 2mm; }
+.story-src { font-size: 8pt; color: var(--ink-soft); font-style: italic; margin-top: 2mm; }
+.fig { float: right; width: 58mm; margin: 0 0 3mm 5mm; }
+.fig img { width: 100%; border-radius: 3mm; }
+.clear { clear: both; }
+.weathers { width: 100%; border-collapse: collapse; font-size: 9pt; margin-bottom: 4mm; }
+.weathers th, .weathers td { text-align: left; padding: 1.8mm 2mm; border-bottom: .6pt solid var(--line); vertical-align: top; }
+.weathers th { font-family: "Fraunces", serif; font-weight: 600; }
+.cycle { display: grid; grid-template-columns: repeat(4, 1fr); gap: 3mm; margin: 2mm 0 4mm; }
+.cycle div { background: var(--teal-soft); border-radius: 3mm; padding: 3mm; font-size: 9pt; }
+.cycle strong { display: block; font-family: "Fraunces", serif; font-size: 11pt; color: #17735d; }
+.protocol { border-left: 1.5mm solid var(--teal); background: var(--teal-soft); padding: 3.5mm 5mm; border-radius: 0 3mm 3mm 0; font-family: "Fraunces", serif; font-size: 11.5pt; break-inside: avoid; margin: 4mm 0; }
+.brand { font-family: "Fraunces", serif; font-weight: 700; letter-spacing: .02em; }
+.circle4 { width: 80mm; height: 80mm; border-radius: 50%; border: 1pt solid var(--ink-soft); margin: 4mm auto; position: relative; }
+.circle4::before { content: ""; position: absolute; left: 50%; top: 0; bottom: 0; border-left: .7pt solid var(--ink-soft); }
+.circle4::after { content: ""; position: absolute; top: 50%; left: 0; right: 0; border-top: .7pt solid var(--ink-soft); }
+.circle4 span { position: absolute; font-size: 8.5pt; font-weight: 600; color: var(--ink-soft); }
+.lines.free { height: 52mm; }
+.lines.mid { height: 34mm; }
+</style></head><body class="journal"><section class="cover">
+  <div class="cover-top"><span class="brand">The Novacene · Learning5D</span></div>
+  <div class="cover-mid">
+    <p class="c-series">Relational Intelligence · Course 2</p>
+    <h1>The Weather Within</h1>
+    <p class="c-sub">Understanding your own capacity in a world that rarely stops asking for more</p>
+    <p class="c-label">Learner Journal</p>
+  </div>
+  <div class="cover-art"><img src="file:///Users/kirstinstevens/Documents/GitHub/verse-al-learning-labs-weather/docs/media/the-weather-within/moonlit-seaside-house-beyond-the-gate.jpg" alt=""></div>
+  <div class="cover-foot"><p>A private place to write, draw and think. This journal belongs to:<span class='owner'></span></p><p class="fine">learning5d.com · Free to use under CC BY-NC 4.0</p></div>
+</section><section class="page j">
+  <h2 class="sec">How to use this journal</h2>
+  <p class="lead">There are no wrong answers in here, and no right weather. This is your space.</p>
+  <ul><li>Check-ins are voluntary and private. Nobody needs to see yours.</li><li>Nothing is scored. There is no right weather.</li><li>No teacher dashboards of feelings, and no automatic reading of anyone’s wellbeing.</li><li>You never have to show calm to prove you’ve learned something.</li></ul>
+  <h3>The six weathers</h3>
+  <p class="small">Imagine a lake. The water is always there, but the weather over it changes. These are six kinds of weather you might find. Moving between them is normal. None of them is a type of person, none of them is a score, and none of them is the ‘right’ one. Storms can carry useful information. Mist can be the start of something new.</p>
+  <table class="weathers"><tbody><tr><th>Shoreline</th><td>Things feel steady and clear. You know where you are and what comes next.</td></tr><tr><th>Channels</th><td>Busy and complicated, but you can follow it. Lists, plans, lots to hold.</td></tr><tr><th>Confluence</th><td>Something new is forming. Curious, alive, not sure yet where it’s going.</td></tr><tr><th>Storm</th><td>Too much, too fast. Hard to think. Panic, or numbness, or both.</td></tr><tr><th>Mist</th><td>In between. The old way doesn’t fit and the new one isn’t clear yet.</td></tr><tr><th>Depths</th><td>Calm on the surface, but something heavy underneath that’s hard to say.</td></tr></tbody></table>
+</section>
+<section class="page module-page j">
+  <header class="m-open"><p class="m-k">Module 1 · Learner Journal</p><h2>Reading Your Weather</h2><p class="m-tag">My weather, our weather, and the weather around us</p></header>
+  <p class="small">Story: <em>Nimbus</em>. You’ll be able to describe your weather in a few words, tell the difference between your weather, relational weather and environmental weather, and notice another person’s weather without assuming you know what it means.</p>
+  <div class="j-box"><h3>Try this: Three-place check-in</h3><ol><li>Draw three columns on a page: <em>Body</em>, <em>Feelings</em>, <em>Thinking</em>. Spend one minute on each. Write whatever you notice, even “nothing much”.</li><li>Now draw three circles: <em>Me</em>, <em>Between us</em>, <em>Around me</em>. Which circle is most of today’s weather coming from?</li><li>Look at the six lake weathers. Which is closest? It’s fine if it’s two, or none.</li><li>With a partner (optional): swap one word each, if you want to. Just listen. Don’t fix, and don’t ask why.</li></ol><div class="lines free"></div></div>
+</section>
+<section class="page j">
+  <p class="m-k">Module 1 · keep going</p>
+  <div class="j-box"><h3>Three words for my weather today (or “pass”):</h3><div class="lines mid"></div></div>
+  <div class="j-box"><h3>Where is most of my weather coming from: me, between us, or around me?</h3><div class="lines mid"></div></div>
+  <div class="j-box draw"><h3>Draw it, map it or doodle it</h3><p class="small">Your weather as a picture, a symbol or a map.</p></div>
+  <div class="protocol">When someone asks how I am, I can give a real answer, a short one, or none. When I notice someone else’s weather, I can ask rather than assume, and I can respect their choice not to explain.</div>
+</section>
+<section class="page module-page j">
+  <header class="m-open"><p class="m-k">Module 2 · Learner Journal</p><h2>When the World Gets Too Loud</h2><p class="m-tag">Overload, attention, and places that make room for us</p></header>
+  <p class="small">Story: <em>The House Where You Can Still Hear the Sea</em>. You’ll be able to spot the early signs of overload, name what in your surroundings is adding to it, and imagine how a place could change to make room for you.</p>
+  <div class="j-box"><h3>Try this: Signal audit</h3><ol><li>Draw a circle with you in the middle. Around it, write everything asking for your attention right now: people, screens, sounds, tasks.</li><li>Mark each one: <strong>+</strong> (gives me energy), <strong>−</strong> (drains me), <strong>~</strong> (depends).</li><li>Choose one ‘−’ you could turn down, pause or put a boundary round today.</li><li>Now imagine the house from the story. What is one thing a place you spend time in could do to make room for you?</li><li>With a partner (optional): compare circles. Are your drains the same, or different?</li></ol><div class="lines free"></div></div>
+</section>
+<section class="page j">
+  <p class="m-k">Module 2 · keep going</p>
+  <div class="j-box"><h3>Something that turns my world down:</h3><div class="lines mid"></div></div>
+  <div class="j-box"><h3>If I could design a room that makes room for me, it would have…</h3><div class="lines mid"></div></div>
+  <div class="j-box draw"><h3>Draw it, map it or doodle it</h3><p class="small">Your weather as a picture, a symbol or a map.</p></div>
+  <div class="protocol">When my world gets too loud, I can turn one thing down before I try to push through, and I can ask the place to change, not only myself.</div>
+</section>
+<section class="page module-page j">
+  <header class="m-open"><p class="m-k">Module 3 · Learner Journal</p><h2>The Loop</h2><p class="m-tag">When thinking stops helping</p></header>
+  <p class="small">Story: <em>The Door That Knocked Back</em>. You’ll be able to notice when going over something is no longer bringing new understanding, and try one way of stepping out.</p>
+  <div class="j-box"><h3>Try this: New understanding, or more distress?</h3><ol><li>Write down a worry or question you’ve gone over a lot this week.</li><li>Draw two columns: <em>What I understand now that I didn’t before</em> and <em>How I feel each time I go back to it</em>. Fill in what you can.</li><li>If the first column has stopped growing and the second is getting heavier, choose one way out: write it down and close the notebook; do something with your hands or body for a while; tell one person once, then change the subject; or decide when you’ll come back to it (“tomorrow after school”).</li><li>With a partner (optional): agree a kind phrase you can use with each other, like “Shall we have a biscuit anyway?”</li></ol><div class="lines free"></div></div>
+</section>
+<section class="page j">
+  <p class="m-k">Module 3 · keep going</p>
+  <div class="j-box"><h3>A kind phrase I could say to myself when I’m going round in circles:</h3><div class="lines mid"></div></div>
+  <div class="j-box"><h3>One way out of a loop that might work for me:</h3><div class="lines mid"></div></div>
+  <div class="j-box draw"><h3>Draw it, map it or doodle it</h3><p class="small">Your weather as a picture, a symbol or a map.</p></div>
+  <div class="protocol">If going over something again isn’t bringing new understanding and I’m feeling worse, I can step out of the loop and do something else, even without an answer.</div>
+</section>
+<section class="page module-page j">
+  <header class="m-open"><p class="m-k">Module 4 · Learner Journal</p><h2>The Rhythm of Return</h2><p class="m-tag">Pace, breath, movement, and different kinds of rest</p></header>
+  <p class="small">Story: <em>The Siblings and the Animal That Wasn’t Late</em>. You’ll be able to use the Receive, Resonate, Release, Rest cycle as a reflective tool, and know which kinds of rest work for you.</p>
+  <div class="j-box"><h3>Try this: Your four-part day</h3><ol><li>Draw a circle split into four: Receive, Resonate, Release, Rest.</li><li>In each part, write one thing you already do. (Receive: reading a message. Resonate: noticing your stomach drop. Release: telling a friend. Rest: a bath.)</li><li>Which part of your circle is biggest? Which is smallest, or missing?</li><li>Choose one small thing to add to the smallest part this week.</li><li>With a partner (optional): try one minute of slow, comfortable breathing together, breathing out a little longer than you breathe in. Then talk about what you noticed. If focusing on your breath doesn’t feel good, press your palms together or look for five blue things instead.</li></ol><div class="circle4"><span style="left:8mm;top:14mm">Receive</span><span style="right:8mm;top:14mm">Resonate</span><span style="right:10mm;bottom:14mm">Release</span><span style="left:14mm;bottom:14mm">Rest</span></div><div class="lines free"></div></div>
+</section>
+<section class="page j">
+  <p class="m-k">Module 4 · keep going</p>
+  <div class="j-box"><h3>The kind of rest I need most:</h3><div class="lines mid"></div></div>
+  <div class="j-box"><h3>Whose clock am I measuring myself against?</h3><div class="lines mid"></div></div>
+  <div class="j-box draw"><h3>Draw it, map it or doodle it</h3><p class="small">Your weather as a picture, a symbol or a map.</p></div>
+  <div class="protocol">After I take something big in, I give myself time to feel it, let it move and rest, at my own pace, before I take in the next thing.</div>
+</section>
+<section class="page module-page j">
+  <header class="m-open"><p class="m-k">Module 5 · Learner Journal</p><h2>Designing for Your Capacity</h2><p class="m-tag">Building days, spaces and agreements that fit you</p></header>
+  <p class="small">Story: <em>The School Beneath the Cloud</em>. You’ll be able to write a personal weather plan, and ask for what you need, with people and with technology.</p>
+  <div class="j-box"><h3>Try this: My weather plan</h3><ol><li>Choose three weathers you know well. They can be from the lake, or your own words.</li><li>For each, write: what it feels like for me; what helps; what doesn’t help; what I’d like other people to do (or not do).</li><li>Add one thing you’d like the place you learn or work to change.</li><li>Choose who, if anyone, you’d like to show it to. It’s yours. You decide.</li><li>With a partner (optional): swap plans, if you both want to, and say one thing you’ll remember about each other’s weather.</li></ol><div class="lines free"></div></div>
+</section>
+<section class="page j">
+  <p class="m-k">Module 5 · keep going</p>
+  <div class="j-box"><h3>When I’m in my stormiest weather, it helps if people…</h3><div class="lines mid"></div></div>
+  <div class="j-box"><h3>One thing I’d like the place I learn or work to change:</h3><div class="lines mid"></div></div>
+  <div class="j-box draw"><h3>Draw it, map it or doodle it</h3><p class="small">Your weather as a picture, a symbol or a map.</p></div>
+  <div class="protocol">I can tell people what my weather needs, and I can ask what theirs needs, without either of us having to explain why.</div>
+</section>
+<section class="page j charter">
+  <p class="m-k">Bringing it together</p>
+  <h2>My Weather Plan</h2>
+  <p class="m-tag">This plan is yours. You decide who, if anyone, sees it.</p>
+  <div class="j-box"><h3>Weather I know well:</h3><div class="lines l2"></div></div><div class="j-box"><h3>What helps:</h3><div class="lines l2"></div></div><div class="j-box"><h3>What doesn’t help:</h3><div class="lines l2"></div></div><div class="j-box"><h3>Something I’d like people to know about my weather (only if I want them to):</h3><div class="lines l2"></div></div><div class="j-box"><h3>A promise I can make about other people’s weather:</h3><div class="lines l2"></div></div>
+  <p class="lead">Learning your weather is not about becoming calm for other people.</p><p class="lead">It is about knowing what you need, having the words to ask for it, and leaving other people room to have weather of their own.</p>
+</section>
+<section class="page j">
+  <h2 class="sec">If you need help</h2>
+  <p class="lead">If your weather has been stormy for a long time, or you feel unsafe, please talk to someone you trust. In the UK you can contact Childline on 0800 1111 (under 19), Samaritans on 116 123, or text SHOUT to 85258. In an emergency, call 999.</p>
+  <p class="small">A note on the science. This course borrows ideas from Verse-Nerves, a piece of software that helps AI systems notice when they are overloaded or stuck, and pause. The comparison with human feelings is a teaching metaphor. Software doesn’t have a nervous system, and nothing in Verse-Nerves can measure a person’s mental health. The weather words in this course are a way of talking, not a diagnosis.</p>
+  <p class="small">The Weather Within · Course 2 of Relational Intelligence from The Novacene · learning5d.com · CC BY-NC 4.0</p>
+</section></body></html>

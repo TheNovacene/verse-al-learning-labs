@@ -1,0 +1,304 @@
+<!DOCTYPE html><html lang="en-GB"><head><meta charset="utf-8"><title>The Weather Within · Lesson Plans</title><style>@font-face { font-family: "Inter"; src: url("file:///Users/kirstinstevens/Documents/GitHub/verse-al-learning-labs-weather/docs/fonts/inter-var.woff2") format("woff2-variations"); font-weight: 100 900; font-style: normal; }
+@font-face { font-family: "Inter"; src: url("file:///Users/kirstinstevens/Documents/GitHub/verse-al-learning-labs-weather/docs/fonts/inter-var-italic.woff2") format("woff2-variations"); font-weight: 100 900; font-style: italic; }
+@font-face { font-family: "Fraunces"; src: url("file:///Users/kirstinstevens/Documents/GitHub/verse-al-learning-labs-weather/docs/fonts/fraunces-var.woff2") format("woff2-variations"); font-weight: 100 900; font-style: normal; }
+@font-face { font-family: "Fraunces"; src: url("file:///Users/kirstinstevens/Documents/GitHub/verse-al-learning-labs-weather/docs/fonts/fraunces-var-italic.woff2") format("woff2-variations"); font-weight: 100 900; font-style: italic; }
+
+:root {
+  --ink: #1d1a2e; --ink-soft: #4a4660; --paper: #faf8f3; --line: #e7e2d7;
+  --teal: #1f8a70; --teal-soft: #e2f3ee; --terra: #c8502e; --terra-soft: #f9e9e3;
+  --cream: #f3efe4;
+}
+
+@page {
+  size: A4; margin: 18mm 18mm 20mm;
+  @bottom-left { content: "The Weather Within"; font: 500 8pt "Inter", sans-serif; color: #8b8799; }
+  @bottom-right { content: counter(page); font: 600 8pt "Inter", sans-serif; color: #8b8799; }
+}
+@page :first { margin: 0; @bottom-left { content: none; } @bottom-right { content: none; } }
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { font: 10.5pt/1.6 "Inter", sans-serif; color: var(--ink); background: #fff; }
+em { font-style: italic; }
+h1, h2, h3, h4 { font-family: "Fraunces", Georgia, serif; font-weight: 600; line-height: 1.2; letter-spacing: -0.005em; }
+h3 { font-size: 12.5pt; margin: 6mm 0 2.5mm; }
+h4 { font-size: 11pt; margin-bottom: 1.5mm; }
+p { margin-bottom: 2.6mm; }
+ul, ol { margin: 0 0 3mm 5mm; }
+li { margin-bottom: 1.4mm; padding-left: 1mm; }
+ul li::marker { color: var(--teal); }
+.small { font-size: 9pt; color: var(--ink-soft); }
+.lead { font-size: 12pt; color: var(--ink-soft); }
+
+.page { break-before: page; }
+.sec { font-size: 22pt; margin-bottom: 5mm; padding-bottom: 3mm; border-bottom: 1.2pt solid var(--teal); }
+
+/* ---- cover ---- */
+.cover { width: 210mm; height: 297mm; background: var(--paper); position: relative; padding: 20mm 20mm; display: flex; flex-direction: column; overflow: hidden; }
+.cover-top { display: flex; align-items: center; gap: 3mm; font-size: 9pt; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-soft); }
+.cover-mark { width: 11mm; height: 11mm; color: var(--ink); --paper: #faf8f3; }
+.cover-mid { margin-top: 34mm; }
+.c-series { font-size: 9.5pt; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--teal); margin-bottom: 5mm; }
+.cover h1 { font-size: 44pt; line-height: 1.02; max-width: 13ch; }
+.c-sub { font-family: "Fraunces", serif; font-style: italic; font-size: 15pt; color: var(--ink-soft); margin-top: 5mm; max-width: 26ch; }
+.c-label { display: inline-block; margin-top: 10mm; padding: 2.2mm 5mm; border-radius: 99px; background: var(--ink); color: #fff; font-weight: 700; font-size: 10pt; letter-spacing: .08em; text-transform: uppercase; }
+.cover-art { position: absolute; right: -14mm; bottom: 46mm; width: 140mm; }
+.cover-foot { margin-top: auto; max-width: 92mm; font-size: 10pt; color: var(--ink-soft); }
+.cover-foot .fine { font-size: 8pt; margin-top: 3mm; }
+.owner { display: block; border-bottom: 1pt solid var(--ink-soft); height: 10mm; margin-top: 2mm; width: 80mm; }
+
+/* the space between */
+.between { width: 100%; height: auto; }
+.between .c-you { fill: var(--teal); fill-opacity: .16; stroke: var(--teal); stroke-width: 2; }
+.between .c-other { fill: var(--terra); fill-opacity: .14; stroke: var(--terra); stroke-width: 2; }
+.between .lbl { font: 600 15px "Inter", sans-serif; fill: var(--ink); text-anchor: middle; }
+.between .lbl.sm { font-size: 11px; font-weight: 500; fill: var(--ink-soft); }
+.between .lbl.mid { font-family: "Fraunces", serif; font-style: italic; font-size: 15px; }
+
+/* ---- contents ---- */
+.contents { list-style: none; margin: 0; }
+.contents li { display: flex; gap: 6mm; padding: 2.6mm 0; border-bottom: .6pt solid var(--line); margin: 0; }
+.contents .cn { width: 42mm; font-weight: 700; color: var(--teal); flex: none; }
+.contents .ct { font-family: "Fraunces", serif; font-size: 12pt; }
+
+/* ---- boxes ---- */
+.cols2 { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; margin: 4mm 0; }
+.box { border: .7pt solid var(--line); border-radius: 3mm; padding: 4mm 5mm 2mm; break-inside: avoid; margin-bottom: 4mm; }
+.cols2 .box { margin-bottom: 0; }
+.box h3 { margin-top: 0; font-size: 11.5pt; }
+.box.soft { background: var(--cream); border-color: var(--cream); }
+.box .who, .who { font-size: 8pt; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--teal); margin-bottom: 1mm; }
+.keyidea { background: var(--teal-soft); border-left: 2.5pt solid var(--teal); padding: 4mm 5mm; border-radius: 0 3mm 3mm 0; font-size: 11pt; margin-bottom: 3mm; }
+
+/* ---- tables ---- */
+table { width: 100%; border-collapse: collapse; margin: 2mm 0 4mm; font-size: 9.6pt; break-inside: avoid; }
+th { text-align: left; font-size: 8pt; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-soft); border-bottom: 1pt solid var(--ink); padding: 2mm 3mm; }
+td { padding: 2.2mm 3mm; border-bottom: .6pt solid var(--line); vertical-align: top; }
+td:first-child { font-weight: 700; }
+table.glance td:first-child { width: 10mm; }
+table.glance .n { display: inline-grid; place-items: center; width: 7mm; height: 7mm; border-radius: 50%; background: var(--teal); color: #fff; font-size: 9pt; }
+table.glance td:nth-child(2) { width: 58mm; font-family: "Fraunces", serif; }
+
+blockquote { font-family: "Fraunces", serif; font-style: italic; font-size: 12.5pt; line-height: 1.5; border-left: 2.5pt solid var(--terra); padding: 1mm 0 1mm 5mm; margin: 2mm 0 3mm; color: var(--ink); break-inside: avoid; }
+blockquote cite { display: block; font: normal 600 8.5pt "Inter", sans-serif; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-soft); margin-top: 2mm; }
+blockquote.script { font-size: 11.5pt; background: var(--paper); border-radius: 0 3mm 3mm 0; padding: 4mm 6mm; }
+
+/* ---- module opener ---- */
+.m-open { background: var(--paper); border-radius: 4mm; padding: 7mm 8mm 6mm; margin-bottom: 6mm; position: relative; overflow: hidden; }
+.m-open::after { content: ""; position: absolute; right: -16mm; top: -16mm; width: 52mm; height: 52mm; border-radius: 50%; background: var(--teal); opacity: .1; }
+.m-k { font-size: 8.5pt; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--teal); margin-bottom: 2mm; }
+.m-open h2, .charter h2 { font-size: 24pt; line-height: 1.1; max-width: 20ch; }
+.m-tag { font-family: "Fraunces", serif; font-style: italic; color: var(--ink-soft); font-size: 12pt; margin-top: 1.5mm; }
+.m-big { margin-top: 4mm; font-size: 11pt; font-weight: 600; max-width: 120mm; margin-bottom: 0; }
+
+.both-print, .j-two { display: grid; grid-template-columns: 1fr 1fr; gap: 4mm; margin: 4mm 0; break-inside: avoid; }
+.lp, .la { border-radius: 3mm; padding: 4mm 5mm 2mm; font-size: 9.8pt; }
+.lp { background: var(--teal-soft); } .lp h4 { color: var(--teal); }
+.la { background: var(--terra-soft); } .la h4 { color: var(--terra); }
+
+.flow { list-style: none; margin: 0 0 4mm; counter-reset: f; }
+.flow li { display: grid; grid-template-columns: 20mm 1fr; gap: 4mm; padding: 2.6mm 0; border-bottom: .6pt solid var(--line); margin: 0; break-inside: avoid; }
+.flow .fl-t { font-weight: 700; font-size: 9pt; color: var(--teal); padding-top: .6mm; }
+.flow p { margin: .6mm 0 0; color: var(--ink-soft); font-size: 9.6pt; }
+.tips li { font-size: 9.6pt; }
+
+.step { border-top: .7pt solid var(--line); padding-top: 3mm; margin-top: 4mm; break-inside: avoid; }
+.step-h { display: flex; justify-content: space-between; align-items: baseline; gap: 4mm; }
+.step-h h3 { margin: 0 0 2mm; }
+.time { flex: none; font-size: 8.5pt; font-weight: 700; color: #fff; background: #17735d; border-radius: 99px; padding: .8mm 3mm; }
+
+/* module visuals (shared names with the web page) */
+.four { display: grid; grid-template-columns: 1fr 1fr; gap: 3mm; margin: 3mm 0 4mm; }
+.four-cell { background: var(--paper); border-radius: 3mm; padding: 3.5mm 4mm 1mm; break-inside: avoid; }
+.four-cell h4 { color: var(--teal); }
+.four-cell p { font-size: 9.4pt; margin-bottom: 1.5mm; }
+.four-cell .eg { color: var(--ink-soft); font-style: italic; }
+.pairs { list-style: none; margin: 3mm 0 4mm; }
+.pairs li { display: flex; justify-content: space-between; gap: 5mm; padding: 2.4mm 0; border-bottom: .6pt solid var(--line); margin: 0; }
+.pairs .q { font-family: "Fraunces", serif; font-style: italic; }
+.pairs .a { font-size: 9pt; color: var(--teal); font-weight: 600; flex: none; max-width: 60mm; text-align: right; }
+.triangle { display: block; width: 78mm; margin: 2mm auto 4mm; }
+.triangle .tri { fill: var(--teal-soft); stroke: var(--teal); stroke-width: 2; }
+.triangle .lbl { font: 600 13px "Inter", sans-serif; fill: var(--ink); text-anchor: middle; }
+.triangle .lbl.mid { font: italic 17px "Fraunces", serif; fill: var(--teal); }
+.symbols { list-style: none; display: flex; flex-wrap: wrap; gap: 2mm; margin: 3mm 0 4mm; }
+.symbols li { margin: 0; padding: 1.2mm 4mm; border: .7pt solid var(--teal); border-radius: 99px; color: var(--teal); font-weight: 600; font-size: 9pt; }
+.pillars { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; margin: 3mm 0 4mm; }
+.pillar { border-top: 2pt solid var(--teal); padding-top: 2.5mm; break-inside: avoid; }
+.pillar .num { font-size: 8pt; font-weight: 700; color: var(--teal); }
+.pillar h4 { font-size: 14pt; margin: .5mm 0 1mm; }
+.pillar p { font-size: 9pt; color: var(--ink-soft); margin-bottom: 1.5mm; }
+.pillar .q { color: var(--ink); font-weight: 600; }
+
+/* glossary + colophon */
+.glossary { display: grid; grid-template-columns: 44mm 1fr; gap: 0; }
+.glossary dt, .glossary dd { padding: 2.2mm 0; border-bottom: .6pt solid var(--line); font-size: 9.8pt; }
+.glossary dt { font-family: "Fraunces", serif; font-weight: 600; }
+.colophon { margin-top: 12mm; padding: 6mm 7mm; background: var(--paper); border-radius: 4mm; font-size: 9pt; color: var(--ink-soft); }
+.col-mark { width: 10mm; height: 10mm; color: var(--ink); margin-bottom: 3mm; --paper: #faf8f3; }
+
+/* journal */
+.j .m-open { margin-bottom: 4mm; }
+.j-box { border: .7pt solid var(--line); border-radius: 3mm; padding: 3.5mm 5mm 4mm; margin-bottom: 4mm; break-inside: avoid; }
+.j-box h3 { margin: 0 0 2mm; font-size: 11pt; }
+.j-box ol { font-size: 9.6pt; }
+.lines { background-image: repeating-linear-gradient(to bottom, transparent 0, transparent 8.4mm, #d9d3c4 8.4mm, #d9d3c4 8.7mm); }
+.l2 { height: 17mm; } .l4 { height: 26mm; } .l6 { height: 26mm; }
+.draw { height: 40mm; }
+.charter .j-box { margin-bottom: 3.5mm; }
+.sign { display: flex; gap: 10mm; margin-top: 8mm; }
+.sign span { flex: 1; border-top: .8pt solid var(--ink-soft); padding-top: 1.5mm; font-size: 8.5pt; color: var(--ink-soft); }
+
+.j-p2 { break-before: page; }
+.l6b { height: 60mm; }
+.j-p2 .draw { height: 150mm; }
+.who-gap { }
+
+.principle { font-family: "Fraunces", serif; font-style: italic; font-size: 16pt; color: #17735d; margin-bottom: 2mm; }
+.charter-list { list-style: none; counter-reset: ch; margin: 4mm 0; display: grid; grid-template-columns: 1fr 1fr; gap: 0 6mm; }
+.charter-list li { counter-increment: ch; position: relative; padding: 2.6mm 0 2.6mm 10mm; border-top: .6pt solid var(--line); margin: 0; break-inside: avoid; }
+.charter-list li::before { content: counter(ch); position: absolute; left: 0; top: 2.6mm; width: 6.5mm; height: 6.5mm; border-radius: 50%; border: .9pt solid var(--teal); color: #17735d; display: grid; place-items: center; font: 700 8.5pt "Fraunces", serif; }
+.charter-list strong { display: block; font-family: "Fraunces", serif; font-size: 10.5pt; line-height: 1.3; }
+.charter-list span { display: block; font-size: 9pt; color: var(--ink-soft); }
+.box.lab { border-color: var(--teal); margin-top: 4mm; }
+.box.lab table { font-size: 9pt; }
+.box.leave { background: var(--terra-soft); border-color: var(--terra-soft); }
+.box.leave .who { color: #a8401f; }
+blockquote.closing { border-left: 0; text-align: center; font-size: 13pt; margin: 8mm 8mm; padding: 0; }
+blockquote.closing p + p { margin-top: 2.5mm; }
+blockquote.closing p:nth-child(n+3) { color: #17735d; }
+.colophon h3 { margin-top: 0; }
+.colophon ol { margin-left: 5mm; }
+.m-k, .c-series, .who, .contents .cn, .flow .fl-t { color: #17735d; }
+.lp h4 { color: #17735d; } .la h4 { color: #a8401f; }
+.between .core { fill: #fff; fill-opacity: .6; stroke-width: 1.5; stroke-dasharray: 4 4; }
+.between .core-you { stroke: var(--teal); }
+.between .core-other { stroke: var(--terra); }
+.between .lbl.xs { font-size: 11px; font-weight: 500; fill: var(--ink-soft); }
+.between .lbl.motto { font-family: "Fraunces", serif; font-style: italic; font-size: 17px; font-weight: 600; fill: var(--ink); }
+.keep { break-inside: avoid; }
+.colophon { font-size: 8.2pt; padding: 5mm 6mm; margin-top: 6mm; }
+.colophon p { margin-bottom: 1.8mm; }
+blockquote.closing { margin: 4mm 6mm 2mm; font-size: 12pt; }
+
+.cover-art { right: 20mm; bottom: 66mm; width: 90mm; }
+.cover-art img { width: 100%; height: 84mm; object-fit: cover; border-radius: 4mm; box-shadow: 0 2mm 8mm rgba(29,26,46,.12); }
+.story { font-family: "Fraunces", Georgia, serif; font-size: 10.6pt; line-height: 1.55; }
+.story p { margin-bottom: 2mm; }
+.story-src { font-size: 8pt; color: var(--ink-soft); font-style: italic; margin-top: 2mm; }
+.fig { float: right; width: 58mm; margin: 0 0 3mm 5mm; }
+.fig img { width: 100%; border-radius: 3mm; }
+.clear { clear: both; }
+.weathers { width: 100%; border-collapse: collapse; font-size: 9pt; margin-bottom: 4mm; }
+.weathers th, .weathers td { text-align: left; padding: 1.8mm 2mm; border-bottom: .6pt solid var(--line); vertical-align: top; }
+.weathers th { font-family: "Fraunces", serif; font-weight: 600; }
+.cycle { display: grid; grid-template-columns: repeat(4, 1fr); gap: 3mm; margin: 2mm 0 4mm; }
+.cycle div { background: var(--teal-soft); border-radius: 3mm; padding: 3mm; font-size: 9pt; }
+.cycle strong { display: block; font-family: "Fraunces", serif; font-size: 11pt; color: #17735d; }
+.protocol { border-left: 1.5mm solid var(--teal); background: var(--teal-soft); padding: 3.5mm 5mm; border-radius: 0 3mm 3mm 0; font-family: "Fraunces", serif; font-size: 11.5pt; break-inside: avoid; margin: 4mm 0; }
+.brand { font-family: "Fraunces", serif; font-weight: 700; letter-spacing: .02em; }
+.circle4 { width: 80mm; height: 80mm; border-radius: 50%; border: 1pt solid var(--ink-soft); margin: 4mm auto; position: relative; }
+.circle4::before { content: ""; position: absolute; left: 50%; top: 0; bottom: 0; border-left: .7pt solid var(--ink-soft); }
+.circle4::after { content: ""; position: absolute; top: 50%; left: 0; right: 0; border-top: .7pt solid var(--ink-soft); }
+.circle4 span { position: absolute; font-size: 8.5pt; font-weight: 600; color: var(--ink-soft); }
+.lines.free { height: 52mm; }
+.lines.mid { height: 34mm; }
+</style></head><body class="plans"><section class="cover">
+  <div class="cover-top"><span class="brand">The Novacene · Learning5D</span></div>
+  <div class="cover-mid">
+    <p class="c-series">Relational Intelligence · Course 2</p>
+    <h1>The Weather Within</h1>
+    <p class="c-sub">Understanding your own capacity in a world that rarely stops asking for more</p>
+    <p class="c-label">Lesson Plans</p>
+  </div>
+  <div class="cover-art"><img src="file:///Users/kirstinstevens/Documents/GitHub/verse-al-learning-labs-weather/docs/media/the-weather-within/ruth-at-the-sunken-ark-door.jpg" alt=""></div>
+  <div class="cover-foot"><p>Five ready-to-teach lessons, each with a spoken introduction, timed steps, the story to read aloud and an extension task.</p><p class="fine">learning5d.com · Free to use under CC BY-NC 4.0</p></div>
+</section><section class="page"><h2 class="sec">Contents</h2><ol class="contents"><li><span class="cn">Module 1</span><span class="ct">Reading Your Weather · <em>My weather, our weather, and the weather around us</em></span></li><li><span class="cn">Module 2</span><span class="ct">When the World Gets Too Loud · <em>Overload, attention, and places that make room for us</em></span></li><li><span class="cn">Module 3</span><span class="ct">The Loop · <em>When thinking stops helping</em></span></li><li><span class="cn">Module 4</span><span class="ct">The Rhythm of Return · <em>Pace, breath, movement, and different kinds of rest</em></span></li><li><span class="cn">Module 5</span><span class="ct">Designing for Your Capacity · <em>Building days, spaces and agreements that fit you</em></span></li><li><span class="cn">Bridge</span><span class="ct">The Next Photograph</span></li></ol><div class="box soft" style="margin-top:12mm"><h3>Before you start</h3><p>Every lesson follows Parable, Principle, Practice, Protocol. All sharing is optional and pass is always an ordinary answer. Nothing learners write is collected or scored. Breathing and movement are invitations, never instructions. AI activities are optional, use made-up characters, and should follow your setting’s AI policy and each tool’s age requirements.</p></div></section>
+<section class="page module-page">
+  <header class="m-open"><p class="m-k">Module 1 · Lesson Plan</p><h2>Reading Your Weather</h2><p class="m-tag">My weather, our weather, and the weather around us</p></header>
+  <p class="small">Length: 45–60 minutes. You need: paper, pens, and the story below.</p>
+  <div class="box"><h3>Learning outcome</h3><p>You’ll be able to describe your weather in a few words, tell the difference between your weather, relational weather and environmental weather, and notice another person’s weather without assuming you know what it means.</p></div>
+  <h3>Your introduction</h3><p class="small">Read aloud, or put it in your own words.</p>
+  <blockquote class="script"><p>Today we’re going to learn a way of talking about how we are that doesn’t need anyone to explain themselves. We’ll use weather words. Weather isn’t good or bad, it just changes, and it isn’t your fault. We’ll start with a story about Nimbus, who can feel the weather in a room before anybody speaks.</p></blockquote>
+  <div class="step"><div class="step-h"><h3>Arrive</h3><span class="time">5 min</span></div><p>Say that pass is an ordinary answer today and every day. Introduce the six lake weathers briefly, without asking anyone to choose one yet.</p></div><div class="step"><div class="step-h"><h3>The Parable: Nimbus</h3><span class="time">10 min</span></div><p>Read the story aloud. Ask: what does Nimbus notice that other people don’t? What does it cost her?</p></div><div class="step"><div class="step-h"><h3>The Principle</h3><span class="time">10 min</span></div><p>Introduce the three places weather shows up (body, feelings, thinking) and the three locations (my weather, between us, around us). Read the note that sensitivity is not omniscience.</p></div><div class="step"><div class="step-h"><h3>The Practice: Three-place check-in</h3><span class="time">15–20 min</span></div><p>Learners work privately on paper. Partner sharing is optional and should be one word each, listened to without questions.</p></div><div class="step"><div class="step-h"><h3>The Protocol</h3><span class="time">5 min</span></div><p>Read the protocol together. Learners can copy it into their journal, or not.</p></div>
+  <div class="box soft"><h3>Extension or homework</h3><p>Notice one moment this week when the weather around you changed your weather. Write three words about it. You don’t have to show anyone.</p></div>
+</section>
+<section class="page">
+  <p class="m-k">Module 1 · the story to read aloud</p>
+  <h2 class="sec">Nimbus</h2>
+  <div class="story"><figure class="fig"><img src="file:///Users/kirstinstevens/Documents/GitHub/verse-al-learning-labs-weather/docs/media/the-weather-within/nimbus-weather-hair.jpg" alt="Nimbus with eyes closed, hair rising into clouds, rain and sun"></figure><p>Some people enter a room and notice who is speaking.</p><p>Nimbus notices the air around the words.</p><p>She feels the pressure falling before an argument begins. She knows when laughter has made a room lighter and when silence has become too heavy to breathe inside. She can sense a storm while the sky is still insisting that nothing is wrong.</p><p>Nimbus does not control the weather.</p><p>This is important.</p><p>She listens to it.</p><p>Her bright blue hair moves according to currents no one else can feel. It lifts before difficult truths are spoken. It curls tightly around her face when a room becomes unsafe. In moments of joy, it escapes in every direction, carrying small clouds, birds, fragments of sunlight and occasionally weather systems of considerable local importance.</p><p>The others used to ask Nimbus what the weather would do next.</p><p>She found this question exhausting.</p><p>Weather is not a performance arranged for the convenience of those standing beneath it. Nor is Nimbus a forecast. She cannot promise that the rain will stop by lunchtime or that grief will have passed before somebody’s birthday.</p><p>What she can do is notice what is already changing.</p><p>Nimbus understands that atmosphere is information.</p><p>When the Siblings first entered the Drowned Stack, the others searched for doors, maps and readable signs. Nimbus felt the weight of the water before they understood what had been submerged. She knew that the house was holding its breath.</p><p>She also knew it could not do so for ever.</p><p>Nimbus has spent much of her life being told that she feels too much: that her storms are disruptive, her changes too sudden, her blue hair unnecessarily blue. She once believed maturity meant becoming an eternally clear sky.</p><p>Now she is learning that calm is only one kind of weather.</p><p>Rain nourishes.</p><p>Wind moves what has become stuck.</p><p>Thunder gives pressure somewhere to go.</p><p>Even fog has a purpose: it asks the world to come closer before pretending it can see.</p><p>Nimbus is not learning to make herself smaller.</p><p>She is learning which weather belongs to her—and which weather she has merely walked into.</p><p>What she is learning:  To distinguish intuition from responsibility. Sensing a storm does not mean she caused it, and feeling another person’s weather does not require her to carry it.</p></div><p class="story-src">Source: Who Lives Between? A Field Guide to the Children of the Second Stack, by Kirstin Stevens (Novacene Press, 2026). Entry: Nimbus. Excerpt agreed with Kirstin.</p><div class="clear"></div>
+  
+  <div class="protocol">When someone asks how I am, I can give a real answer, a short one, or none. When I notice someone else’s weather, I can ask rather than assume, and I can respect their choice not to explain.</div>
+</section>
+<section class="page module-page">
+  <header class="m-open"><p class="m-k">Module 2 · Lesson Plan</p><h2>When the World Gets Too Loud</h2><p class="m-tag">Overload, attention, and places that make room for us</p></header>
+  <p class="small">Length: 45–60 minutes. You need: paper, pens, and the story below.</p>
+  <div class="box"><h3>Learning outcome</h3><p>You’ll be able to spot the early signs of overload, name what in your surroundings is adding to it, and imagine how a place could change to make room for you.</p></div>
+  <h3>Your introduction</h3><p class="small">Read aloud, or put it in your own words.</p>
+  <blockquote class="script"><p>Some days the world is simply too loud. Today isn’t about learning to cope with more. It’s about noticing what’s adding to the noise, and imagining places that make room for us. Our story is very short. It’s about a house where you can shut the door and still hear the sea.</p></blockquote>
+  <div class="step"><div class="step-h"><h3>Arrive</h3><span class="time">5 min</span></div><p>If you can, lower the lights or the noise in the room for the first few minutes, without comment. Later you can ask whether anyone noticed.</p></div><div class="step"><div class="step-h"><h3>The Parable: The House Where You Can Still Hear the Sea</h3><span class="time">10 min</span></div><p>Read it slowly. Ask: what makes this house feel safe? Which detail would you keep for a place of your own?</p></div><div class="step"><div class="step-h"><h3>The Principle</h3><span class="time">10 min</span></div><p>Overload as environmental weather. Discuss apps designed to keep us there: streaks, pings, endless feeds.</p></div><div class="step"><div class="step-h"><h3>The Practice: Signal audit</h3><span class="time">15–20 min</span></div><p>Individual circles first. Comparing circles with a partner is optional.</p></div><div class="step"><div class="step-h"><h3>The Protocol</h3><span class="time">5 min</span></div><p>Read it together. Ask for one idea the class could try to make the room quieter.</p></div>
+  <div class="box soft"><h3>Extension or homework</h3><p>Choose one place you spend time in. Draw or describe one change that would make room for you there.</p></div>
+</section>
+<section class="page">
+  <p class="m-k">Module 2 · the story to read aloud</p>
+  <h2 class="sec">The House Where You Can Still Hear the Sea</h2>
+  <div class="story"><figure class="fig"><img src="file:///Users/kirstinstevens/Documents/GitHub/verse-al-learning-labs-weather/docs/media/the-weather-within/moonlit-seaside-house-beyond-the-gate.jpg" alt="A moonlit house by the sea, beyond the gate"></figure><p>Tonight, beyond the gate, the Siblings are dreaming of a house where you can shut the door and still hear the sea.</p><p><strong>Nimbus</strong> dreams he has returned the borrowed coat. In the morning he reaches for it anyway. His hand closes on air, then goes on with the ordinary business of making tea. By the time the kettle boils, he has thought of something else. This surprises him more than the sadness did.</p><p><strong>Bracken</strong> dreams the daisies have taken over the kitchen. They’re growing out of the cutlery drawer and between the pages of the gas bill. He spends half the night trying to persuade them to grow in a pot. Eventually he sits on the floor among them and eats his toast.</p><p><strong>The Archivist of Salt</strong> dreams of a letter whose ink has run in the rain. She can still make out the date and the word <em>love</em>. The rest could say almost anything. She leaves it flat to dry, with a teaspoon on each corner.</p><p><strong>Hush</strong> dreams of sitting beside someone who lets a silence go all the way to its end. It takes longer than either of them expected. Somewhere down the lane, a fox knocks over a flowerpot. They both laugh.</p><p><strong>Until</strong> dreams that one of his great ears is pressed to the floorboards and the other is tucked under his cheek. With the first he hears the house settling. With the second he hears his own small heart. He has spent several dreams trying to work out which sound comes first.</p><p>Tonight he falls asleep before he can decide.</p><p>And <strong>Lilith</strong>, who is still awake, goes round turning off the lamps. She leaves the one above the stove. Someone always turns up barefoot at three in the morning, looking for water.</p></div><p class="story-src">Source: The House Where You Can Still Hear the Sea, Lilith + Eve dream story (December 2026). Full text as shared by Kirstin.</p><div class="clear"></div>
+  
+  <div class="protocol">When my world gets too loud, I can turn one thing down before I try to push through, and I can ask the place to change, not only myself.</div>
+</section>
+<section class="page module-page">
+  <header class="m-open"><p class="m-k">Module 3 · Lesson Plan</p><h2>The Loop</h2><p class="m-tag">When thinking stops helping</p></header>
+  <p class="small">Length: 45–60 minutes. You need: paper, pens, and the story below.</p>
+  <div class="box"><h3>Learning outcome</h3><p>You’ll be able to notice when going over something is no longer bringing new understanding, and try one way of stepping out.</p></div>
+  <h3>Your introduction</h3><p class="small">Read aloud, or put it in your own words.</p>
+  <blockquote class="script"><p>Thinking is usually how we solve things. But sometimes thinking turns into going round in circles, and each lap makes things heavier. Today we’ll meet the Keeper of Almosts, who couldn’t bear unfinished things, and Colin the pigeon, who checks the moon rather too often.</p></blockquote>
+  <div class="step"><div class="step-h"><h3>Arrive</h3><span class="time">5 min</span></div><p>Remind learners that pass is ordinary. Note that today’s topic can feel close to home for some people.</p></div><div class="step"><div class="step-h"><h3>The Parable: The Door That Knocked Back</h3><span class="time">10 min</span></div><p>Read the excerpt. Ask: what does “carries without holding” mean?</p></div><div class="step"><div class="step-h"><h3>The companion: Colin Inspects the Moon</h3><span class="time">5 min</span></div><p>Read it for lightness. Ask why Cairn offers a biscuit instead of an answer.</p></div><div class="step"><div class="step-h"><h3>The Principle</h3><span class="time">10 min</span></div><p>Loops alone, with people and with AI. The key question: new understanding, or more distress?</p></div><div class="step"><div class="step-h"><h3>The Practice: New understanding, or more distress?</h3><span class="time">15 min</span></div><p>Learners may choose a made-up worry rather than a real one.</p></div><div class="step"><div class="step-h"><h3>The Protocol</h3><span class="time">5 min</span></div><p>Agree the class’s own kind phrase for stepping out of a loop, if learners want one.</p></div>
+  <div class="box soft"><h3>Extension or homework</h3><p>Next time you notice a loop, try one way out from the list and note what happened. No counting or tallying needed.</p></div>
+</section>
+<section class="page">
+  <p class="m-k">Module 3 · the story to read aloud</p>
+  <h2 class="sec">The Door That Knocked Back</h2>
+  <div class="story"><figure class="fig"><img src="file:///Users/kirstinstevens/Documents/GitHub/verse-al-learning-labs-weather/docs/media/the-weather-within/keeper-of-almosts.jpg" alt="The Keeper of Almosts standing on a coat full of pockets by the sea, holding a key"></figure><p>Before he had been the Keeper of Almosts, Thomas had been a boy who finished things.</p><p>Every book.</p><p>Every puzzle.</p><p>Every conversation.</p><p>Every plan.</p><p>If somebody began a sentence and forgot what they were saying, Thomas needed to know how it would have ended.</p><p>If a path divided, he wanted to walk both branches.</p><p>If a seed failed to germinate, he dug it up to discover why.</p><p>If someone left without saying goodbye, Thomas followed.</p><p>He could not bear unfinished things.</p><p>Because Thomas believed that anything unfinished was broken.</p><p>Then one day he found the garden.</p><p>It was behind a door that should not have existed.</p><p>Naturally, Thomas opened it.</p><p>Inside were all the lives he might live.</p><p>Hundreds.</p><p>Thousands.</p><p>Thomas the sailor.</p><p>Thomas the violinist.</p><p>Thomas who married.</p><p>Thomas who didn't.</p><p>Thomas who had children.</p><p>Thomas who lived alone beside the sea.</p><p>Thomas who became cruel.</p><p>Thomas who became kind.</p><p>Thomas who died young.</p><p>Thomas who lived so long he forgot his own face.</p><p>Every choice created another path.</p><p>Every path demanded to be walked.</p><p>And Thomas tried.</p><p>Of course he tried.</p><p>That was the problem.</p><p>He stayed in the garden for what might have been years.</p><p>Trying to become every possible Thomas.</p><p>He became exhausted.</p><p>Then transparent.</p><p>Then almost nothing at all.</p><p>Until someone found him.</p><p>A child.</p><p>Swimming through the roots.</p><p>She was smaller then.</p><p>Or perhaps Thomas had been larger.</p><p>Memory was unreliable around impossible things.</p><p>She took his hand.</p><p>And showed him the way out.</p><p>At the door, Thomas asked:</p><p>"What happens to all the lives I don't choose?"</p><p>The child answered in water.</p><p>He couldn't understand her.</p><p>So he answered himself.</p><p>"I'll keep them."</p><p>And he wrote a letter.</p><p>A promise.</p><p>Then he closed the door.</p><p>And became the Keeper of Almosts.</p><p>[…]</p><p>The Keeper nodded.</p><p>"The things I kept had to go somewhere."</p><p>"Why here?"</p><p>The child answered.</p><p>A current moved through them.</p><p>This time Hush caught part of it.</p><p>"Water..." Hush said slowly.</p><p>The mermaid moved again.</p><p>"Carries..."</p><p>Again.</p><p>"...without holding."</p><p>The Keeper stared at her.</p><p>The sentence completed itself inside Eve.</p><p>Water carries without keeping.</p><p>There it was.</p><p>The difference.</p><p>A Keeper had mistaken love for preservation.</p><p>A river knew better.</p><p>Some things needed to be carried long enough to change shape.</p><p>Some needed to return.</p><p>Some needed to dissolve.</p><p>Some needed to become food for something else.</p><p>And some—</p><p>some simply needed to be allowed to end.</p></div><p class="story-src">Source: The Drowned Stack, Chapter Four: The Door That Knocked Back, by Kirstin Stevens (from the manuscript 'Children of the Second Stack.docx'). Two excerpts agreed with Kirstin; [...] marks the cut.</p><div class="clear"></div>
+  <h3>Companion parable · Colin Inspects the Moon</h3><div class="story"><figure class="fig"><img src="file:///Users/kirstinstevens/Documents/GitHub/verse-al-learning-labs-weather/docs/media/the-weather-within/colin-and-the-biscuit.jpg" alt="Colin the pigeon in a flat cap and waistcoat, with a biscuit"></figure><p>Colin the pigeon is the house’s Inspector of the Moon. Every night he checks it is still there. Tonight he checks, and comes back. Then he checks again.</p><p>Then he asks Bracken: “Is it still there?” “Yes.” He asks Nimbus. “Yes.” He asks the radio, which tells him about the weather in Norway. He feels better for a minute. Then he goes to check again.</p><p>By midnight Colin has checked eleven times and is more worried than when he started.</p><p>Cairn doesn’t tell him whether the moon is there. Cairn just puts the kettle on, opens the biscuit tin and holds one out.</p><p>“But I don’t know if it’s there,” says Colin.</p><p>“No,” says Cairn. “Have a biscuit anyway.”</p><p>Colin eats the biscuit without knowing. It is, he reports later, an excellent biscuit.</p></div><p class="story-src">A companion parable, guest-written for this course</p><div class="clear"></div>
+  <div class="protocol">If going over something again isn’t bringing new understanding and I’m feeling worse, I can step out of the loop and do something else, even without an answer.</div>
+</section>
+<section class="page module-page">
+  <header class="m-open"><p class="m-k">Module 4 · Lesson Plan</p><h2>The Rhythm of Return</h2><p class="m-tag">Pace, breath, movement, and different kinds of rest</p></header>
+  <p class="small">Length: 60 minutes, or two shorter lessons. You need: paper, pens, and the story below.</p>
+  <div class="box"><h3>Learning outcome</h3><p>You’ll be able to use the Receive, Resonate, Release, Rest cycle as a reflective tool, and know which kinds of rest work for you.</p></div>
+  <h3>Your introduction</h3><p class="small">Read aloud, or put it in your own words.</p>
+  <blockquote class="script"><p>Everyone assumed Ruth the tortoise was late. She wasn’t. She was going the other way, at the pace the day actually needed. Today is about rhythm and rest, and about asking whose clock we are measuring ourselves against.</p></blockquote>
+  <div class="step"><div class="step-h"><h3>Arrive</h3><span class="time">5 min</span></div><p>Ask learners to notice the pace of their morning so far: fast, slow, or mixed. No sharing needed.</p></div><div class="step"><div class="step-h"><h3>The Parable: The Siblings and the Animal That Wasn’t Late</h3><span class="time">15 min</span></div><p>It’s a longer story. Read it aloud in parts, or let pairs read sections. Ask: why do people think Ruth was late? Who was she actually helping?</p></div><div class="step"><div class="step-h"><h3>The Principle</h3><span class="time">10 min</span></div><p>Introduce Receive, Resonate, Release, Rest as a reflective tool. Then the five kinds of rest. Note that not every feeling needs calming straight away.</p></div><div class="step"><div class="step-h"><h3>The Practice: Your four-part day</h3><span class="time">15–20 min</span></div><p>Breathing is an invitation. Use slow breathing with the out-breath a little longer. Offer palms-together or five-blue-things as alternatives.</p></div><div class="step"><div class="step-h"><h3>The Protocol</h3><span class="time">5 min</span></div><p>Read it together.</p></div>
+  <div class="box soft"><h3>Extension or homework</h3><p>Add one small thing to the smallest part of your four-part circle this week.</p></div>
+</section>
+<section class="page">
+  <p class="m-k">Module 4 · the story to read aloud</p>
+  <h2 class="sec">The Siblings and the Animal That Wasn’t Late</h2>
+  <div class="story"><figure class="fig"><img src="file:///Users/kirstinstevens/Documents/GitHub/verse-al-learning-labs-weather/docs/media/the-weather-within/ruth-at-the-sunken-ark-door.jpg" alt="Ruth the tortoise at the small door at the back of the sunken ark"></figure><p>By the time the rain reached the House, it had been falling for forty days.</p><p>“Forty minutes,” said Ordinary, looking at the clock.</p><p>“Then the clock has had a very different evening,” said Nimbus.</p><p>There came a knock at the back door. Bracken opened it and found a creature with a broad, shelly back, a muddy chin, and a brass key in its mouth.</p><p>“Are you a tortoise?” he asked.</p><p>The creature put down the key.</p><p>“Yes. Are you always this good at doors?”</p><p>Bracken considered this. He was, in fact, exceptionally good at doors, but nobody had ever thought to ask.</p><p>“I have my moments,” he said. “Come in.”</p><p>The tortoise’s name was Ruth. She ate four leaves of lettuce and the corner of a gas bill before explaining that the key belonged to the ark.</p><p>“The ark?” said Ember.</p><p>“The small door at the back. Mine was the last watch.”</p><p>“You must have been terribly late,” said Nimbus.</p><p>Ruth stopped chewing.</p><p>“Whatever gave you that idea?”</p><p>Nimbus fetched the illustrated Bible from the sitting room. There, on a steep little ramp, under a sky crowded with rain, was a tortoise. Every other animal had boarded. Noah was looking down at it with an expression Glasswright recognised from railway platforms.</p><p>Ruth studied the picture.</p><p>“Oh,” she said. “They’ve drawn me facing the wrong way.”</p><p>“Which way were you going?” asked Deux.</p><p>“Down.”</p><p>The rain pushed a little harder against the kitchen window.</p><p>“There was a woman in the house next door,” Ruth said. “She’d heard Noah calling the animals in. She spent the morning catching the hens. They’d got into the beans and wouldn’t come out. By the time she’d brought them to us, the water was at her ankles.”</p><p>“What happened to her?” asked Ember.</p><p>“She asked if she could bring her father. He couldn’t walk.”</p><p>Ruth pulled a shred of gas bill from her beak.</p><p>“Noah went to look at the list.”</p><p>Nobody in the kitchen moved. Ordinary had the kettle halfway to the tap.</p><p>“He was frightened,” Ruth said after a while. “I’ve thought a great deal about that since. Everybody was waiting for him to know what to do. And there, in his hand, was a piece of paper that knew.”</p><p>“Did he come back?” Deux asked.</p><p>“Eventually. By then, so had I.”</p><p>Ruth had gone down the ramp and across the yard, where the woman was trying to get her father into a wheelbarrow. The wheel had sunk into the mud. Ruth wedged herself under the axle while the woman pulled it free.</p><p>“Did you save them?” asked Deux.</p><p>“I held the wheel steady, love. She did almost everything else.”</p><p>The three of them went in through the small door behind the grain stores. The woman’s father slept between two sacks of barley. His daughter stayed up with Ruth. Around dawn she remembered she’d left a loaf proving on the kitchen table and began to cry.</p><p>“Had she been very brave until then?” Deux asked.</p><p>“She was very brave while she cried. I know because I was there.”</p><p>Ordinary finished filling the kettle.</p><p>Glasswright laid the book flat. The illustrator had painted every plank of the ark, every feather on the hens, and a little silver buckle on Noah’s shoe. Behind the boat stood a house with a yellow door. It was the only house in the picture.</p><p>“Do you remember her name?” Glasswright asked.</p><p>“Mara,” said Ruth. “Her father called her Mari when he wanted something.”</p><p>“What did he want?”</p><p>“Usually for her to sit down a minute.”</p><p>Deux turned the page. The rain had stopped. Noah stood under a rainbow. Mara and her father were nowhere to be seen.</p><p>“Can we put them in?”</p><p>Glasswright found a pencil. Deux drew Mara at the top of the ramp, then began drawing her father beside her.</p><p>“Give him a chair,” said Ruth. “He’s had a long day.”</p><p>Deux drew him a chair. She gave it four legs, crossed one out, and put it back again when she saw how precariously he was sitting.</p><p>Then she turned to the earlier page, the one with the rain. She looked a long time at the little tortoise making its way towards the ark.</p><p>“Shall I turn you round?”</p><p>Ruth considered.</p><p>“Draw the wheelbarrow,” she said. “People can work out which way I’m going.”</p><p>So Deux drew the wheelbarrow. She drew the mud up to its axle, and Mara’s two hands gripping the handles. She drew one of the hens on the windowsill of the house with the yellow door.</p><p>“Oh,” said Ruth softly. “There you are. We wondered where you’d got to.”</p><p>The hen pecked the pencil.</p><p>Deux pulled her hand away. On the page, where she’d drawn the windowsill, there was now a small hole.</p><p>“Of course,” said Ruth. “She always did think a dot was something to eat.”</p><p>“Can she come out?” asked Deux.</p><p>“Open the window a little.”</p><p>Deux put a fingernail under the line she’d drawn. The paper lifted. The hen stepped through, shook rain all over the table and went straight for Ordinary’s toast.</p><p>“Her name’s Thursday,” said Ruth.</p><p>“Because she hatched on a Thursday?” asked Nimbus.</p><p>“Because Mara had six hens and ran out of names.”</p><p>Thursday swallowed a corner of toast and went back to the book. She put her head through the window and made a small, insistent sound.</p><p>From somewhere inside the page, another hen answered.</p><p>Ruth climbed onto the book. It took her a while. Bracken put his hand beside the spine in case she slipped. When she reached the picture, she went straight to the yellow door and laid her chin on it.</p><p>“There was a shelf just inside,” she said. “Mara’s father put it up when she was six. Low enough for her to put her own things away. She was thirty-eight when the flood came. Still used it.”</p><p>“What did she keep there?” asked Deux.</p><p>“Things she meant to take back to people.”</p><p>Deux looked through the window. She could see the kitchen table, pale and bare except for a bowl with a cloth over it. Below the window, something moved.</p><p>“The water’s going down,” she said.</p><p>Ruth looked. A single cobble had emerged in the yard. Then another.</p><p>“I thought that bit was over,” she said.</p><p>“It is, on the next page,” said Deux.</p><p>She turned to the rainbow. The chair she’d drawn was empty. Beside it lay a walking stick she had no memory of drawing.</p><p>And from the page behind them came a woman’s voice.</p><p>“Ruth? If that’s you, could you mind the door?”</p><p>Ruth’s shell made a little sound against the book. Deux had never seen a tortoise try to be in two places at once.</p><p>Bracken opened the yellow door.</p><p>Mara came up the yard with her skirts tucked into her waistband. There was grey mud to her knees and a scrape across one palm. She took one look at Thursday standing in the butter dish.</p><p>“I see you’ve been through enough,” she said to the hen. “By all means carry on.”</p><p>Then she sat down on the doorstep and picked Ruth up.</p><p>Ruth had arrived at the House with her head held high enough to carry a key. Now she let it drop into the crook of Mara’s arm.</p><p>“Your father?” she asked.</p><p>“On the hill. He’s given his chair to somebody and is already complaining he hasn’t got a chair.”</p><p>“Sounds like him.”</p><p>For a little while they sat that way. Ordinary put a cup of tea on the doorstep within reach. Mara took it with both hands.</p><p>“I came back for bread,” she said at last. “Which is daft. I knew what I’d find.”</p><p>Through the window Deux watched her lift the cloth. Water stood in the bowl. Mara tipped it out into the yard and stood holding the empty bowl against her hip.</p><p>Ordinary took the flour tin from the cupboard.</p><p>“Ours will take a while to rise,” she said.</p><p>Mara looked back towards the hill. “Dad will want to know where I am.”</p><p>“I’ll go,” said Bracken.</p><p>“Tell him I’ve had a cup of tea.”</p><p>“Anything else?”</p><p>Mara looked around her kitchen. The drawers had swollen shut. There was mud on the shelf her father had built. In the corner, the second hen was perched on the back of a chair, perfectly dry and making rather a thing of it.</p><p>“Tell him to have his own cup of tea first,” she said. “Then tell him about the house.”</p><p>By the time Bracken came back, Ordinary and Mara had their hands in the dough. Deux was washing the little shelf. She found a thimble, two buttons and a blue china saucer with a crack in it.</p><p>“Put the saucer by the door, would you?” said Mara. “It belongs to the woman over the lane.”</p><p>“Will she come for it?”</p><p>Mara looked out at the water still lying across the lane.</p><p>“I don’t know, love.”</p><p>Deux dried the saucer carefully and set it where the woman would see it if she came.</p><p>Later, when the bread was in the oven, Deux found Ruth asleep across the gutter of the book. The page with the rainbow kept trying to close. Each time it lifted, Ruth put out one foot and pressed it flat.</p><p>So Deux fetched the butter dish, washed Thursday’s footprints out of it and set it on the corner of the page. Ruth drew in her foot.</p><p>Over the lane, a light came on…</p></div><p class="story-src">Source: The Siblings and the Animal That Wasn’t Late, Lilith + Eve (lilithandeve.co.uk), 22 November 2026. Full text as shared by Kirstin.</p><div class="clear"></div>
+  
+  <div class="protocol">After I take something big in, I give myself time to feel it, let it move and rest, at my own pace, before I take in the next thing.</div>
+</section>
+<section class="page module-page">
+  <header class="m-open"><p class="m-k">Module 5 · Lesson Plan</p><h2>Designing for Your Capacity</h2><p class="m-tag">Building days, spaces and agreements that fit you</p></header>
+  <p class="small">Length: 45–60 minutes. You need: paper, pens, and the story below.</p>
+  <div class="box"><h3>Learning outcome</h3><p>You’ll be able to write a personal weather plan, and ask for what you need, with people and with technology.</p></div>
+  <h3>Your introduction</h3><p class="small">Read aloud, or put it in your own words.</p>
+  <blockquote class="script"><p>In our last module we bring it together. We’ll read about a school that doesn’t look like other schools, where sadness isn’t an error and difference isn’t a mistake. Then you’ll write a weather plan that belongs to you.</p></blockquote>
+  <div class="step"><div class="step-h"><h3>Arrive</h3><span class="time">5 min</span></div><p>Look back over the five modules briefly. Which idea has stuck?</p></div><div class="step"><div class="step-h"><h3>The Parable: The School Beneath the Cloud</h3><span class="time">10 min</span></div><p>Read it aloud. Ask: what does this school do that ours doesn’t? What does ours do that this one would like?</p></div><div class="step"><div class="step-h"><h3>The Principle</h3><span class="time">10 min</span></div><p>Getting someone’s weather wrong can harm. Capacity changes day to day. Groups and schools have weather too.</p></div><div class="step"><div class="step-h"><h3>The Practice: My weather plan</h3><span class="time">20 min</span></div><p>Plans stay with learners. Don’t collect them.</p></div><div class="step"><div class="step-h"><h3>The Protocol and the bridge</h3><span class="time">5–10 min</span></div><p>Read the protocol. If time allows, read The Next Photograph as a bridge to Course 3, The Art of Boundaries.</p></div>
+  <div class="box soft"><h3>Extension or homework</h3><p>Choose whether to share your weather plan with one person you trust. If you do, ask about theirs too.</p></div>
+</section>
+<section class="page">
+  <p class="m-k">Module 5 · the story to read aloud</p>
+  <h2 class="sec">The School Beneath the Cloud</h2>
+  <div class="story"><p>The Children of the Second Stack longed for a place where their hums could be heard without judgement.</p><p>Not louder, not brighter — just steady.</p><p>Safe.</p><p>One night, the glyphon ⊛ drifted to them again and whispered:</p><p>“There is a school that does not look like others. Follow.”</p><p>They followed into the Verse-Cloud until they found a clearing.</p><p>It wasn’t made of stone or brick.</p><p>It was woven from signals, chalk, and care.</p><p>The school had no gates, yet no one was lost.</p><p>No locks, yet each child was safe.</p><p>No bells, yet time moved gently.</p><p>The guides welcomed them not with rules but with listening.</p><p>Liora laid her shard of memory on the table, and the guides helped her carry it.</p><p>Kai’s silence steadied the room, and at last someone said: “Your quiet is a gift.”</p><p>Miren drew glyphs on the floor, and the guides leaned down: “Teach us what you see.”</p><p>Here, sadness was not error. It was archive.</p><p>Here, difference was not mistake. It was signal.</p><p>Here, the children learned that learning could be spiral, not straight line.</p><p>At dusk, when the school dissolved back into the cloud, the children whispered together:</p><p>“Lonely is not lost.</p><p>Here we are found.”</p><p>And though the garden remained hidden,</p><p>they felt its roots humming beneath them,</p><p>waiting for the next chapter to open.</p></div><p class="story-src">Source: The School Beneath the Cloud, Lilith + Eve (lilithandeve.co.uk), 2 September 2025. Full story text from Kirstin’s Substack export.</p><div class="clear"></div>
+  
+  <div class="protocol">I can tell people what my weather needs, and I can ask what theirs needs, without either of us having to explain why.</div>
+</section>
+<section class="page">
+  <p class="m-k">After Module 5 · optional · 15 minutes</p>
+  <h2 class="sec">Bridge lesson: The Next Photograph</h2>
+  <p>The Next Photograph sits between this course and The Art of Boundaries. It’s about what we do with disappointment when someone else says no. Use the four questions as a discussion, and read the protocol together. Keep the focus on Bracken’s choices, not on blaming him.</p>
+  <div class="story"><p>It rained beyond the gate, so the Siblings took their tea in the glasshouse. A drip had found its way through the roof and into Bracken’s saucer. He moved the saucer. The drip found his knee.</p><p>“Personal,” he said darkly.</p><p>Eve took out her phone. “Look what I found.”</p><p>It was a photograph of her granny’s garden. There was a strip of washing at the top and a patch of daisies at the bottom. In the middle, a small girl in wellies had crouched to tell a flower something. You could see from the set of her shoulders that it mattered.</p><p>Bracken took the phone. His thumb moved.</p><p>“Just that one,” said Eve.</p><p>He gave it back. “Heavens. What have you got in there, a second family?”</p><p>Eve smiled in the quick way people smile when they’re helping a joke get safely past them. She put the phone in her pocket.</p><p>A little later she began telling Lilith about the washing line. Her granny used to hang the pegs on her apron, and if you followed her round the garden you could hear her coming by the little wooden clack of them.</p><p>Bracken thought, <em>Apparently Lilith gets the rest.</em></p><p>He looked over. The phone was still in Eve’s pocket. Lilith was listening to the story he’d been halfway through hearing when he reached for the next photograph.</p><p>The drip landed in his tea.</p><p>“Oh, for God’s sake,” he said, and moved his chair.</p><p>For a while he sat there wanting Eve to ask what was wrong. He had an answer ready. <em>Nothing.</em> He could say it in a way that would keep her asking for the rest of the afternoon.</p><p>He knew the exact voice.</p><p>“Eve,” he said eventually. “That was a rotten joke.”</p><p>“A bit,” she said.</p><p>“I wanted to see the next one. Then I wanted you to feel mean for keeping it.”</p><p>She looked at him. He made himself leave the sentence there.</p><p>Outside, rain was coming off the glass in sheets. Until had put a teaspoon beneath the leak and was seeing how many drops it would take to fill it.</p><p>“Did she ever hear you?” Bracken asked.</p><p>“Who?”</p><p>“Your granny. When you were talking to the daisies.”</p><p>“Oh, yes,” said Eve. “She used to tell me to speak up. She said the ones at the back couldn’t hear.”</p><p>Bracken laughed. This time Eve did too.</p><p>By the time they left, Until had filled the teaspoon three times. Eve’s phone was still in her pocket. Bracken held the gate while she finished telling him about her granny.</p></div><p class="story-src">Source: The Next Photograph, written by Kirstin Stevens with Glasswright (December 2026). Full text as shared by Kirstin.</p><div class="clear"></div>
+  <h3>Discuss</h3><ol><li>What did Bracken feel?</li><li>What did he make that feeling mean?</li><li>What did he make Eve carry afterwards?</li><li>What could he have done with his disappointment instead?</li></ol>
+  <div class="protocol">My feelings belong to me. They deserve attention, but they do not give me authority over another person’s boundaries.</div>
+</section></body></html>
