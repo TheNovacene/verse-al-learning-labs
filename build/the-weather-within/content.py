@@ -210,12 +210,13 @@ MODULES = [
         "title": "The Rhythm of Return",
         "tagline": "Pace, breath, movement, and different kinds of rest",
         "outcome": "You’ll be able to use the Receive, Resonate, Release, Rest cycle as a reflective tool, and know which kinds of rest work for you.",
-        "parable": placeholder(
-            "The Siblings and the Animal That Wasn’t Late",
-            "Lilith + Eve, 22 November 2026 (paid post)",
-            "The tortoise story. It questions the idea that there is one correct pace for moving through the world, and opens up rest, natural rhythms, urgency, and whose clock we are measuring ourselves against."),
+        "parable": {
+            "title": "The Siblings and the Animal That Wasn’t Late",
+            "text": story("the-animal-that-wasnt-late.txt"),
+            "source": source("the-animal-that-wasnt-late.txt"),
+        },
         "principle": [
-            "There isn’t one right speed for living. Healthy systems move in rhythms, not straight lines. Verse-Nerves, the agent version of this course, uses a four-part cycle that you can borrow to notice your own rhythm:",
+            "Everyone assumed Ruth was late. She wasn’t. She was going the other way, at the pace the day actually needed, holding a wheel steady in the mud. There isn’t one right speed for living, and it’s worth asking whose clock you’re measuring yourself against. Healthy systems move in rhythms, not straight lines. Verse-Nerves, the agent version of this course, uses a four-part cycle that you can borrow to notice your own rhythm:",
             "CYCLE",
             "Rest isn’t just sleep. There’s <strong>body rest</strong> (lying down, stretching), <strong>sensory rest</strong> (quiet, dim light, no screens), <strong>social rest</strong> (time alone, or with someone easy), <strong>creative rest</strong> (doing something just for the joy of it) and <strong>thinking rest</strong> (letting your mind wander).",
             "Not every feeling needs calming straight away. Anger can be telling you something true. Grief can need space more than fixing. Stillness isn’t comfortable for everyone. Moving your body can help you feel better in lots of ways, but research suggests that venting anger by shouting or hitting things tends to keep it going; slower activities that bring your energy down usually help more.",
@@ -345,7 +346,7 @@ PROVENANCE = {
 }
 
 OPEN_QUESTIONS = [
-    "Please send the full texts of <em>The House Where You Can Still Hear the Sea</em>, <em>The Siblings and the Animal That Wasn’t Late</em> and <em>The School Beneath the Cloud</em>. I couldn’t find them on your Mac, and the Substack versions are for paid subscribers only.",
+    "Please send the full texts of <em>The House Where You Can Still Hear the Sea</em> and <em>The School Beneath the Cloud</em>. I couldn’t find them on your Mac, and the Substack versions are for paid subscribers only.",
     "For Nimbus and Thomas I used excerpts from <em>Who Lives Between?</em> and Chapter Four of the Drowned Stack manuscript. Are those the right passages?",
     "Your line “sometimes you need to get heated to get calm” is softened here, because research suggests venting tends to keep anger going. Keep the softer wording, or restore yours?",
 ]

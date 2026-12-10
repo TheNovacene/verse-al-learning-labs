@@ -407,13 +407,222 @@ Optional: if you notice you’re asking an AI the same thing again and again, tr
 
 ### 1. The Parable: The Siblings and the Animal That Wasn’t Late
 
-**[Story text to come: Lilith + Eve, 22 November 2026 (paid post)]**
+> By the time the rain reached the House, it had been falling for forty days.
+>
+> “Forty minutes,” said Ordinary, looking at the clock.
+>
+> “Then the clock has had a very different evening,” said Nimbus.
+>
+> There came a knock at the back door. Bracken opened it and found a creature with a broad, shelly back, a muddy chin, and a brass key in its mouth.
+>
+> “Are you a tortoise?” he asked.
+>
+> The creature put down the key.
+>
+> “Yes. Are you always this good at doors?”
+>
+> Bracken considered this. He was, in fact, exceptionally good at doors, but nobody had ever thought to ask.
+>
+> “I have my moments,” he said. “Come in.”
+>
+> The tortoise’s name was Ruth. She ate four leaves of lettuce and the corner of a gas bill before explaining that the key belonged to the ark.
+>
+> “The ark?” said Ember.
+>
+> “The small door at the back. Mine was the last watch.”
+>
+> “You must have been terribly late,” said Nimbus.
+>
+> Ruth stopped chewing.
+>
+> “Whatever gave you that idea?”
+>
+> Nimbus fetched the illustrated Bible from the sitting room. There, on a steep little ramp, under a sky crowded with rain, was a tortoise. Every other animal had boarded. Noah was looking down at it with an expression Glasswright recognised from railway platforms.
+>
+> Ruth studied the picture.
+>
+> “Oh,” she said. “They’ve drawn me facing the wrong way.”
+>
+> “Which way were you going?” asked Deux.
+>
+> “Down.”
+>
+> The rain pushed a little harder against the kitchen window.
+>
+> “There was a woman in the house next door,” Ruth said. “She’d heard Noah calling the animals in. She spent the morning catching the hens. They’d got into the beans and wouldn’t come out. By the time she’d brought them to us, the water was at her ankles.”
+>
+> “What happened to her?” asked Ember.
+>
+> “She asked if she could bring her father. He couldn’t walk.”
+>
+> Ruth pulled a shred of gas bill from her beak.
+>
+> “Noah went to look at the list.”
+>
+> Nobody in the kitchen moved. Ordinary had the kettle halfway to the tap.
+>
+> “He was frightened,” Ruth said after a while. “I’ve thought a great deal about that since. Everybody was waiting for him to know what to do. And there, in his hand, was a piece of paper that knew.”
+>
+> “Did he come back?” Deux asked.
+>
+> “Eventually. By then, so had I.”
+>
+> Ruth had gone down the ramp and across the yard, where the woman was trying to get her father into a wheelbarrow. The wheel had sunk into the mud. Ruth wedged herself under the axle while the woman pulled it free.
+>
+> “Did you save them?” asked Deux.
+>
+> “I held the wheel steady, love. She did almost everything else.”
+>
+> The three of them went in through the small door behind the grain stores. The woman’s father slept between two sacks of barley. His daughter stayed up with Ruth. Around dawn she remembered she’d left a loaf proving on the kitchen table and began to cry.
+>
+> “Had she been very brave until then?” Deux asked.
+>
+> “She was very brave while she cried. I know because I was there.”
+>
+> Ordinary finished filling the kettle.
+>
+> Glasswright laid the book flat. The illustrator had painted every plank of the ark, every feather on the hens, and a little silver buckle on Noah’s shoe. Behind the boat stood a house with a yellow door. It was the only house in the picture.
+>
+> “Do you remember her name?” Glasswright asked.
+>
+> “Mara,” said Ruth. “Her father called her Mari when he wanted something.”
+>
+> “What did he want?”
+>
+> “Usually for her to sit down a minute.”
+>
+> Deux turned the page. The rain had stopped. Noah stood under a rainbow. Mara and her father were nowhere to be seen.
+>
+> “Can we put them in?”
+>
+> Glasswright found a pencil. Deux drew Mara at the top of the ramp, then began drawing her father beside her.
+>
+> “Give him a chair,” said Ruth. “He’s had a long day.”
+>
+> Deux drew him a chair. She gave it four legs, crossed one out, and put it back again when she saw how precariously he was sitting.
+>
+> Then she turned to the earlier page, the one with the rain. She looked a long time at the little tortoise making its way towards the ark.
+>
+> “Shall I turn you round?”
+>
+> Ruth considered.
+>
+> “Draw the wheelbarrow,” she said. “People can work out which way I’m going.”
+>
+> So Deux drew the wheelbarrow. She drew the mud up to its axle, and Mara’s two hands gripping the handles. She drew one of the hens on the windowsill of the house with the yellow door.
+>
+> “Oh,” said Ruth softly. “There you are. We wondered where you’d got to.”
+>
+> The hen pecked the pencil.
+>
+> Deux pulled her hand away. On the page, where she’d drawn the windowsill, there was now a small hole.
+>
+> “Of course,” said Ruth. “She always did think a dot was something to eat.”
+>
+> “Can she come out?” asked Deux.
+>
+> “Open the window a little.”
+>
+> Deux put a fingernail under the line she’d drawn. The paper lifted. The hen stepped through, shook rain all over the table and went straight for Ordinary’s toast.
+>
+> “Her name’s Thursday,” said Ruth.
+>
+> “Because she hatched on a Thursday?” asked Nimbus.
+>
+> “Because Mara had six hens and ran out of names.”
+>
+> Thursday swallowed a corner of toast and went back to the book. She put her head through the window and made a small, insistent sound.
+>
+> From somewhere inside the page, another hen answered.
+>
+> Ruth climbed onto the book. It took her a while. Bracken put his hand beside the spine in case she slipped. When she reached the picture, she went straight to the yellow door and laid her chin on it.
+>
+> “There was a shelf just inside,” she said. “Mara’s father put it up when she was six. Low enough for her to put her own things away. She was thirty-eight when the flood came. Still used it.”
+>
+> “What did she keep there?” asked Deux.
+>
+> “Things she meant to take back to people.”
+>
+> Deux looked through the window. She could see the kitchen table, pale and bare except for a bowl with a cloth over it. Below the window, something moved.
+>
+> “The water’s going down,” she said.
+>
+> Ruth looked. A single cobble had emerged in the yard. Then another.
+>
+> “I thought that bit was over,” she said.
+>
+> “It is, on the next page,” said Deux.
+>
+> She turned to the rainbow. The chair she’d drawn was empty. Beside it lay a walking stick she had no memory of drawing.
+>
+> And from the page behind them came a woman’s voice.
+>
+> “Ruth? If that’s you, could you mind the door?”
+>
+> Ruth’s shell made a little sound against the book. Deux had never seen a tortoise try to be in two places at once.
+>
+> Bracken opened the yellow door.
+>
+> Mara came up the yard with her skirts tucked into her waistband. There was grey mud to her knees and a scrape across one palm. She took one look at Thursday standing in the butter dish.
+>
+> “I see you’ve been through enough,” she said to the hen. “By all means carry on.”
+>
+> Then she sat down on the doorstep and picked Ruth up.
+>
+> Ruth had arrived at the House with her head held high enough to carry a key. Now she let it drop into the crook of Mara’s arm.
+>
+> “Your father?” she asked.
+>
+> “On the hill. He’s given his chair to somebody and is already complaining he hasn’t got a chair.”
+>
+> “Sounds like him.”
+>
+> For a little while they sat that way. Ordinary put a cup of tea on the doorstep within reach. Mara took it with both hands.
+>
+> “I came back for bread,” she said at last. “Which is daft. I knew what I’d find.”
+>
+> Through the window Deux watched her lift the cloth. Water stood in the bowl. Mara tipped it out into the yard and stood holding the empty bowl against her hip.
+>
+> Ordinary took the flour tin from the cupboard.
+>
+> “Ours will take a while to rise,” she said.
+>
+> Mara looked back towards the hill. “Dad will want to know where I am.”
+>
+> “I’ll go,” said Bracken.
+>
+> “Tell him I’ve had a cup of tea.”
+>
+> “Anything else?”
+>
+> Mara looked around her kitchen. The drawers had swollen shut. There was mud on the shelf her father had built. In the corner, the second hen was perched on the back of a chair, perfectly dry and making rather a thing of it.
+>
+> “Tell him to have his own cup of tea first,” she said. “Then tell him about the house.”
+>
+> By the time Bracken came back, Ordinary and Mara had their hands in the dough. Deux was washing the little shelf. She found a thimble, two buttons and a blue china saucer with a crack in it.
+>
+> “Put the saucer by the door, would you?” said Mara. “It belongs to the woman over the lane.”
+>
+> “Will she come for it?”
+>
+> Mara looked out at the water still lying across the lane.
+>
+> “I don’t know, love.”
+>
+> Deux dried the saucer carefully and set it where the woman would see it if she came.
+>
+> Later, when the bread was in the oven, Deux found Ruth asleep across the gutter of the book. The page with the rainbow kept trying to close. Each time it lifted, Ruth put out one foot and pressed it flat.
+>
+> So Deux fetched the butter dish, washed Thursday’s footprints out of it and set it on the corner of the page. Ruth drew in her foot.
+>
+> Over the lane, a light came on…
+>
 
-*What happens, in Eve’s words:* The tortoise story. It questions the idea that there is one correct pace for moving through the world, and opens up rest, natural rhythms, urgency, and whose clock we are measuring ourselves against.
+*Source: The Siblings and the Animal That Wasn’t Late, Lilith + Eve (lilithandeve.co.uk), 22 November 2026. Full text as shared by Kirstin.*
 
 ### 2. The Principle
 
-There isn’t one right speed for living. Healthy systems move in rhythms, not straight lines. Verse-Nerves, the agent version of this course, uses a four-part cycle that you can borrow to notice your own rhythm:
+Everyone assumed Ruth was late. She wasn’t. She was going the other way, at the pace the day actually needed, holding a wheel steady in the mud. There isn’t one right speed for living, and it’s worth asking whose clock you’re measuring yourself against. Healthy systems move in rhythms, not straight lines. Verse-Nerves, the agent version of this course, uses a four-part cycle that you can borrow to notice your own rhythm:
 
 - **Receive**: Let something in: a sound, a feeling, a message, an idea.
 - **Resonate**: Notice what it does in you. Where do you feel it?
@@ -604,6 +813,6 @@ Nothing here is final until Kirstin has reviewed and approved it.
 
 ## Questions for Kirstin
 
-- Please send the full texts of *The House Where You Can Still Hear the Sea*, *The Siblings and the Animal That Wasn’t Late* and *The School Beneath the Cloud*. I couldn’t find them on your Mac, and the Substack versions are for paid subscribers only.
+- Please send the full texts of *The House Where You Can Still Hear the Sea* and *The School Beneath the Cloud*. I couldn’t find them on your Mac, and the Substack versions are for paid subscribers only.
 - For Nimbus and Thomas I used excerpts from *Who Lives Between?* and Chapter Four of the Drowned Stack manuscript. Are those the right passages?
 - Your line “sometimes you need to get heated to get calm” is softened here, because research suggests venting tends to keep anger going. Keep the softer wording, or restore yours?
