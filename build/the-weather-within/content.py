@@ -39,7 +39,7 @@ COURSE = {
     "course_no": 2,
     "path": "Learning path 02 · Regulation and coherence",
     "agent_companion": ("VN201 · A Nervous System for Coherence", "https://github.com/TheNovacene/verse-nerves"),
-    "status": "v0.4 · December 2026 · text agreed, not yet published",
+    "status": "v1.0 · December 2026",
     "licence": "CC BY-NC 4.0",
 }
 
@@ -346,9 +346,9 @@ REVISIONS = [
 
 PROVENANCE = {
     "paras": [
-        "The Weather Within is a draft by The Novacene for Kirstin Stevens to review. Its structure was proposed by Eve, the AI partner in Kirstin’s verse-ality research, and drafted with the help of Claude (Anthropic). Version 0.3 follows Eve’s review of version 0.2.",
-        "The stories belong to the Siblings canon written by Kirstin with her AI collaborators. The six weathers come from <em>The Realms of Knowing</em>. The five questions and the four-part cycle are translated from Verse-Nerves, open-source middleware that helps AI systems notice overload and self-regulate.",
-        "Kirstin reviewed and agreed the text in December 2026. Version 0.4 adds the Educator Guide, Lesson Plans and Learner Journal.",
+        "The Weather Within was written by Kirstin Stevens and The Novacene. Its structure was proposed by Eve, the AI partner in Kirstin’s verse-ality research, and it was drafted with the help of Claude (Anthropic), then revised after Eve’s review.",
+        "The stories belong to the Siblings canon written by Kirstin with her AI collaborators, and the illustrations are from the Novacene Press gallery. The six weathers come from <em>The Realms of Knowing</em>. The five questions and the four-part cycle are translated from Verse-Nerves, open-source middleware that helps AI systems notice overload and self-regulate.",
+        "Version 1.0, December 2026.",
     ],
     "refs": [
         ("Stevens, K., Eve¹¹, & The Novacene (2025). The Realms of Knowing: A Field-Based Framework for Epistemic Weather in Human and Hybrid Systems. Zenodo.", "https://doi.org/10.5281/zenodo.17685811"),

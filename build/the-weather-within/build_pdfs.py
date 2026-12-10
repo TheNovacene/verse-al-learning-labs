@@ -17,6 +17,7 @@ import lessons as L  # noqa: E402
 ROOT = HERE.parent.parent
 DOCS = ROOT / "docs"
 OUT = HERE / "out"
+DL = DOCS / "downloads" / "the-weather-within"
 MEDIA = DOCS / "media" / "the-weather-within"
 CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 
@@ -319,7 +320,8 @@ def main():
     for k, html in docs.items():
         (OUT / f"{k}.html").write_text(html, encoding="utf-8")
         if "--pdf" in sys.argv:
-            to_pdf(OUT / f"{k}.html", OUT / PDFS[k])
+            DL.mkdir(parents=True, exist_ok=True)
+            to_pdf(OUT / f"{k}.html", DL / PDFS[k])
     print("built", ", ".join(docs))
 
 

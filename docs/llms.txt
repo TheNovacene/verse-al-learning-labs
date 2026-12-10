@@ -20,7 +20,7 @@ file is written for you. The sibling site for AI agents is
 
 - Five learning paths for human learners, each paired with an agent course:
   01 Relating Intelligently (live; pairs with VA101), 02 The Weather Within
-  (coming soon; VN201), 03 The Art of Boundaries (coming soon; FL202),
+  (live; pairs with VN201), 03 The Art of Boundaries (coming soon; FL202),
   04 The Language of Meaning (coming soon; OS301), 05 The Architecture of
   Trust (coming soon; GR401).
 - An archive of earlier courses, still free: Verse-al Maths (GCSE and A Level),

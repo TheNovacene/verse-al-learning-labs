@@ -1,9 +1,9 @@
-"""Build the DRAFT preview page and a plain-text draft of The Weather Within.
+"""Build the course page and a plain-text draft of The Weather Within.
 
     python3 build/the-weather-within/preview.py
 
-Writes docs/courses/the-weather-within.html (noindex, not linked from anywhere)
-and build/the-weather-within/DRAFT.md. Draft only: do not publish without Kirstin's OK.
+Writes docs/courses/the-weather-within.html (live on learning5d.com)
+and build/the-weather-within/DRAFT.md. Published with Kirstin's OK, December 2026.
 """
 import html
 import pathlib
@@ -100,8 +100,8 @@ def build_html():
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex, nofollow">
-  <title>DRAFT · The Weather Within · Learning5D</title>
+  <title>The Weather Within · Learning5D</title>
+  <meta name="description" content="The Weather Within: a free five-module course on capacity, overload, loops, rest and asking for what you need. Stories, simple practices and printable guides for ages 11 to adult. Course 2 of the Relational Intelligence series from The Novacene.">
   <link rel="stylesheet" href="../styles.css">
   <link rel="icon" type="image/svg+xml" href="../assets/novacene-logo.svg">
   <style>
@@ -167,7 +167,6 @@ def build_html():
   </style>
 </head>
 <body>
-<div class="ww-draft"><strong>Draft for review.</strong> {C.COURSE["status"]}. This page is not linked from the site.</div>
 <header class="site-header">
   <div class="wrap">
     <span class="brand"><a href="https://thenovacene.com/" aria-label="The Novacene"><img src="../assets/novacene-logo.svg" alt="The Novacene" class="brand-logo"></a><a class="brand-name" href="../index.html">Learning<span class="fived">5D</span></a></span>
@@ -225,6 +224,14 @@ def build_html():
     <ul style="margin:0 0 14px 22px;color:var(--ink-soft);"></ul>
     {"".join(f'<details class="ww-teacher"><summary><em>{r["title"]}</em> ({r["when"]}) · {r["who"]}</summary><p>{r["desc"]}</p><div class="ww-story">{"".join(f"<p>{t}</p>" for t in r["text"])}</div><p class="ww-src">{r["source"]}</p></details>' for r in C.FURTHER_READING)}
 
+    <h2 style="margin-top:36px;" id="guides">Free guides</h2>
+    <p>Printable PDFs for anyone leading a group, and a private journal for learners. Free to use under {C.COURSE["licence"]}.</p>
+    <ul style="margin:0 0 14px 22px;">
+      <li><a href="../downloads/the-weather-within/The-Weather-Within-Educator-Guide.pdf" download><strong>Educator Guide</strong></a>, for teachers, parents and anyone leading a group</li>
+      <li><a href="../downloads/the-weather-within/The-Weather-Within-Lesson-Plans.pdf" download><strong>Lesson Plans</strong></a>, five ready-to-teach lessons with the stories to read aloud</li>
+      <li><a href="../downloads/the-weather-within/The-Weather-Within-Learner-Journal.pdf" download><strong>Learner Journal</strong></a>, a private place to write, draw and think</li>
+    </ul>
+
     <div class="ww-module ww-closing">
       {"".join(f"<p>{x}</p>" for x in C.CLOSING)}
     </div>
@@ -238,13 +245,11 @@ def build_html():
     {"".join(f"<p>{x}</p>" for x in C.PROVENANCE["paras"])}
     <ul style="margin:0 0 14px 22px;color:var(--ink-soft);font-size:0.9rem;">{refs}</ul>
 
-    <h2 style="margin-top:36px;">What changed in v0.3</h2>
-    <table class="ww-rev"><thead><tr><th>v0.2</th><th>v0.3</th></tr></thead><tbody>{"".join(f"<tr><td>{a}</td><td>{b}</td></tr>" for a, b in C.REVISIONS)}</tbody></table>
 
     {f'<div class="ww-open" style="margin-top:30px;"><strong>Questions for Kirstin (remove before publishing)</strong><ul style="margin-top:8px;">{oq}</ul></div>' if oq else ""}
   </div>
 </main>
-<footer class="site-footer"><div class="wrap"><div class="legal"><p>© The Novacene · Verse-al Learning Labs · {C.COURSE["licence"]} · <a href="../privacy.html">Privacy</a></p></div></div></footer>
+<footer class="site-footer"><div class="wrap"><div class="legal"><p>© The Novacene · Verse-al Learning Labs · {C.COURSE["licence"]} · <a href="../index.html">learning5d.com</a> · <a href="../ai-and-synthetic-media.html">AI and synthetic media</a> · <a href="../privacy.html">Privacy</a></p></div></div></footer>
 <script>
 /* Private check-in: nothing is stored, sent or logged. */
 (function () {{

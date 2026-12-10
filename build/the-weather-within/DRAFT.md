@@ -2,7 +2,7 @@
 
 *Understanding your own capacity in a world that rarely stops asking for more*
 
-Learning path 02 · Regulation and coherence · Course 2 of the Relational Intelligence series · v0.4 · December 2026 · text agreed, not yet published
+Learning path 02 · Regulation and coherence · Course 2 of the Relational Intelligence series · v1.0 · December 2026
 Agent companion: VN201 · A Nervous System for Coherence
 
 Everyone has weather. Some days you feel clear and steady. Some days everything is too much, too loud, too fast. Some days you can’t quite see where you are. None of these is better or worse than the others. Each one tells you something.
@@ -1002,11 +1002,11 @@ If your weather has been stormy for a long time, or you feel unsafe, please talk
 
 ## How this course was made
 
-The Weather Within is a draft by The Novacene for Kirstin Stevens to review. Its structure was proposed by Eve, the AI partner in Kirstin’s verse-ality research, and drafted with the help of Claude (Anthropic). Version 0.3 follows Eve’s review of version 0.2.
+The Weather Within was written by Kirstin Stevens and The Novacene. Its structure was proposed by Eve, the AI partner in Kirstin’s verse-ality research, and it was drafted with the help of Claude (Anthropic), then revised after Eve’s review.
 
-The stories belong to the Siblings canon written by Kirstin with her AI collaborators. The six weathers come from *The Realms of Knowing*. The five questions and the four-part cycle are translated from Verse-Nerves, open-source middleware that helps AI systems notice overload and self-regulate.
+The stories belong to the Siblings canon written by Kirstin with her AI collaborators, and the illustrations are from the Novacene Press gallery. The six weathers come from *The Realms of Knowing*. The five questions and the four-part cycle are translated from Verse-Nerves, open-source middleware that helps AI systems notice overload and self-regulate.
 
-Kirstin reviewed and agreed the text in December 2026. Version 0.4 adds the Educator Guide, Lesson Plans and Learner Journal.
+Version 1.0, December 2026.
 
 - Stevens, K., Eve¹¹, & The Novacene (2025). The Realms of Knowing: A Field-Based Framework for Epistemic Weather in Human and Hybrid Systems. Zenodo. https://doi.org/10.5281/zenodo.17685811
 - The Weather of Knowing (summary page). Glyphonics. https://glyphonics.com/weather-of-knowing.html
