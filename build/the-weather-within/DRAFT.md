@@ -1017,6 +1017,6 @@ Nothing here is final until Kirstin has reviewed and approved it.
 
 ## Questions for Kirstin
 
-- Please send the full texts of *The House Where You Can Still Hear the Sea*. I couldn’t find them on your Mac, and the Substack versions are for paid subscribers only.
+- Please send the text of *The House Where You Can Still Hear the Sea* (8 December). It isn’t in your Substack export, so it may be a Note or still in your conversation with Eve.
 - For Nimbus and Thomas I used excerpts from *Who Lives Between?* and Chapter Four of the Drowned Stack manuscript. Are those the right passages?
 - Your line “sometimes you need to get heated to get calm” is softened here, because research suggests venting tends to keep anger going. Keep the softer wording, or restore yours?
