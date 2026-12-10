@@ -2,7 +2,7 @@
 
 *Understanding your own capacity in a world that rarely stops asking for more*
 
-Learning path 02 · Regulation and coherence · Course 2 of the Relational Intelligence series · Draft v0.1 · December 2026 · not yet published
+Learning path 02 · Regulation and coherence · Course 2 of the Relational Intelligence series · Draft v0.2 · December 2026 · not yet published
 Agent companion: VN201 · A Nervous System for Coherence
 
 Everyone has weather. Some days you feel clear and steady. Some days everything is too much, too loud, too fast. Some days you can’t quite see where you are.
@@ -35,6 +35,10 @@ A private check-in. Nothing you tap is saved, sent or scored, and it disappears 
 - 🌫️ **Mist**: In between, unclear. *Something you might try:* Reduce demands. Simplify the next task, or ask for clarification. Not knowing is allowed.
 - 🌊 **Depths**: Something heavy underneath. *Something you might try:* You don’t have to say it. If and when you want to, choose someone safe. You can also use the numbers at the bottom of this page.
 
+## About the stories
+
+The stories in this course take place in the house by the tide, home of the Siblings from *The Drowned Stack* and *Who Lives Between?* by Kirstin Stevens (Novacene Press). You don’t need to know the books. Each story stands on its own. Films for each module may follow later. For now, every module works from the page.
+
 ## Five questions
 
 - ✯ **Room to create**: Do I have room to make something, or am I trying to do too much? *(Verse-Nerves: FORGE)*
@@ -49,13 +53,15 @@ A private check-in. Nothing you tap is saved, sent or scored, and it disappears 
 
 **By the end:** You’ll be able to name your weather in a few words, and notice signals in your body, feelings and thinking.
 
-### 1. The Parable: The forecast
+*[Film for Module 1: coming later]*
 
-Two friends are getting ready for the same school trip. One says, “I’m fine,” and is quiet all the way there. The other says, “I’m fine,” and talks non-stop.
+### 1. The Parable: Nimbus says fine
 
-At lunch, one of them finally says: “Actually, I didn’t sleep, and the coach was so loud I couldn’t think.” The other laughs. “Me too. I just went the other way.”
+In the house by the tide, Nimbus is the sibling whose hair becomes weather. On good days the curls are light and blue. Today they are low and grey, with a rumble somewhere at the back.
 
-Same weather. Different way of showing it. Neither of them said ‘fine’ and meant it.
+“How are you?” asks Wren. “Fine,” says Nimbus. A small drop of rain falls on the kitchen table.
+
+Wren doesn’t argue, and doesn’t fix. Wren just says, “Your weather looks heavy today. You don’t have to tell me about it. I’ll be in the music room.” Later, Nimbus comes and sits by the door. The rain eases a little. Nobody had to say what the storm was about.
 
 ### 2. The Principle
 
@@ -88,13 +94,15 @@ Optional: describe your three columns to an AI and ask which weather it would pi
 
 **By the end:** You’ll be able to spot the early signs of overload, and name what in your surroundings is adding to it.
 
-### 1. The Parable: Seventeen tabs
+*[Film for Module 2: coming later]*
 
-It’s 9pm. There’s homework open, a group chat going off, a video playing in another tab and a message from a parent asking about tomorrow. A notification says someone has posted something about you.
+### 1. The Parable: Every instrument at once
 
-Nothing here is a disaster. But together it’s a storm, and by 10pm everything feels urgent and nothing gets done.
+Wren is trying to listen to one piece of music in the music room. But the kettle is shrieking in the kitchen, someone is hammering in the hall, the radio is on, the tide is knocking in the cellar and three siblings are calling Wren’s name.
 
-The next night, the same person turns their phone face down for twenty minutes, closes every tab but one, and tells the group chat, “Back at 9.30.” The weather isn’t perfect. But it’s Channels, not Storm.
+None of it is bad. Together, it is a storm. Wren puts both hands over both ears and can’t hear the music at all.
+
+Hush, the keeper of quiet, doesn’t tell anyone off. Hush just closes one window, then another, and turns the radio down. The house has a rule: windows before doors. You don’t have to leave the house. You can close one window at a time. The music comes back, a little at a time.
 
 ### 2. The Principle
 
@@ -127,13 +135,15 @@ Optional: ask an AI for “five ways to reduce digital overload”. Then ask you
 
 **By the end:** You’ll be able to recognise a loop, in your own head, in a conversation or with an AI, and try one way out of it.
 
-### 1. The Parable: Are you sure?
+*[Film for Module 3: coming later]*
 
-Someone sends a message to a friend and doesn’t get a reply. They read it again. Was it rude? They ask another friend: “Was that rude?” “No.” They ask a chatbot. “No, it sounds friendly.” They feel better for a minute. Then they check again.
+### 1. The Parable: Colin inspects the moon
 
-By the end of the evening they’ve asked the same question eleven times, to four different listeners, and feel worse than when they started.
+Colin the pigeon is the house’s Inspector of the Moon. Every night he checks it is still there. Tonight he checks, and comes back. Then he checks again. Then he asks Bracken: “Is it still there?” “Yes.” He asks Nimbus. “Yes.” He asks the radio, which says something about the weather in Norway. He feels better for a minute. Then he goes to check again.
 
-The answer was never the problem. The loop was.
+By midnight Colin has checked eleven times and is more worried than when he started.
+
+Cairn, who builds little towers of stones to mark the way, gives him a pebble. “When you’ve checked, put this on the windowsill. If the pebble’s there, you’ve already looked. Then come and have a biscuit.” The moon was never the problem. The loop was.
 
 ### 2. The Principle
 
@@ -166,13 +176,15 @@ Optional: if you notice you’re asking an AI the same thing again and again, tr
 
 **By the end:** You’ll be able to use the Receive, Resonate, Release, Rest cycle, and know which kinds of rest work for you.
 
-### 1. The Parable: The tide
+*[Film for Module 4: coming later]*
 
-A grandparent and a grandchild sit on a sea wall. The child is cross about a falling-out at school and wants it fixed now.
+### 1. The Parable: The cellar and the fire
 
-The grandparent points at the water. “It comes in. It sits. It goes out. Then it’s still for a bit before it comes in again. The sea doesn’t try to be in all the time.”
+Kit is furious about a falling-out and wants it fixed now. Bracken, who listens to the earth, takes Kit down to the cellar steps, where the tide comes into the house.
 
-They sit and watch it for a while. Nothing gets fixed. But the child goes home lighter than they came.
+“Watch,” says Bracken. “It comes in. It sits. It goes out. Then it’s still for a while before it comes in again. The sea doesn’t try to be in all the time.”
+
+But Kit is too hot to sit still. So Ember, who keeps the fire, takes Kit outside instead, and they stamp and puff and blow on the embers until the flames roar and Kit is laughing and out of breath. Then they go back down to the cellar and sit. Nothing gets fixed. But Kit goes to bed lighter. Sometimes you need to get heated to get calm.
 
 ### 2. The Principle
 
@@ -185,7 +197,7 @@ Healthy systems move in rhythms, not straight lines. Verse-Nerves, the agent ver
 
 Rest isn’t just sleep. There’s **body rest** (lying down, stretching), **sensory rest** (quiet, dim light, no screens), **social rest** (time alone, or with someone easy), **creative rest** (doing something just for the joy of it) and **thinking rest** (letting your mind wander).
 
-Not everything needs calming. Sometimes anger is telling you something true. Sometimes grief needs space, not fixing. Release can mean crying, shouting into a pillow, drawing hard or running fast.
+Not everything needs calming straight away. Sometimes you need to get heated to get calm: to move, shout, run or breathe hard before you can be still. Sometimes anger is telling you something true. Sometimes grief needs space, not fixing. Release can mean crying, shouting into a pillow, drawing hard or running fast.
 
 ### 3. The Practice: Your four-part day
 
@@ -197,13 +209,13 @@ Not everything needs calming. Sometimes anger is telling you something true. Som
 4. Choose one small thing to add to the smallest part this week.
 5. With a partner (optional): try one minute of slow breathing together, breathing out for longer than you breathe in. Then talk about what you noticed.
 
-Optional: the free Calm Nerves Lab (https://calmnerveslab.com/) has guided breathing patterns. Start with the gentle ones. If any pattern makes you dizzy or uncomfortable, stop; you know your body best.
+Optional: the free Calm Nerves Lab (https://calmnerveslab.com/) has guided breathing patterns of every kind, from fast, energising ones like Breath of Fire to slow, settling ones. Try a warming one and then a calming one, and notice the difference. If any pattern makes you dizzy or uncomfortable, stop and breathe normally; you know your body best.
 
 ### 4. The Protocol
 
 > After I take something big in, I give myself time to feel it, let it out and rest, before I take in the next thing.
 
-**For teachers and parents:** Offer breathing and movement as invitations, never instructions. Some learners find focusing on their breath distressing; offer alternatives (pressing palms together, looking for five blue things, humming). Avoid fast or forceful breathing exercises with groups.
+**For teachers and parents:** Offer breathing and movement as invitations, never instructions. Some learners find focusing on their breath distressing; offer alternatives (pressing palms together, looking for five blue things, humming). Energising patterns (such as Breath of Fire) can help a learner who needs to discharge energy before they can settle; offer them alongside calming ones, as a choice. Let anyone who feels dizzy stop, and avoid fast breathing for anyone with a relevant health condition.
 
 ## Module 5: Designing for Your Capacity
 
@@ -211,13 +223,15 @@ Optional: the free Calm Nerves Lab (https://calmnerveslab.com/) has guided breat
 
 **By the end:** You’ll be able to write a personal weather plan, and ask for what you need, with people and with technology.
 
+*[Film for Module 5: coming later]*
+
 ### 1. The Parable: The wrong forecast
 
-A new student arrives at a school after a difficult year. On the outside they seem calm. Their first week, they’re late twice and don’t hand in homework. They get two detentions.
+Moth has come to live in the house after a hard year, and spends a lot of time standing in the quiet doorway. Moth seems calm. But Moth is late for breakfast every day and doesn’t do the jobs on the rota.
 
-Nobody asked what their weather was. It was Storm underneath, and Depths below that. The school treated it like Shoreline, and asked them to behave as if everything was fine.
+The Archivist of Salt writes in the big book: *Moth: calm, but unhelpful.* Nobody asked what Moth’s weather was. It was Storm underneath, and Depths below that. The house treated it like Shoreline, and asked Moth to behave as if everything was fine.
 
-In the second week, a teacher says: “You don’t have to tell me anything. But is there something that would make mornings easier?” That one question changes the forecast.
+Then Lumen comes with the little lantern and sits down in the doorway too. “You don’t have to tell me anything,” says Lumen. “But is there something that would make mornings easier?” That one question changes the forecast. The Archivist crosses out the note.
 
 ### 2. The Principle
 
@@ -278,8 +292,5 @@ This draft was written with the help of Claude (Anthropic). Nothing here is fina
 
 ## Questions for Kirstin
 
-- Should the parables use the Siblings (as Eve suggested for later courses), or stay with everyday characters?
-- Do you want a film per module, as in Relating Intelligently? If so, the parables could be the scripts.
-- The check-in uses the six lake weathers rather than Eve’s four (Clear, Fog, Storm, Rest). Keep six, or simplify to four for younger learners?
-- Calm Nerves Lab includes Breath of Fire. Should the course point only to its gentler patterns?
+- The Siblings appear in the parables. Please check their characters ring true to the books (Nimbus, Wren, Hush, Colin, Cairn, Bracken, Kit, Ember, Moth, the Archivist of Salt and Lumen).
 - Teacher Guide, Lesson Plans and Learner Journal PDFs are not drafted yet. Shall I build them once the words are agreed?

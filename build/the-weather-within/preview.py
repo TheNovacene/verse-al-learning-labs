@@ -40,6 +40,7 @@ def module_html(m):
         <h2>{m["title"]}</h2>
         <p class="ww-tag">{m["tagline"]}</p>
         <p class="ww-outcome"><strong>By the end:</strong> {m["outcome"]}</p>
+        <div class="ww-film" aria-hidden="true">Film for Module {m["n"]}: coming later</div>
         <section class="ww-p"><h3><span>1</span> The Parable · {p["title"]}</h3>{"".join(f"<p>{t}</p>" for t in p["text"])}</section>
         <section class="ww-p"><h3><span>2</span> The Principle</h3>{principle}</section>
         <section class="ww-p"><h3><span>3</span> The Practice · {m["practice"]["title"]}</h3><p class="ww-need">You need: paper, a pen, and (if you like) another person.</p><ol>{steps}</ol><p class="ww-ai">{m["practice"]["with_ai"]}</p></section>
@@ -109,6 +110,7 @@ def build_html():
     .ww-tag {{ font-style:italic; }}
     .ww-outcome {{ background:#f4f1e9; border-radius:10px; padding:10px 14px; font-size:0.93rem; }}
     .ww-p {{ margin-top:22px; }}
+    .ww-film {{ border:1.5px dashed var(--line); border-radius:12px; padding:22px; text-align:center; color:var(--ink-soft); font-size:0.88rem; margin-top:14px; background:#fbfaf6; }}
     .ww-p h3 {{ font-size:1.15rem; margin-bottom:8px; display:flex; gap:10px; align-items:center; }}
     .ww-p h3 span {{ background:var(--teal); color:#fff; border-radius:999px; width:26px; height:26px; display:inline-flex; align-items:center; justify-content:center; font-size:0.85rem; font-family:Inter,sans-serif; }}
     .ww-p ol {{ margin:0 0 12px 22px; color:var(--ink-soft); }}
@@ -167,7 +169,8 @@ def build_html():
 
     <h2 style="margin-top:28px;">The modules</h2>
     <ol style="margin:0 0 0 22px;color:var(--ink-soft);">{toc}</ol>
-    <p style="margin-top:10px;">Every module has four parts: a <strong>Parable</strong> to meet the idea through a story, a <strong>Principle</strong> to name it, a <strong>Practice</strong> to try it, and a <strong>Protocol</strong> to carry it with you.</p>
+    <p style="margin-top:10px;">{C.SIBLINGS_NOTE} {C.FILMS}</p>
+    <p>Every module has four parts: a <strong>Parable</strong> to meet the idea through a story, a <strong>Principle</strong> to name it, a <strong>Practice</strong> to try it, and a <strong>Protocol</strong> to carry it with you.</p>
 
     {mods}
 
@@ -217,10 +220,11 @@ def build_md():
     L += [f"- **{lk}** ({canon}): {feel} *Watch for:* {risk}" for lk, canon, feel, risk in C.WEATHERS]
     L += ["", f"## Check-in: {C.CHECKIN['title']}", "", C.CHECKIN["note"], ""]
     L += [f"- {e} **{n}**: {s} *Something you might try:* {t}" for n, e, s, t in C.CHECKIN["options"]]
+    L += ["", "## About the stories", "", strip(C.SIBLINGS_NOTE) + " " + C.FILMS]
     L += ["", "## Five questions", ""]
     L += [f"- {g} **{t}**: {q} *(Verse-Nerves: {src})*" for g, t, q, src in C.FIVE_QUESTIONS]
     for m in C.MODULES:
-        L += ["", f"## Module {m['n']}: {m['title']}", "", f"*{m['tagline']}*", "", f"**By the end:** {m['outcome']}", "",
+        L += ["", f"## Module {m['n']}: {m['title']}", "", f"*{m['tagline']}*", "", f"**By the end:** {m['outcome']}", "", f"*[Film for Module {m['n']}: coming later]*", "",
               f"### 1. The Parable: {m['parable']['title']}", ""]
         L += [strip(x) + "\n" for x in m["parable"]["text"]]
         L += ["### 2. The Principle", ""]
