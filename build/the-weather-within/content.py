@@ -283,7 +283,14 @@ BRIDGE = {
 }
 
 FURTHER_READING = [
-    ("The Mind That Learned to Speak in Constellations", "Lilith + Eve, May 2026", "For older learners and educators: Nimbus as relational weather, Hush as the intelligence of silence, Cairn as navigational memory and Ember as the small surviving heat."),
+    {
+        "title": "The Mind That Learned to Speak in Constellations",
+        "when": "Lilith + Eve, May 2026",
+        "who": "For older learners and educators",
+        "desc": "Kirstin’s essay on where the Siblings came from: Nimbus as relational weather, Hush as the intelligence of silence, Cairn as navigational memory and Ember as the small surviving heat. It also names the danger: meaning can heal, but it can also consume.",
+        "text": story("the-mind-that-learned-to-speak-in-constellations.txt"),
+        "source": source("the-mind-that-learned-to-speak-in-constellations.txt"),
+    },
 ]
 
 CHECKIN = {

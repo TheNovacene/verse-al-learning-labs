@@ -222,7 +222,8 @@ def build_html():
     </article>
 
     <h2 style="margin-top:36px;">Further reading</h2>
-    <ul style="margin:0 0 14px 22px;color:var(--ink-soft);">{"".join(f"<li><em>{t}</em> ({w}). {d}</li>" for t, w, d in C.FURTHER_READING)}</ul>
+    <ul style="margin:0 0 14px 22px;color:var(--ink-soft);"></ul>
+    {"".join(f'<details class="ww-teacher"><summary><em>{r["title"]}</em> ({r["when"]}) · {r["who"]}</summary><p>{r["desc"]}</p><div class="ww-story">{"".join(f"<p>{t}</p>" for t in r["text"])}</div><p class="ww-src">{r["source"]}</p></details>' for r in C.FURTHER_READING)}
 
     <div class="ww-module ww-closing">
       {"".join(f"<p>{x}</p>" for x in C.CLOSING)}
@@ -305,7 +306,7 @@ def build_md():
     B = C.BRIDGE
     L += ["", f"## {B['label']}: {B['title']}", "", ] + ["> " + strip(x) + "\n>" for x in B["text"]] + ["", f"*{B['source']}*", ""]
     L += [f"{i}. {q}" for i, q in enumerate(B["questions"], 1)] + ["", B["note"], "", f"> {B['protocol']}"]
-    L += ["", "## Further reading", ""] + [f"- *{t}* ({w}). {d}" for t, w, d in C.FURTHER_READING]
+    L += ["", "## Further reading", ""] + [x for r in C.FURTHER_READING for x in [f"### {r['title']} ({r['when']})", "", f"*{r['who']}.* {r['desc']}", ""] + ["> " + strip(t) + "\n>" for t in r["text"]] + ["", f"*{r['source']}*"]]
     L += ["", "## Closing", ""] + [f"*{x}*  " for x in C.CLOSING]
     L += ["", "## Our promise about check-ins", ""] + [f"- {x}" for x in C.PRIVACY_PROMISE]
     L += ["", C.ANALOGY_NOTE, "", C.SAFEGUARDING, "", "## How this course was made", ""]
