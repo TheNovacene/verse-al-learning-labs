@@ -13,7 +13,7 @@ import pathlib, subprocess, sys, shutil
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 from content import (COURSE, MODULES, FURTHER, FURTHER_LINKS, GLOSSARY, PRINCIPLE, CHARTER, STAGES,  # noqa: E402
-                     OUTCOMES, RESONANCE, FOUR_CLAIMS, LEAVING, CLOSING, LABS, LAB_NOTE, PROVENANCE)
+                     OUTCOMES, RESONANCE, FOUR_CLAIMS, LEAVING, CLOSING, LABS, LAB_NOTE, PROVENANCE, AVATAR, BIO)
 
 ROOT = HERE.parent.parent
 DOCS = ROOT / "docs"
@@ -135,7 +135,7 @@ def lab_html(n):
           <div class="lab-head">
             <p class="panel-k">Relational lab</p>
             <h3 id="lab{n}-h">{L['title']}</h3>
-            <p class="lab-q">The same starting point, three ways of relating. Try each one and compare.</p>
+            <p class="lab-q">The same starting point, three ways of relating. Try them out loud or on paper with another person, then compare.</p>
           </div>
           <div class="lab-tabs" role="tablist" aria-label="{L['title']}">{tabs}</div>
           {panels}
@@ -186,7 +186,7 @@ def web_module(m):
             <source src="{MEDIA}/{m['video']}.mp4" type="video/mp4">
             Your browser can’t play this film. <a href="{MEDIA}/{m['video']}.mp4">Download it instead</a>.
           </video>
-          <figcaption>Film · {m['duration']} · captions on screen</figcaption>
+          <figcaption>Film · {m['duration']} · captions on screen · presented by Kirstin’s AI avatar (<a href="#who">why?</a>)</figcaption>
           {transcript(n)}
         </figure>"""
     else:
@@ -246,6 +246,9 @@ def web_module(m):
 
 
 def web_page():
+    avatar_tx = "".join(f"<p>{x}</p>" for x in (HERE / "transcripts" / "avatar.txt").read_text(encoding="utf-8").split("\n\n") if x.strip())
+    avatar_pts = "".join(f"<li>{x}</li>" for x in AVATAR["points"])
+    bio_paras = "".join(f"<p>{x.format(book=BIO['book'][0])}</p>" for x in BIO["paras"])
     mods = "".join(web_module(m) for m in MODULES)
     pills = "".join(f'<a href="#module-{m["n"]}"><span>{m["n"]}</span>{m["title"]}</a>' for m in MODULES)
     further = "".join(
@@ -304,7 +307,7 @@ def web_page():
           <li><strong>Free</strong>, for ever</li>
           <li>Ages <strong>11 to adult</strong></li>
           <li>Five films, about <strong>3 minutes</strong> each</li>
-          <li><strong>No AI account</strong> needed</li>
+          <li>Just <strong>a pen, paper and another person</strong></li>
         </ul>
       </div>
       <div class="hero-art">{BETWEEN_SVG}</div>
@@ -327,6 +330,33 @@ def web_page():
     </div>
   </section>
 
+  <section class="who" id="who" aria-labelledby="who-h">
+    <div class="wrap">
+      <p class="kicker">Start here</p>
+      <h2 id="who-h">Who’s talking to you?</h2>
+      <div class="who-grid">
+        <div class="who-film">
+          <p class="who-lead">{AVATAR['lead']}</p>
+          <figure class="film">
+            <video controls preload="none" playsinline poster="{AVATAR['video']}-poster.jpg">
+              <source src="{AVATAR['video']}.mp4" type="video/mp4">
+              Your browser can’t play this film. <a href="{AVATAR['video']}.mp4">Download it instead</a>.
+            </video>
+            <figcaption>Film · {AVATAR['duration']} · captions on screen · <a href="{AVATAR['page']}">AI, synthetic media and consent</a></figcaption>
+            <details class="transcript"><summary>Read the transcript</summary>{avatar_tx}</details>
+          </figure>
+          <ul class="who-points">{avatar_pts}</ul>
+        </div>
+        <aside class="bio" aria-labelledby="bio-h">
+          <p class="panel-k">About the author</p>
+          <h3 id="bio-h">{BIO['name']}</h3>
+          <p class="bio-role">{BIO['role']}</p>
+          {bio_paras}
+          <p class="bio-links"><a href="{BIO['linkedin']}" rel="noopener">Kirstin on LinkedIn</a> · <a href="{BIO['book'][1]}" rel="noopener">The Dream of Eve and the Child Called Deux</a></p>
+        </aside>
+      </div>
+    </div>
+  </section>
 
   <section class="charter-sec" id="charter" aria-labelledby="charter-h">
     <div class="wrap">
@@ -426,7 +456,7 @@ def web_page():
 <footer class="site-footer">
   <div class="wrap">
     <div class="legal">
-      <p>© The Novacene · Verse-al Learning Labs · <a href="../index.html">learning5d.com</a> · <a href="../privacy.html">Privacy</a></p>
+      <p>© The Novacene · Verse-al Learning Labs · <a href="../index.html">learning5d.com</a> · <a href="../ai-and-synthetic-media.html">AI and synthetic media</a> · <a href="../privacy.html">Privacy</a></p>
     </div>
   </div>
 </footer>

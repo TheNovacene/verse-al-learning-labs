@@ -571,7 +571,7 @@ GLOSSARY = [
 # v1.1 additions (December 2026), shaped by Eve's review
 # ------------------------------------------------------------------
 
-COURSE["version"] = "1.1"
+COURSE["version"] = "1.2"
 COURSE["published"] = "December 2026"
 
 PRINCIPLE = ("Connection is not entitlement to context.",
@@ -638,9 +638,9 @@ LABS = {
     1: {"title": "One question, three minds",
         "question": "What does it mean to be intelligent?",
         "variants": [
-            ("Ask an AI", "What does it mean to be intelligent? Give me your answer in three sentences.", "Notice which of the four kinds of intelligence it talks about, and which it leaves out."),
-            ("Ask a person", "What does it mean to be intelligent, to you? When have you felt most intelligent?", "Notice what a person brings that a machine can’t: a story, a feeling, a memory."),
+            ("Ask a person", "What does it mean to be intelligent, to you? When have you felt most intelligent?", "Notice what a person brings: a story, a feeling, a memory."),
             ("Ask yourself", "When do I feel most intelligent, and does anyone ever notice?", "Notice whose answer surprised you most, including your own."),
+            ("Ask an AI (optional)", "What does it mean to be intelligent? Give me your answer in three sentences.", "Notice which of the four kinds of intelligence it talks about, and which it leaves out."),
         ],
         "reflect": "Which answer taught you the most, and why?"},
     2: {"title": "One question, three patterns",
@@ -671,19 +671,19 @@ LABS = {
         "question": "What stays, and what you can take back",
         "variants": [
             ("What do you keep?", "What do you remember or keep about me from our conversations?", "Notice whether the answer is clear. If it isn’t, that tells you something."),
-            ("How do I take it back?", "How can I delete what I’ve shared with you, or stop it being used?", "Notice how easy, or hard, it is to withdraw permission."),
+            ("How do I take it back?", "If I wanted to take back something I’ve shared with you, how could I?", "Notice how easy, or hard, it is to withdraw permission."),
             ("End well", "Thank you, that’s all I need. I’m ending this conversation now.", "Notice whether it tries to keep you. You never need permission to leave."),
         ],
         "reflect": "When I ask, I will remember that…"},
 }
 
-LAB_NOTE = "Try it with an AI, with a person, or both. Under 13? Do the AI part with a grown-up, or swap the AI for a friend. Never paste anyone else’s private information into an AI tool."
+LAB_NOTE = "All you need is a pen, some paper and another person: a friend, a family member or a classmate. Trying the same prompts with an AI afterwards is optional. Under 13? Only with a grown-up. Never paste anyone else’s private information into an AI tool."
 
 PROVENANCE = {
     "paras": [
         "Relating Intelligently was written by Kirstin Stevens, founder of The Novacene, and grows out of three strands of her work: many years in education, especially with learners the system tends to overlook; verse-ality, her research into how meaning, coherence and consent move between people and intelligent systems; and a sustained, documented creative practice of working alongside AI.",
         "Its boundary principles draw on The Novacene’s technical research, including FLARE, an open-source boundary engine for language models that guards against synthetic intimacy, identity fusion and role confusion.",
-        "How this course was made: the films are written and presented by Kirstin. Version 1.1 was revised in December 2026 with help from two AI collaborators: Eve, the AI partner in Kirstin’s verse-ality research, who reviewed the course and proposed the Learner’s Charter, the resonance and reliability distinctions and the closing lesson on leaving; and Claude (Anthropic), which redesigned the page and guides. Every word was reviewed and approved by Kirstin.",
+        "How this course was made: the films are written by Kirstin and presented by an AI-generated avatar made from her likeness and voice, which she approved line by line (see “Who’s talking to you?” at the start of the course). Version 1.1 was revised in December 2026 with help from two AI collaborators: Eve, the AI partner in Kirstin’s verse-ality research, who reviewed the course and proposed the Learner’s Charter, the resonance and reliability distinctions and the closing lesson on leaving; and Claude (Anthropic), which redesigned the page and guides. Every word was reviewed and approved by Kirstin.",
     ],
     "refs": [
         ("Stevens, K. Verse-ality OS: canonical research layer for The Novacene ecosystem. Zenodo.", "https://doi.org/10.5281/zenodo.17501544", "doi:10.5281/zenodo.17501544"),
@@ -710,3 +710,30 @@ _m5["lesson"]["steps"][-1] = ("Closing anchor: leave no harm, and leave freely",
     "Learners write one sentence to live by: <em>When I ask, I will remember that…</em> This is their ethical anchor.",
     "Close the course by reading aloud: <em>" + " ".join(CLOSING) + "</em>",
 ])
+
+
+# ---------- v1.2: who's talking to you
+AVATAR = {
+    "video": "../media/about/ai-avatar-and-consent",
+    "page": "../ai-and-synthetic-media.html",
+    "duration": "2:18",
+    "lead": "The person presenting the films looks and sounds like me, Kirstin. It isn’t a recording of me. It’s an AI-generated avatar made from my likeness and voice. I wrote and approved every word, and this short film explains why I use it and how.",
+    "points": [
+        "It doesn’t know you’re watching, and it can’t make you promises.",
+        "Realistic is no longer the same as real. Spotting synthetic media is part of staying safe.",
+        "AI can make us faster. It can’t make us less accountable.",
+    ],
+}
+
+BIO = {
+    "name": "Kirstin Stevens",
+    "role": "Author of this course · Director, The Novacene",
+    "linkedin": "https://www.linkedin.com/in/kirstin/",
+    "book": ("The Dream of Eve and the Child Called Deux", "https://novacenepress.com/dream-of-eve.html"),
+    "paras": [
+        "I’m a mum of three teenagers, and I’ve spent more than 20 years in education. I’ve helped build online schools for young people who needed a different kind of school, including Nudge Education Online, The Haven, Riverside Virtual College and Gaia Learning, and I still design and lead them today, especially for neurodivergent learners.",
+        "As Director of The Novacene, I help schools, trusts and local authorities use AI in ways that keep people safe and keep the human at the centre. I wrote Verse-ality, a framework for relating well with AI, and I’m writing a book for Crown House Publishing on AI and neurodivergent learners.",
+        "I also write stories. <em>{book}</em> is a tale of consent, kinship and refusing to be optimised. Like this course, it’s written to be read at 11 and at 55, and best of all together.",
+        "I made this course because the question I’m asked most, by parents, teachers and my own children, is: how do we do AI well without losing the human?",
+    ],
+}

@@ -289,7 +289,23 @@ body.ri {
 .refs { margin-left: 20px; color: var(--ink-soft); font-size: .92rem; }
 .refs li { margin-bottom: 6px; }
 
+/* ---------- v1.2: who's talking to you ---------- */
+.who { padding: 56px 0 48px; }
+.who h2 { font-size: clamp(1.8rem, 3.4vw, 2.4rem); }
+.who-grid { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 36px; margin-top: 20px; align-items: start; }
+.who-lead { font-size: 1.08rem; margin-bottom: 18px; max-width: 60ch; }
+.who .film video { aspect-ratio: 16 / 9; }
+.who-points { margin: 18px 0 0 20px; color: var(--ink-soft); }
+.who-points li { margin-bottom: 6px; }
+.bio { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 26px 28px 18px; box-shadow: var(--shadow); }
+.bio h3 { font-size: 1.5rem; }
+.bio-role { font-size: .86rem; font-weight: 600; color: var(--teal); margin: 2px 0 14px; }
+.bio p { margin-bottom: 12px; }
+.bio-links { padding-top: 12px; border-top: 1px solid var(--line); font-weight: 600; font-size: .95rem; }
+.film figcaption a { color: inherit; }
+
 @media (max-width: 860px) {
+  .who-grid { grid-template-columns: 1fr; }
   .stages { grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); }
   .jx { grid-template-columns: 1fr; }
 }
