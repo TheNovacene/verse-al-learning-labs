@@ -207,3 +207,4 @@ marimo/_lsp/
 __marimo__/
 
 _to_delete/
+build/relating-intelligently/out/
