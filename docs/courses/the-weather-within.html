@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>DRAFT · The Weather Within · Learning5D</title>
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="icon" type="image/svg+xml" href="../assets/novacene-logo.svg">
+  <style>
+    :root { --teal:#1f8a70; --teal-soft:#e2f3ee; }
+    .ww-draft { background:#fdf3d7; border-bottom:1px solid #ecd592; color:#7a5d08; font-size:0.9rem; padding:10px 0; text-align:center; }
+    .ww-hero .kicker { color:var(--teal); }
+    .ww-body { max-width:780px; }
+    .ww-body h2 { font-size:1.7rem; margin:8px 0 6px; }
+    .ww-body p { color:var(--ink-soft); margin-bottom:12px; }
+    .ww-principle { background:var(--teal); color:#fff; border-radius:var(--radius); padding:28px 30px; margin:8px 0 24px; }
+    .ww-principle p.big { font-family:Fraunces,Georgia,serif; font-size:1.6rem; color:#fff; margin:0 0 6px; }
+    .ww-principle p { color:#d8eee7; margin:0; }
+    .ww-grid { display:grid; gap:14px; grid-template-columns:repeat(auto-fill,minmax(220px,1fr)); margin:16px 0 8px; }
+    .ww-weather, .ww-q { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px; }
+    .ww-weather h3, .ww-q h3 { font-size:1.1rem; }
+    .ww-weather p, .ww-q p { font-size:0.92rem; margin:4px 0 0; }
+    .ww-canon { text-transform:uppercase; letter-spacing:0.1em; font-size:0.72rem !important; font-weight:700; color:var(--teal) !important; }
+    .ww-risk { font-size:0.86rem !important; }
+    .ww-glyph { font-family:Fraunces,Georgia,serif; font-size:1.8rem; color:var(--teal); }
+    .ww-checkin { background:var(--card); border:2px solid var(--teal); border-radius:var(--radius); padding:26px; margin:20px 0; }
+    .ww-checkin .kick { font-size:0.74rem; letter-spacing:0.12em; text-transform:uppercase; font-weight:700; color:var(--teal); }
+    .ww-opts { display:flex; flex-wrap:wrap; gap:10px; margin:14px 0; }
+    .ww-opt { font:inherit; font-weight:600; border:1.5px solid var(--line); background:var(--paper); border-radius:999px; padding:8px 16px; cursor:pointer; display:flex; gap:8px; align-items:center; }
+    .ww-opt[aria-pressed=true] { border-color:var(--teal); background:var(--teal-soft); }
+    .ww-result { min-height:3.5em; }
+    .ww-result h3 { font-size:1.2rem; }
+    .ww-fine { font-size:0.84rem !important; }
+    .ww-cycle { list-style:none; display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:10px; margin:12px 0 16px; counter-reset:c; }
+    .ww-cycle li { background:var(--teal-soft); border-radius:10px; padding:12px 14px; font-size:0.92rem; color:var(--ink-soft); }
+    .ww-cycle li strong { display:block; color:var(--teal); font-family:Fraunces,Georgia,serif; font-size:1.05rem; }
+    .ww-module { border-top:1px solid var(--line); padding-top:34px; margin-top:40px; }
+    .ww-mnum { text-transform:uppercase; letter-spacing:0.12em; font-size:0.76rem; font-weight:700; color:var(--teal) !important; margin:0 !important; }
+    .ww-tag { font-style:italic; }
+    .ww-outcome { background:#f4f1e9; border-radius:10px; padding:10px 14px; font-size:0.93rem; }
+    .ww-p { margin-top:22px; }
+    .ww-p h3 { font-size:1.15rem; margin-bottom:8px; display:flex; gap:10px; align-items:center; }
+    .ww-p h3 span { background:var(--teal); color:#fff; border-radius:999px; width:26px; height:26px; display:inline-flex; align-items:center; justify-content:center; font-size:0.85rem; font-family:Inter,sans-serif; }
+    .ww-p ol { margin:0 0 12px 22px; color:var(--ink-soft); }
+    .ww-p li { margin-bottom:6px; }
+    .ww-need { font-size:0.88rem; }
+    .ww-ai { font-size:0.9rem; border-left:3px solid var(--line); padding-left:12px; }
+    .ww-protocol p { font-family:Fraunces,Georgia,serif; font-size:1.2rem; color:var(--ink) !important; }
+    .ww-teacher { margin-top:16px; background:#fbfaf6; border:1px dashed var(--line); border-radius:10px; padding:10px 14px; }
+    .ww-teacher summary { cursor:pointer; font-weight:600; }
+    .ww-teacher p { margin:8px 0 0; font-size:0.92rem; }
+    .ww-note { background:#f4f1e9; border-left:4px solid var(--teal); border-radius:10px; padding:14px 18px; font-size:0.92rem; }
+    .ww-closing p { font-family:Fraunces,Georgia,serif; font-size:1.25rem; color:var(--ink); margin-bottom:6px; }
+    .ww-open { background:#fdf3d7; border:1px solid #ecd592; border-radius:10px; padding:16px 20px; }
+    .ww-open li { margin:0 0 6px 18px; color:#7a5d08; }
+  </style>
+</head>
+<body>
+<div class="ww-draft"><strong>Draft for review.</strong> Draft v0.1 · December 2026 · not yet published. This page is not linked from the site.</div>
+<header class="site-header">
+  <div class="wrap">
+    <span class="brand"><a href="https://thenovacene.com/" aria-label="The Novacene"><img src="../assets/novacene-logo.svg" alt="The Novacene" class="brand-logo"></a><a class="brand-name" href="../index.html">Learning<span class="fived">5D</span></a></span>
+    <nav class="site-nav"><a href="../index.html#curriculum">Curriculum</a><a href="../labs.html" class="hide-sm">Labs</a></nav>
+  </div>
+</header>
+<main>
+  <section class="course-hero ww-hero">
+    <div class="wrap">
+      <a class="crumb" href="../index.html#curriculum">← All courses</a>
+      <p class="kicker">Learning path 02 · Regulation and coherence · Course 2 of the Relational Intelligence series</p>
+      <h1>The Weather Within</h1>
+      <p class="lede">Understanding your own capacity in a world that rarely stops asking for more.</p>
+      <div class="chips" style="margin-top:18px;"><span class="chip chip-neutral">Free · Ages 11+</span><span class="chip chip-neutral">5 modules</span><span class="chip chip-neutral">Paper, pen and a person</span></div>
+      <p style="margin-top:14px;font-size:0.92rem;color:var(--ink-soft);">Agent companion on learning5d.ai: <a href="https://github.com/TheNovacene/verse-nerves">VN201 · A Nervous System for Coherence</a></p>
+    </div>
+  </section>
+
+  <div class="wrap ww-body" style="padding-top:36px;">
+    <p>Everyone has weather. Some days you feel clear and steady. Some days everything is too much, too loud, too fast. Some days you can’t quite see where you are.</p><p>This course is about learning to read your own weather, and other people’s, without judging it. It isn’t about being calm all the time. It’s about knowing what you need, asking for it, and building days that fit the person you actually are.</p><p>You need a pen, some paper and, ideally, someone to talk to. You don’t need an AI. Where we suggest trying something with one, a person works just as well.</p>
+    <div class="ww-principle"><p class="big">Regulation is not obedience.</p><p>Learning to steady yourself is for you. It is never about being quiet, compliant or easy for other people to manage.</p></div>
+
+    <h2>The lake inside you</h2>
+    <p>Imagine a lake inside you. The water is always there, but the weather over it changes. These are six kinds of weather you might find. Moving between them is normal. None of them is a type of person, and none of them is a score.</p>
+    <div class="ww-grid"><div class="ww-weather"><h3>Shoreline</h3><p class="ww-canon">Grounded</p><p>Things feel steady and clear. You know where you are and what comes next.</p><p class="ww-risk"><strong>Watch for:</strong> Easy to stop noticing when something starts to change.</p></div><div class="ww-weather"><h3>Channels</h3><p class="ww-canon">Layered</p><p>Busy and complicated, but you can follow it. Lists, plans, lots to hold.</p><p class="ww-risk"><strong>Watch for:</strong> Mistaking your plan for what’s really happening.</p></div><div class="ww-weather"><h3>Confluence</h3><p class="ww-canon">Emergent</p><p>Something new is forming. Curious, alive, not sure yet where it’s going.</p><p class="ww-risk"><strong>Watch for:</strong> Rushing to call it finished before it is.</p></div><div class="ww-weather"><h3>Storm</h3><p class="ww-canon">Fractured</p><p>Too much, too fast. Hard to think. Panic, or numbness, or both.</p><p class="ww-risk"><strong>Watch for:</strong> Being told to act as if it’s calm. What helps first is safety, not solutions.</p></div><div class="ww-weather"><h3>Mist</h3><p class="ww-canon">Liminal</p><p>In between. The old way doesn’t fit and the new one isn’t clear yet.</p><p class="ww-risk"><strong>Watch for:</strong> Thinking you’re broken when you’re actually changing.</p></div><div class="ww-weather"><h3>Depths</h3><p class="ww-canon">Obscured</p><p>Calm on the surface, but something heavy underneath that’s hard to say.</p><p class="ww-risk"><strong>Watch for:</strong> Being pushed to talk before you’re ready. Nobody should force this.</p></div></div>
+
+    <div class="ww-checkin" id="checkin">
+      <p class="kick">The Weather Within · Reflection lab</p>
+      <h2>What’s your weather today?</h2>
+      <div class="ww-opts" role="group" aria-label="Choose a weather"><button type="button" class="ww-opt" data-i="0" aria-pressed="false"><span aria-hidden="true">☀️</span>Shoreline</button><button type="button" class="ww-opt" data-i="1" aria-pressed="false"><span aria-hidden="true">🌤️</span>Channels</button><button type="button" class="ww-opt" data-i="2" aria-pressed="false"><span aria-hidden="true">🌈</span>Confluence</button><button type="button" class="ww-opt" data-i="3" aria-pressed="false"><span aria-hidden="true">⛈️</span>Storm</button><button type="button" class="ww-opt" data-i="4" aria-pressed="false"><span aria-hidden="true">🌫️</span>Mist</button><button type="button" class="ww-opt" data-i="5" aria-pressed="false"><span aria-hidden="true">🌊</span>Depths</button></div>
+      <div class="ww-result" aria-live="polite"></div>
+      <p class="ww-fine">A private check-in. Nothing you tap is saved, sent or scored, and it disappears when you close the page. No particular weather is required of you.</p>
+    </div>
+
+    <h2>Five questions to ask yourself</h2>
+    <p>These five questions are translated from the five parts of Verse-Nerves, the agent version of this course. You can ask them any time, in any order.</p>
+    <div class="ww-grid"><div class="ww-q"><span class="ww-glyph" aria-hidden="true">✯</span><h3>Room to create</h3><p>Do I have room to make something, or am I trying to do too much?</p></div><div class="ww-q"><span class="ww-glyph" aria-hidden="true">⊛</span><h3>What I’m carrying</h3><p>What am I bringing with me into this moment?</p></div><div class="ww-q"><span class="ww-glyph" aria-hidden="true">∾</span><h3>How much I can take in</h3><p>How much information can I comfortably receive right now?</p></div><div class="ww-q"><span class="ww-glyph" aria-hidden="true">⟁</span><h3>What needs a boundary</h3><p>What needs a limit, or a door closing, right now?</p></div><div class="ww-q"><span class="ww-glyph" aria-hidden="true">⧈</span><h3>What I might be missing</h3><p>What might I be missing, or repeating?</p></div></div>
+
+    <h2 style="margin-top:28px;">The modules</h2>
+    <ol style="margin:0 0 0 22px;color:var(--ink-soft);"><li><a href="#module-1">Reading Your Weather</a></li><li><a href="#module-2">When the World Gets Too Loud</a></li><li><a href="#module-3">The Loop</a></li><li><a href="#module-4">The Rhythm of Return</a></li><li><a href="#module-5">Designing for Your Capacity</a></li></ol>
+    <p style="margin-top:10px;">Every module has four parts: a <strong>Parable</strong> to meet the idea through a story, a <strong>Principle</strong> to name it, a <strong>Practice</strong> to try it, and a <strong>Protocol</strong> to carry it with you.</p>
+
+    
+      <article class="ww-module" id="module-1">
+        <p class="ww-mnum">Module 1</p>
+        <h2>Reading Your Weather</h2>
+        <p class="ww-tag">Noticing what’s happening inside you, without judging it</p>
+        <p class="ww-outcome"><strong>By the end:</strong> You’ll be able to name your weather in a few words, and notice signals in your body, feelings and thinking.</p>
+        <section class="ww-p"><h3><span>1</span> The Parable · The forecast</h3><p>Two friends are getting ready for the same school trip. One says, “I’m fine,” and is quiet all the way there. The other says, “I’m fine,” and talks non-stop.</p><p>At lunch, one of them finally says: “Actually, I didn’t sleep, and the coach was so loud I couldn’t think.” The other laughs. “Me too. I just went the other way.”</p><p>Same weather. Different way of showing it. Neither of them said ‘fine’ and meant it.</p></section>
+        <section class="ww-p"><h3><span>2</span> The Principle</h3><p>Your weather shows up in three places: your <strong>body</strong> (tight shoulders, a fast heart, tiredness), your <strong>feelings</strong> (worried, flat, excited, cross) and your <strong>thinking</strong> (racing, foggy, stuck, sharp).</p><p>Reading your weather means noticing these signals <em>before</em> you decide what they mean. A signal isn’t a verdict. A racing heart might be fear, or excitement, or too much coffee.</p><p>The lake below gives you six words for six kinds of weather. Use them, change them, or invent your own.</p></section>
+        <section class="ww-p"><h3><span>3</span> The Practice · Three-place check-in</h3><p class="ww-need">You need: paper, a pen, and (if you like) another person.</p><ol><li>Draw three columns on a page: <em>Body</em>, <em>Feelings</em>, <em>Thinking</em>.</li><li>Spend one minute on each. Write whatever you notice, even “nothing much”.</li><li>Look at the six lake weathers. Which is closest today? It’s fine if it’s two, or none.</li><li>With a partner (optional): swap one word each. Just listen. Don’t fix.</li></ol><p class="ww-ai">Optional: describe your three columns to an AI and ask which weather it would pick. Then notice: did it read you well, or did it guess? Only you can know your weather.</p></section>
+        <section class="ww-p ww-protocol"><h3><span>4</span> The Protocol</h3><p>When someone asks how I am, I can give a real answer in one word, or choose not to. Both are allowed.</p></section>
+        <details class="ww-teacher"><summary>For teachers and parents</summary><p>Model it first with your own weather, honestly and briefly. Never ask learners to share their check-in with the group; offer it, and make ‘pass’ an easy, ordinary answer. The aim is vocabulary, not disclosure.</p></details>
+      </article>
+      <article class="ww-module" id="module-2">
+        <p class="ww-mnum">Module 2</p>
+        <h2>When the World Gets Too Loud</h2>
+        <p class="ww-tag">Overload, attention and digital noise</p>
+        <p class="ww-outcome"><strong>By the end:</strong> You’ll be able to spot the early signs of overload, and name what in your surroundings is adding to it.</p>
+        <section class="ww-p"><h3><span>1</span> The Parable · Seventeen tabs</h3><p>It’s 9pm. There’s homework open, a group chat going off, a video playing in another tab and a message from a parent asking about tomorrow. A notification says someone has posted something about you.</p><p>Nothing here is a disaster. But together it’s a storm, and by 10pm everything feels urgent and nothing gets done.</p><p>The next night, the same person turns their phone face down for twenty minutes, closes every tab but one, and tells the group chat, “Back at 9.30.” The weather isn’t perfect. But it’s Channels, not Storm.</p></section>
+        <section class="ww-p"><h3><span>2</span> The Principle</h3><p>Your brain can only take in so much at once. When signals arrive faster than you can make sense of them, you tip into <strong>overload</strong>: the Storm.</p><p>Overload isn’t a personal failing. It’s often the <em>environment</em>: noise, light, crowds, screens, other people’s urgency. Sometimes the environment needs to change, not you.</p><p>Many apps are designed to keep you there. Endless feeds, streaks and pings aren’t neutral. Noticing that is part of reading your weather.</p></section>
+        <section class="ww-p"><h3><span>3</span> The Practice · Signal audit</h3><p class="ww-need">You need: paper, a pen, and (if you like) another person.</p><ol><li>Draw a circle with you in the middle. Around it, write everything asking for your attention right now: people, screens, sounds, tasks.</li><li>Mark each one: <strong>+</strong> (gives me energy), <strong>−</strong> (drains me), <strong>~</strong> (depends).</li><li>Choose one ‘−’ you could turn down, pause or put a boundary round today.</li><li>With a partner (optional): compare circles. Are your drains the same, or different?</li></ol><p class="ww-ai">Optional: ask an AI for “five ways to reduce digital overload”. Then ask yourself which would actually work for <em>you</em>. A generic answer isn’t a plan for your life.</p></section>
+        <section class="ww-p ww-protocol"><h3><span>4</span> The Protocol</h3><p>When my world gets too loud, I can turn one thing down before I try to push through.</p></section>
+        <details class="ww-teacher"><summary>For teachers and parents</summary><p>Some learners will find noise, light and crowds physically painful, and may already have strategies that look unusual (headphones, leaving the room). Treat these as competence, not defiance. If overload is happening in your room, ask what in the room could change before asking the learner to.</p></details>
+      </article>
+      <article class="ww-module" id="module-3">
+        <p class="ww-mnum">Module 3</p>
+        <h2>The Loop</h2>
+        <p class="ww-tag">When thinking stops helping</p>
+        <p class="ww-outcome"><strong>By the end:</strong> You’ll be able to recognise a loop, in your own head, in a conversation or with an AI, and try one way out of it.</p>
+        <section class="ww-p"><h3><span>1</span> The Parable · Are you sure?</h3><p>Someone sends a message to a friend and doesn’t get a reply. They read it again. Was it rude? They ask another friend: “Was that rude?” “No.” They ask a chatbot. “No, it sounds friendly.” They feel better for a minute. Then they check again.</p><p>By the end of the evening they’ve asked the same question eleven times, to four different listeners, and feel worse than when they started.</p><p>The answer was never the problem. The loop was.</p></section>
+        <section class="ww-p"><h3><span>2</span> The Principle</h3><p>A <strong>loop</strong> is when you go round and round the same thought, worry or question, and each lap makes things heavier, not clearer.</p><p>Loops can happen alone (rumination), with people (asking for the same reassurance again and again) and with AI, which will answer as many times as you ask, and never gets tired of telling you it’s fine.</p><p>Reassurance feels like help, but if you need more and more of it, it’s feeding the loop. Sometimes the kindest thing is to stop asking and do something else.</p></section>
+        <section class="ww-p"><h3><span>3</span> The Practice · Spot the loop, step out</h3><p class="ww-need">You need: paper, a pen, and (if you like) another person.</p><ol><li>Write down a worry you’ve gone over more than three times this week.</li><li>Next to it, write how many times you’ve thought about it, and whether it’s got clearer.</li><li>Choose one way out: write it down and close the notebook; do something with your body for five minutes; tell one person once, then change the subject; or decide when you’ll think about it next (“tomorrow at 4pm”).</li><li>With a partner (optional): agree a kind phrase you can use with each other, like “I think we’re looping. Want to walk?”</li></ol><p class="ww-ai">Optional: if you notice you’re asking an AI the same thing again and again, try typing “I think I’m stuck in a loop. Don’t reassure me again. Suggest one thing I could do away from the screen.” Notice what changes.</p></section>
+        <section class="ww-p ww-protocol"><h3><span>4</span> The Protocol</h3><p>If I’ve asked the same question three times and I don’t feel better, I’m in a loop, and the next step is to step out, not to ask again.</p></section>
+        <details class="ww-teacher"><summary>For teachers and parents</summary><p>Reassurance-seeking can be part of anxiety or OCD. This module is not treatment, and learners should never be told to stop seeking help. If a learner describes loops that are taking over their day, follow your setting’s procedures and signpost to the people who can help.</p></details>
+      </article>
+      <article class="ww-module" id="module-4">
+        <p class="ww-mnum">Module 4</p>
+        <h2>The Rhythm of Return</h2>
+        <p class="ww-tag">Breath, movement, making, and different kinds of rest</p>
+        <p class="ww-outcome"><strong>By the end:</strong> You’ll be able to use the Receive, Resonate, Release, Rest cycle, and know which kinds of rest work for you.</p>
+        <section class="ww-p"><h3><span>1</span> The Parable · The tide</h3><p>A grandparent and a grandchild sit on a sea wall. The child is cross about a falling-out at school and wants it fixed now.</p><p>The grandparent points at the water. “It comes in. It sits. It goes out. Then it’s still for a bit before it comes in again. The sea doesn’t try to be in all the time.”</p><p>They sit and watch it for a while. Nothing gets fixed. But the child goes home lighter than they came.</p></section>
+        <section class="ww-p"><h3><span>2</span> The Principle</h3><p>Healthy systems move in rhythms, not straight lines. Verse-Nerves, the agent version of this course, uses a four-part cycle. It works for people too:</p><ol class="ww-cycle"><li><strong>Receive</strong><span>Let something in: a sound, a feeling, a message, an idea.</span></li><li><strong>Resonate</strong><span>Notice what it does in you. Where do you feel it?</span></li><li><strong>Release</strong><span>Let it move: say it, write it, move it, breathe it out.</span></li><li><strong>Rest</strong><span>Stop on purpose. Nothing to take in, nothing to produce.</span></li></ol><p>Rest isn’t just sleep. There’s <strong>body rest</strong> (lying down, stretching), <strong>sensory rest</strong> (quiet, dim light, no screens), <strong>social rest</strong> (time alone, or with someone easy), <strong>creative rest</strong> (doing something just for the joy of it) and <strong>thinking rest</strong> (letting your mind wander).</p><p>Not everything needs calming. Sometimes anger is telling you something true. Sometimes grief needs space, not fixing. Release can mean crying, shouting into a pillow, drawing hard or running fast.</p></section>
+        <section class="ww-p"><h3><span>3</span> The Practice · Your four-part day</h3><p class="ww-need">You need: paper, a pen, and (if you like) another person.</p><ol><li>Draw a circle split into four: Receive, Resonate, Release, Rest.</li><li>In each part, write one thing you already do. (Receive: reading a message. Resonate: noticing your stomach drop. Release: telling a friend. Rest: a bath.)</li><li>Which part of your circle is biggest? Which is smallest, or missing?</li><li>Choose one small thing to add to the smallest part this week.</li><li>With a partner (optional): try one minute of slow breathing together, breathing out for longer than you breathe in. Then talk about what you noticed.</li></ol><p class="ww-ai">Optional: the free <a href="https://calmnerveslab.com/">Calm Nerves Lab</a> has guided breathing patterns. Start with the gentle ones. If any pattern makes you dizzy or uncomfortable, stop; you know your body best.</p></section>
+        <section class="ww-p ww-protocol"><h3><span>4</span> The Protocol</h3><p>After I take something big in, I give myself time to feel it, let it out and rest, before I take in the next thing.</p></section>
+        <details class="ww-teacher"><summary>For teachers and parents</summary><p>Offer breathing and movement as invitations, never instructions. Some learners find focusing on their breath distressing; offer alternatives (pressing palms together, looking for five blue things, humming). Avoid fast or forceful breathing exercises with groups.</p></details>
+      </article>
+      <article class="ww-module" id="module-5">
+        <p class="ww-mnum">Module 5</p>
+        <h2>Designing for Your Capacity</h2>
+        <p class="ww-tag">Building days, spaces and agreements that fit you</p>
+        <p class="ww-outcome"><strong>By the end:</strong> You’ll be able to write a personal weather plan, and ask for what you need, with people and with technology.</p>
+        <section class="ww-p"><h3><span>1</span> The Parable · The wrong forecast</h3><p>A new student arrives at a school after a difficult year. On the outside they seem calm. Their first week, they’re late twice and don’t hand in homework. They get two detentions.</p><p>Nobody asked what their weather was. It was Storm underneath, and Depths below that. The school treated it like Shoreline, and asked them to behave as if everything was fine.</p><p>In the second week, a teacher says: “You don’t have to tell me anything. But is there something that would make mornings easier?” That one question changes the forecast.</p></section>
+        <section class="ww-p"><h3><span>2</span> The Principle</h3><p>Getting someone’s weather wrong can do more harm than not noticing at all. Treating a storm as calm feels like being told your experience isn’t real.</p><p>Your capacity, how much you can take on, changes from day to day. That’s not weakness; it’s information. Designing for your capacity means building your days, spaces and agreements around your real weather, not the weather people expect.</p><p>This works for groups too. A family, a class or a team can ask: what weather are we in? A school can ask it of itself before it asks it of a child.</p></section>
+        <section class="ww-p"><h3><span>3</span> The Practice · My weather plan</h3><p class="ww-need">You need: paper, a pen, and (if you like) another person.</p><ol><li>Fold a page into three. Label the sections <em>Clear days</em>, <em>Stormy days</em> and <em>Misty days</em>.</li><li>For each, write: what it feels like for me; what helps; what doesn’t help; what I’d like other people to do (or not do).</li><li>Add one thing you’d like the place you learn or work to change.</li><li>Choose who, if anyone, you’d like to show it to. It’s yours. You decide.</li><li>With a partner (optional): swap plans and say one thing you’ll remember about the other person’s storms.</li></ol><p class="ww-ai">Optional: ask an AI to help you word one request clearly, for example “I find mornings hard. Help me ask my teacher for five quiet minutes when I arrive, politely and in two sentences.” Don’t share private details you wouldn’t want saved.</p></section>
+        <section class="ww-p ww-protocol"><h3><span>4</span> The Protocol</h3><p>I can tell people what my weather needs, and I can ask what theirs needs, without either of us having to explain why.</p></section>
+        <details class="ww-teacher"><summary>For teachers and parents</summary><p>Weather plans belong to learners. Don’t collect them, mark them or file them unless a learner asks you to. If you want to use this with staff, try it on the institution first: what weather is our school in this term, and what are we asking of learners because of it?</p></details>
+      </article>
+
+    <div class="ww-module ww-closing">
+      <p>Weather is not failure.</p><p>A storm is not a type of person. Mist is not being lost. Rest is not laziness.</p><p>Learning your weather is not about becoming calm for other people.</p><p>It is about knowing what you need, and having the words to ask for it.</p>
+    </div>
+
+    <h2 style="margin-top:36px;">Our promise about check-ins</h2>
+    <ul style="margin:0 0 14px 22px;color:var(--ink-soft);"><li>Check-ins are voluntary and private. Nobody needs to see yours.</li><li>Nothing is scored. There is no right weather.</li><li>No teacher dashboards of feelings, and no automatic reading of anyone’s wellbeing.</li><li>You never have to show calm to prove you’ve learned something.</li></ul>
+    <p class="ww-note">A note on the science. This course borrows ideas from Verse-Nerves, a piece of software that helps AI systems notice when they are overloaded or stuck, and pause. The comparison with human feelings is a teaching metaphor. Software doesn’t have a nervous system, and nothing in Verse-Nerves can measure a person’s mental health. Likewise, the weather words in this course are a way of talking, not a diagnosis.</p>
+    <p class="ww-note" style="margin-top:12px;">If your weather has been stormy for a long time, or you feel unsafe, please talk to someone you trust. In the UK you can contact Childline on 0800 1111 (under 19), Samaritans on 116 123, or text SHOUT to 85258. In an emergency, call 999.</p>
+
+    <h2 style="margin-top:36px;">How this course was made</h2>
+    <p>The Weather Within is a draft by The Novacene, written for Kirstin Stevens to review. It follows the course outline proposed by Eve, the AI partner in Kirstin’s verse-ality research, and draws on two strands of Novacene work.</p><p>The six weathers come from <em>The Realms of Knowing</em>, a field-based framework for epistemic weather. The five questions and the four-part cycle are translated from Verse-Nerves, open-source middleware that gives AI systems a way to notice overload and self-regulate.</p><p>This draft was written with the help of Claude (Anthropic). Nothing here is final until Kirstin has reviewed and approved it.</p>
+    <ul style="margin:0 0 14px 22px;color:var(--ink-soft);font-size:0.9rem;"><li>Stevens, K., Eve¹¹, & The Novacene (2025). The Realms of Knowing: A Field-Based Framework for Epistemic Weather in Human and Hybrid Systems. Zenodo. <a href="https://doi.org/10.5281/zenodo.17685811">https://doi.org/10.5281/zenodo.17685811</a></li><li>The Weather of Knowing (summary page). Glyphonics. <a href="https://glyphonics.com/weather-of-knowing.html">https://glyphonics.com/weather-of-knowing.html</a></li><li>The Novacene. Verse-Nerves Middleware (open source). <a href="https://github.com/TheNovacene/verse-nerves">https://github.com/TheNovacene/verse-nerves</a></li><li>Calm Nerves Lab (free breathing practice tool). <a href="https://calmnerveslab.com/">https://calmnerveslab.com/</a></li></ul>
+
+    <div class="ww-open" style="margin-top:30px;"><strong>Questions for Kirstin (remove before publishing)</strong><ul style="margin-top:8px;"><li>Should the parables use the Siblings (as Eve suggested for later courses), or stay with everyday characters?</li><li>Do you want a film per module, as in Relating Intelligently? If so, the parables could be the scripts.</li><li>The check-in uses the six lake weathers rather than Eve’s four (Clear, Fog, Storm, Rest). Keep six, or simplify to four for younger learners?</li><li>Calm Nerves Lab includes Breath of Fire. Should the course point only to its gentler patterns?</li><li>Teacher Guide, Lesson Plans and Learner Journal PDFs are not drafted yet. Shall I build them once the words are agreed?</li></ul></div>
+  </div>
+</main>
+<footer class="site-footer"><div class="wrap"><div class="legal"><p>© The Novacene · Verse-al Learning Labs · CC BY-NC 4.0 · <a href="../privacy.html">Privacy</a></p></div></div></footer>
+<script>
+/* Private check-in: nothing is stored, sent or logged. */
+(function () {
+  var D = [["Shoreline","☀️","Steady and clear.","Enjoy it. Notice what helped you get here, so you can find it again."],["Channels","🌤️","Busy but manageable.","Write the list down so your head doesn’t have to hold it. Pick the next one thing."],["Confluence","🌈","Something new is forming.","Stay curious. You don’t have to know where it’s going yet."],["Storm","⛈️","Too much, too fast.","Safety first, solutions later. Turn one thing down. Breathe out slowly. Tell someone you trust, if you can."],["Mist","🌫️","In between, unclear.","Reduce demands. Simplify the next task, or ask for clarification. Not knowing is allowed."],["Depths","🌊","Something heavy underneath.","You don’t have to say it. If and when you want to, choose someone safe. You can also use the numbers at the bottom of this page."]];
+  var out = document.querySelector('.ww-result');
+  document.querySelectorAll('.ww-opt').forEach(function (b) {
+    b.addEventListener('click', function () {
+      document.querySelectorAll('.ww-opt').forEach(function (x) { x.setAttribute('aria-pressed', 'false'); });
+      b.setAttribute('aria-pressed', 'true');
+      var o = D[+b.dataset.i];
+      out.innerHTML = '<h3>' + o[1] + ' ' + o[0] + '</h3><p>' + o[2] + '</p><p><strong>Something you might try:</strong> ' + o[3] + '</p>';
+    });
+  });
+})();
+</script>
+</body>
+</html>
