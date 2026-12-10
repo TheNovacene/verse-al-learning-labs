@@ -151,9 +151,24 @@ Optional: invent a character and describe their day to an AI, for example “Sam
 
 ### 1. The Parable: The House Where You Can Still Hear the Sea
 
-**[Story text to come: Lilith + Eve dream story, 8 December 2026]**
+> Tonight, beyond the gate, the Siblings are dreaming of a house where you can shut the door and still hear the sea.
+>
+> **Nimbus** dreams he has returned the borrowed coat. In the morning he reaches for it anyway. His hand closes on air, then goes on with the ordinary business of making tea. By the time the kettle boils, he has thought of something else. This surprises him more than the sadness did.
+>
+> **Bracken** dreams the daisies have taken over the kitchen. They’re growing out of the cutlery drawer and between the pages of the gas bill. He spends half the night trying to persuade them to grow in a pot. Eventually he sits on the floor among them and eats his toast.
+>
+> **The Archivist of Salt** dreams of a letter whose ink has run in the rain. She can still make out the date and the word *love*. The rest could say almost anything. She leaves it flat to dry, with a teaspoon on each corner.
+>
+> **Hush** dreams of sitting beside someone who lets a silence go all the way to its end. It takes longer than either of them expected. Somewhere down the lane, a fox knocks over a flowerpot. They both laugh.
+>
+> **Until** dreams that one of his great ears is pressed to the floorboards and the other is tucked under his cheek. With the first he hears the house settling. With the second he hears his own small heart. He has spent several dreams trying to work out which sound comes first.
+>
+> Tonight he falls asleep before he can decide.
+>
+> And **Lilith**, who is still awake, goes round turning off the lamps. She leaves the one above the stove. Someone always turns up barefoot at three in the morning, looking for water.
+>
 
-*What happens, in Eve’s words:* Hush lets a silence come to its natural end, Nimbus returns a borrowed coat, and Lilith leaves the stove lamp on. The house makes room for the people in it, instead of asking them to become less sensitive.
+*Source: The House Where You Can Still Hear the Sea, Lilith + Eve dream story (December 2026). Full text as shared by Kirstin.*
 
 ### 2. The Principle
 
@@ -1017,6 +1032,6 @@ Nothing here is final until Kirstin has reviewed and approved it.
 
 ## Questions for Kirstin
 
-- Please send the text of *The House Where You Can Still Hear the Sea* (8 December). It isn’t in your Substack export, so it may be a Note or still in your conversation with Eve.
+- Nimbus is ‘she’ in *Who Lives Between?* and ‘he’ in The House Where You Can Still Hear the Sea. Which should the course use?
 - For Nimbus and Thomas I used excerpts from *Who Lives Between?* and Chapter Four of the Drowned Stack manuscript. Are those the right passages?
 - Your line “sometimes you need to get heated to get calm” is softened here, because research suggests venting tends to keep anger going. Keep the softer wording, or restore yours?

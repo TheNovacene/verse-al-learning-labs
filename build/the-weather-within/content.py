@@ -141,10 +141,12 @@ MODULES = [
         "title": "When the World Gets Too Loud",
         "tagline": "Overload, attention, and places that make room for us",
         "outcome": "You’ll be able to spot the early signs of overload, name what in your surroundings is adding to it, and imagine how a place could change to make room for you.",
-        "parable": placeholder(
-            "The House Where You Can Still Hear the Sea",
-            "Lilith + Eve dream story, 8 December 2026",
-            "Hush lets a silence come to its natural end, Nimbus returns a borrowed coat, and Lilith leaves the stove lamp on. The house makes room for the people in it, instead of asking them to become less sensitive."),
+        "parable": {
+            "title": "The House Where You Can Still Hear the Sea",
+            "text": story("the-house-where-you-can-still-hear-the-sea.txt"),
+            "source": source("the-house-where-you-can-still-hear-the-sea.txt"),
+            "image": ("../media/the-weather-within/moonlit-seaside-house-beyond-the-gate.jpg", "A moonlit house by the sea, beyond the gate"),
+        },
         "principle": [
             "Your brain can only take in so much at once. When signals arrive faster than you can make sense of them, you tip into <strong>overload</strong>: the Storm.",
             "Overload isn’t a personal failing. It’s often the <em>environmental weather</em>: noise, light, crowds, screens, other people’s urgency. Sometimes the place needs to change, not you. A good house, a good classroom, a good app makes room for the people in it.",
@@ -355,7 +357,7 @@ PROVENANCE = {
 }
 
 OPEN_QUESTIONS = [
-    "Please send the text of <em>The House Where You Can Still Hear the Sea</em> (8 December). It isn’t in your Substack export, so it may be a Note or still in your conversation with Eve.",
+    "Nimbus is ‘she’ in <em>Who Lives Between?</em> and ‘he’ in The House Where You Can Still Hear the Sea. Which should the course use?",
     "For Nimbus and Thomas I used excerpts from <em>Who Lives Between?</em> and Chapter Four of the Drowned Stack manuscript. Are those the right passages?",
     "Your line “sometimes you need to get heated to get calm” is softened here, because research suggests venting tends to keep anger going. Keep the softer wording, or restore yours?",
 ]
