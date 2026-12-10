@@ -30,9 +30,33 @@ def cycle_html():
     return f'<ol class="ww-cycle">{items}</ol>'
 
 
+def locations_html():
+    items = "".join(f'<li><strong>{n}</strong><span>{q}</span></li>' for n, q in C.LOCATIONS)
+    return f'<ol class="ww-cycle">{items}</ol><p>{C.LOCATIONS_NOTE}</p>'
+
+
+def capacity_html():
+    return f'<p class="ww-callout"><strong>{C.CAPACITY_LITERACY[0]}:</strong> {C.CAPACITY_LITERACY[1]}</p>'
+
+
+BLOCKS = {"CYCLE": lambda: cycle_html() + f'<p class="ww-fine">{C.CYCLE_NOTE}</p>', "LOCATIONS": locations_html, "CAPACITY": capacity_html}
+
+
+def parable_html(p):
+    if p.get("placeholder"):
+        return (f'<div class="ww-placeholder"><p><strong>Story text to come.</strong> {p["source"]}.</p>'
+                f'<p><em>What happens, in Eve’s words:</em> {p["summary"]}</p></div>')
+    body = "".join("<p>[…]</p>" if t == "[...]" else f"<p>{t}</p>" for t in p["text"])
+    return f'<div class="ww-story">{body}</div><p class="ww-src">{p["source"]}</p>'
+
+
 def module_html(m):
     p = m["parable"]
-    principle = "".join(cycle_html() if x == "CYCLE" else f"<p>{x}</p>" for x in m["principle"])
+    principle = "".join(BLOCKS[x]() if x in BLOCKS else f"<p>{x}</p>" for x in m["principle"])
+    comp = ""
+    if m.get("companion"):
+        c = m["companion"]
+        comp = f'<section class="ww-p"><h3><span>+</span> {c["title"]}</h3><p class="ww-src">{c["label"]}</p><div class="ww-story">{"".join(f"<p>{t}</p>" for t in c["text"])}</div></section>'
     steps = "".join(f"<li>{s}</li>" for s in m["practice"]["steps"])
     return f'''
       <article class="ww-module" id="module-{m["n"]}">
@@ -41,7 +65,7 @@ def module_html(m):
         <p class="ww-tag">{m["tagline"]}</p>
         <p class="ww-outcome"><strong>By the end:</strong> {m["outcome"]}</p>
         <div class="ww-film" aria-hidden="true">Film for Module {m["n"]}: coming later</div>
-        <section class="ww-p"><h3><span>1</span> The Parable · {p["title"]}</h3>{"".join(f"<p>{t}</p>" for t in p["text"])}</section>
+        <section class="ww-p"><h3><span>1</span> The Parable · {p["title"]}</h3>{parable_html(p)}</section>{comp}
         <section class="ww-p"><h3><span>2</span> The Principle</h3>{principle}</section>
         <section class="ww-p"><h3><span>3</span> The Practice · {m["practice"]["title"]}</h3><p class="ww-need">You need: paper, a pen, and (if you like) another person.</p><ol>{steps}</ol><p class="ww-ai">{m["practice"]["with_ai"]}</p></section>
         <section class="ww-p ww-protocol"><h3><span>4</span> The Protocol</h3><p>{m["protocol"]}</p></section>
@@ -63,7 +87,7 @@ def build_html():
         "[" + ",".join('"' + html.escape(x, quote=True) + '"' for x in (n, e, s, t)) + "]"
         for n, e, s, t in C.CHECKIN["options"]) + "]"
     mods = "".join(module_html(m) for m in C.MODULES)
-    toc = "".join(f'<li><a href="#module-{m["n"]}">{m["title"]}</a></li>' for m in C.MODULES)
+    toc = "".join(f'<li><a href="#module-{m["n"]}">{m["title"]}</a></li>' for m in C.MODULES) + '<li><a href="#bridge">Bridge: The Next Photograph</a></li>'
     refs = "".join(f'<li>{t} <a href="{u}">{u}</a></li>' for t, u in C.PROVENANCE["refs"])
     oq = "".join(f"<li>{q}</li>" for q in C.OPEN_QUESTIONS)
     agent_t, agent_u = C.COURSE["agent_companion"]
@@ -110,6 +134,15 @@ def build_html():
     .ww-tag {{ font-style:italic; }}
     .ww-outcome {{ background:#f4f1e9; border-radius:10px; padding:10px 14px; font-size:0.93rem; }}
     .ww-p {{ margin-top:22px; }}
+    .ww-story {{ border-left:3px solid var(--teal); padding:4px 0 4px 18px; font-family:Fraunces,Georgia,serif; }}
+    .ww-story p {{ color:var(--ink) !important; margin-bottom:6px !important; }}
+    .ww-src {{ font-size:0.82rem !important; font-style:italic; }}
+    .ww-placeholder {{ background:#fdf3d7; border:1px dashed #ecd592; border-radius:10px; padding:14px 18px; }}
+    .ww-placeholder p {{ color:#7a5d08 !important; font-size:0.93rem; }}
+    .ww-callout {{ background:var(--teal-soft); border-radius:10px; padding:12px 16px; color:var(--ink) !important; }}
+    .ww-rev {{ width:100%; border-collapse:collapse; font-size:0.9rem; }}
+    .ww-rev th, .ww-rev td {{ text-align:left; padding:8px 10px; border-bottom:1px solid var(--line); vertical-align:top; color:var(--ink-soft); }}
+    .ww-rev th {{ color:var(--ink); }}
     .ww-film {{ border:1.5px dashed var(--line); border-radius:12px; padding:22px; text-align:center; color:var(--ink-soft); font-size:0.88rem; margin-top:14px; background:#fbfaf6; }}
     .ww-p h3 {{ font-size:1.15rem; margin-bottom:8px; display:flex; gap:10px; align-items:center; }}
     .ww-p h3 span {{ background:var(--teal); color:#fff; border-radius:999px; width:26px; height:26px; display:inline-flex; align-items:center; justify-content:center; font-size:0.85rem; font-family:Inter,sans-serif; }}
@@ -149,9 +182,9 @@ def build_html():
 
   <div class="wrap ww-body" style="padding-top:36px;">
     {"".join(f"<p>{x}</p>" for x in C.INTRO)}
-    <div class="ww-principle"><p class="big">{C.PRINCIPLE[0]}</p><p>{C.PRINCIPLE[1]}</p></div>
+    {"".join(f'<div class="ww-principle"><p class="big">{a}</p><p>{b}</p></div>' for a, b in C.PRINCIPLES)}
 
-    <h2>The lake inside you</h2>
+    <h2>The lake</h2>
     <p>{C.LAKE_INTRO}</p>
     <div class="ww-grid">{lake}</div>
 
@@ -174,6 +207,17 @@ def build_html():
 
     {mods}
 
+    <article class="ww-module" id="bridge">
+      <p class="ww-mnum">{C.BRIDGE["label"]}</p>
+      <h2>{C.BRIDGE["title"]}</h2>
+      <div class="ww-placeholder"><p><strong>Story text to come.</strong> {C.BRIDGE["source"]}.</p><p><em>What happens:</em> {C.BRIDGE["summary"]}</p></div>
+      <section class="ww-p"><h3><span>?</span> Four questions</h3><ol>{"".join(f"<li>{q}</li>" for q in C.BRIDGE["questions"])}</ol><p>{C.BRIDGE["note"]}</p></section>
+      <section class="ww-p ww-protocol"><h3><span>4</span> The Protocol</h3><p>{C.BRIDGE["protocol"]}</p></section>
+    </article>
+
+    <h2 style="margin-top:36px;">Further reading</h2>
+    <ul style="margin:0 0 14px 22px;color:var(--ink-soft);">{"".join(f"<li><em>{t}</em> ({w}). {d}</li>" for t, w, d in C.FURTHER_READING)}</ul>
+
     <div class="ww-module ww-closing">
       {"".join(f"<p>{x}</p>" for x in C.CLOSING)}
     </div>
@@ -186,6 +230,9 @@ def build_html():
     <h2 style="margin-top:36px;">How this course was made</h2>
     {"".join(f"<p>{x}</p>" for x in C.PROVENANCE["paras"])}
     <ul style="margin:0 0 14px 22px;color:var(--ink-soft);font-size:0.9rem;">{refs}</ul>
+
+    <h2 style="margin-top:36px;">What changed in v0.3</h2>
+    <table class="ww-rev"><thead><tr><th>v0.2</th><th>v0.3</th></tr></thead><tbody>{"".join(f"<tr><td>{a}</td><td>{b}</td></tr>" for a, b in C.REVISIONS)}</tbody></table>
 
     <div class="ww-open" style="margin-top:30px;"><strong>Questions for Kirstin (remove before publishing)</strong><ul style="margin-top:8px;">{oq}</ul></div>
   </div>
@@ -216,7 +263,8 @@ def build_md():
          f"{C.COURSE['path']} · Course {C.COURSE['course_no']} of the {C.COURSE['series']} series · {C.COURSE['status']}",
          f"Agent companion: {C.COURSE['agent_companion'][0]}", ""]
     L += [strip(x) + "\n" for x in C.INTRO]
-    L += [f"> **{C.PRINCIPLE[0]}** {C.PRINCIPLE[1]}", "", "## The lake inside you", "", C.LAKE_INTRO, ""]
+    L += [f"> **{a}** {b}\n" for a, b in C.PRINCIPLES]
+    L += ["## The lake", "", C.LAKE_INTRO, ""]
     L += [f"- **{lk}** ({canon}): {feel} *Watch for:* {risk}" for lk, canon, feel, risk in C.WEATHERS]
     L += ["", f"## Check-in: {C.CHECKIN['title']}", "", C.CHECKIN["note"], ""]
     L += [f"- {e} **{n}**: {s} *Something you might try:* {t}" for n, e, s, t in C.CHECKIN["options"]]
@@ -226,20 +274,39 @@ def build_md():
     for m in C.MODULES:
         L += ["", f"## Module {m['n']}: {m['title']}", "", f"*{m['tagline']}*", "", f"**By the end:** {m['outcome']}", "", f"*[Film for Module {m['n']}: coming later]*", "",
               f"### 1. The Parable: {m['parable']['title']}", ""]
-        L += [strip(x) + "\n" for x in m["parable"]["text"]]
+        pp = m["parable"]
+        if pp.get("placeholder"):
+            L += [f"**[Story text to come: {pp['source']}]**", "", f"*What happens, in Eve’s words:* {strip(pp['summary'])}", ""]
+        else:
+            L += ["> " + strip(x) + "\n>" for x in pp["text"]] + ["", f"*{pp['source']}*", ""]
+        if m.get("companion"):
+            c = m["companion"]
+            L += [f"### Companion parable: {c['title']}", "", f"*{c['label']}*", ""] + [strip(x) + "\n" for x in c["text"]]
         L += ["### 2. The Principle", ""]
         for x in m["principle"]:
-            L += ([f"- **{n}**: {d}" for n, d in C.CYCLE] + [""]) if x == "CYCLE" else [strip(x) + "\n"]
+            if x == "CYCLE":
+                L += [f"- **{n}**: {d}" for n, d in C.CYCLE] + ["", C.CYCLE_NOTE, ""]
+            elif x == "LOCATIONS":
+                L += [f"- **{n}**: {q}" for n, q in C.LOCATIONS] + ["", C.LOCATIONS_NOTE, ""]
+            elif x == "CAPACITY":
+                L += [f"**{C.CAPACITY_LITERACY[0]}:** {C.CAPACITY_LITERACY[1]}", ""]
+            else:
+                L += [strip(x) + "\n"]
         L += [f"### 3. The Practice: {m['practice']['title']}", "", "*You need: paper, a pen, and (if you like) another person.*", ""]
         L += [f"{i}. {strip(s)}" for i, s in enumerate(m["practice"]["steps"], 1)]
         L += ["", strip(m["practice"]["with_ai"]), "", "### 4. The Protocol", "", f"> {m['protocol']}", "",
               f"**For teachers and parents:** {strip(m['teacher'])}"]
+    B = C.BRIDGE
+    L += ["", f"## {B['label']}: {B['title']}", "", f"**[Story text to come: {B['source']}]**", "", f"*What happens:* {B['summary']}", ""]
+    L += [f"{i}. {q}" for i, q in enumerate(B["questions"], 1)] + ["", B["note"], "", f"> {B['protocol']}"]
+    L += ["", "## Further reading", ""] + [f"- *{t}* ({w}). {d}" for t, w, d in C.FURTHER_READING]
     L += ["", "## Closing", ""] + [f"*{x}*  " for x in C.CLOSING]
     L += ["", "## Our promise about check-ins", ""] + [f"- {x}" for x in C.PRIVACY_PROMISE]
     L += ["", C.ANALOGY_NOTE, "", C.SAFEGUARDING, "", "## How this course was made", ""]
     L += [strip(x) + "\n" for x in C.PROVENANCE["paras"]]
     L += [f"- {t} {u}" for t, u in C.PROVENANCE["refs"]]
-    L += ["", "## Questions for Kirstin", ""] + [f"- {q}" for q in C.OPEN_QUESTIONS]
+    L += ["", "## What changed in v0.3", "", "| v0.2 | v0.3 |", "|---|---|"] + [f"| {a} | {b} |" for a, b in C.REVISIONS]
+    L += ["", "## Questions for Kirstin", ""] + [f"- {strip(q)}" for q in C.OPEN_QUESTIONS]
     return "\n".join(L) + "\n"
 
 

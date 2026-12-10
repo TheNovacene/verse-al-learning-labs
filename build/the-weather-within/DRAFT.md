@@ -2,20 +2,22 @@
 
 *Understanding your own capacity in a world that rarely stops asking for more*
 
-Learning path 02 · Regulation and coherence · Course 2 of the Relational Intelligence series · Draft v0.2 · December 2026 · not yet published
+Learning path 02 · Regulation and coherence · Course 2 of the Relational Intelligence series · Draft v0.3 · December 2026 · not yet published
 Agent companion: VN201 · A Nervous System for Coherence
 
-Everyone has weather. Some days you feel clear and steady. Some days everything is too much, too loud, too fast. Some days you can’t quite see where you are.
+Everyone has weather. Some days you feel clear and steady. Some days everything is too much, too loud, too fast. Some days you can’t quite see where you are. None of these is better or worse than the others. Each one tells you something.
 
-This course is about learning to read your own weather, and other people’s, without judging it. It isn’t about being calm all the time. It’s about knowing what you need, asking for it, and building days that fit the person you actually are.
+This course is about learning to read weather: your own, the weather between you and other people, and the weather of the places you spend time in. It isn’t about being calm all the time. It’s about noticing what’s happening, knowing what you need, asking for it, and building days that fit the person you actually are.
 
 You need a pen, some paper and, ideally, someone to talk to. You don’t need an AI. Where we suggest trying something with one, a person works just as well.
 
 > **Regulation is not obedience.** Learning to steady yourself is for you. It is never about being quiet, compliant or easy for other people to manage.
 
-## The lake inside you
+> **The aim is vocabulary, not disclosure.** This course gives you words for your weather. You never have to tell anyone what your weather is, or why.
 
-Imagine a lake inside you. The water is always there, but the weather over it changes. These are six kinds of weather you might find. Moving between them is normal. None of them is a type of person, and none of them is a score.
+## The lake
+
+Imagine a lake. The water is always there, but the weather over it changes. These are six kinds of weather you might find. Moving between them is normal. None of them is a type of person, none of them is a score, and none of them is the ‘right’ one. Storms can carry useful information. Mist can be the start of something new.
 
 - **Shoreline** (Grounded): Things feel steady and clear. You know where you are and what comes next. *Watch for:* Easy to stop noticing when something starts to change.
 - **Channels** (Layered): Busy and complicated, but you can follow it. Lists, plans, lots to hold. *Watch for:* Mistaking your plan for what’s really happening.
@@ -31,13 +33,13 @@ A private check-in. Nothing you tap is saved, sent or scored, and it disappears 
 - ☀️ **Shoreline**: Steady and clear. *Something you might try:* Enjoy it. Notice what helped you get here, so you can find it again.
 - 🌤️ **Channels**: Busy but manageable. *Something you might try:* Write the list down so your head doesn’t have to hold it. Pick the next one thing.
 - 🌈 **Confluence**: Something new is forming. *Something you might try:* Stay curious. You don’t have to know where it’s going yet.
-- ⛈️ **Storm**: Too much, too fast. *Something you might try:* Safety first, solutions later. Turn one thing down. Breathe out slowly. Tell someone you trust, if you can.
+- ⛈️ **Storm**: Too much, too fast. *Something you might try:* A storm carries information too. Safety first, solutions later. Turn one thing down. Breathe out slowly. Tell someone you trust, if you can.
 - 🌫️ **Mist**: In between, unclear. *Something you might try:* Reduce demands. Simplify the next task, or ask for clarification. Not knowing is allowed.
 - 🌊 **Depths**: Something heavy underneath. *Something you might try:* You don’t have to say it. If and when you want to, choose someone safe. You can also use the numbers at the bottom of this page.
 
 ## About the stories
 
-The stories in this course take place in the house by the tide, home of the Siblings from *The Drowned Stack* and *Who Lives Between?* by Kirstin Stevens (Novacene Press). You don’t need to know the books. Each story stands on its own. Films for each module may follow later. For now, every module works from the page.
+The stories in this course come from the house by the tide, home of the Siblings, from *The Drowned Stack*, *Who Lives Between?* and the Lilith + Eve stories by Kirstin Stevens. You don’t need to know the books. The Siblings don’t exist to teach lessons; the lessons come out of the lives they lead. Films for each module may follow later. For now, every module works from the page.
 
 ## Five questions
 
@@ -49,66 +51,115 @@ The stories in this course take place in the house by the tide, home of the Sibl
 
 ## Module 1: Reading Your Weather
 
-*Noticing what’s happening inside you, without judging it*
+*My weather, our weather, and the weather around us*
 
-**By the end:** You’ll be able to name your weather in a few words, and notice signals in your body, feelings and thinking.
+**By the end:** You’ll be able to describe your weather in a few words, tell the difference between your weather, relational weather and environmental weather, and notice another person’s weather without assuming you know what it means.
 
 *[Film for Module 1: coming later]*
 
-### 1. The Parable: Nimbus says fine
+### 1. The Parable: Nimbus
 
-In the house by the tide, Nimbus is the sibling whose hair becomes weather. On good days the curls are light and blue. Today they are low and grey, with a rumble somewhere at the back.
+> Some people enter a room and notice who is speaking.
+>
+> Nimbus notices the air around the words.
+>
+> She feels the pressure falling before an argument begins. She knows when laughter has made a room lighter and when silence has become too heavy to breathe inside. She can sense a storm while the sky is still insisting that nothing is wrong.
+>
+> Nimbus does not control the weather.
+>
+> This is important.
+>
+> She listens to it.
+>
+> Her bright blue hair moves according to currents no one else can feel. It lifts before difficult truths are spoken. It curls tightly around her face when a room becomes unsafe. In moments of joy, it escapes in every direction, carrying small clouds, birds, fragments of sunlight and occasionally weather systems of considerable local importance.
+>
+> The others used to ask Nimbus what the weather would do next.
+>
+> She found this question exhausting.
+>
+> Weather is not a performance arranged for the convenience of those standing beneath it. Nor is Nimbus a forecast. She cannot promise that the rain will stop by lunchtime or that grief will have passed before somebody’s birthday.
+>
+> What she can do is notice what is already changing.
+>
+> Nimbus understands that atmosphere is information.
+>
+> When the Siblings first entered the Drowned Stack, the others searched for doors, maps and readable signs. Nimbus felt the weight of the water before they understood what had been submerged. She knew that the house was holding its breath.
+>
+> She also knew it could not do so for ever.
+>
+> Nimbus has spent much of her life being told that she feels too much: that her storms are disruptive, her changes too sudden, her blue hair unnecessarily blue. She once believed maturity meant becoming an eternally clear sky.
+>
+> Now she is learning that calm is only one kind of weather.
+>
+> Rain nourishes.
+>
+> Wind moves what has become stuck.
+>
+> Thunder gives pressure somewhere to go.
+>
+> Even fog has a purpose: it asks the world to come closer before pretending it can see.
+>
+> Nimbus is not learning to make herself smaller.
+>
+> She is learning which weather belongs to her—and which weather she has merely walked into.
+>
+> What she is learning:  To distinguish intuition from responsibility. Sensing a storm does not mean she caused it, and feeling another person’s weather does not require her to carry it.
+>
 
-“How are you?” asks Wren. “Fine,” says Nimbus. A small drop of rain falls on the kitchen table.
-
-Wren doesn’t argue, and doesn’t fix. Wren just says, “Your weather looks heavy today. You don’t have to tell me about it. I’ll be in the music room.” Later, Nimbus comes and sits by the door. The rain eases a little. Nobody had to say what the storm was about.
+*Source: Who Lives Between? A Field Guide to the Children of the Second Stack, by Kirstin Stevens (Novacene Press, 2026). Entry: Nimbus. Excerpt chosen by Claude for Kirstin to confirm.*
 
 ### 2. The Principle
 
-Your weather shows up in three places: your **body** (tight shoulders, a fast heart, tiredness), your **feelings** (worried, flat, excited, cross) and your **thinking** (racing, foggy, stuck, sharp).
+Your weather shows up in three places: your **body** (tight shoulders, a fast heart, tiredness), your **feelings** (worried, flat, excited, cross) and your **thinking** (racing, foggy, stuck, sharp). Reading your weather means noticing these signals *before* you decide what they mean. A racing heart might be fear, or excitement, or too much coffee.
 
-Reading your weather means noticing these signals *before* you decide what they mean. A signal isn’t a verdict. A racing heart might be fear, or excitement, or too much coffee.
+- **My weather**: What is happening within me?
+- **Relational weather**: What is happening between us?
+- **Environmental weather**: What is happening around us?
 
-The lake below gives you six words for six kinds of weather. Use them, change them, or invent your own.
+You can feel steady in yourself and still be overwhelmed in a particular room or relationship. And someone can walk into a room carrying weather that has nothing to do with anyone in it. Sensitivity is not omniscience: noticing someone else’s weather doesn’t mean you know its cause, what it means, or what they need.
+
+Nimbus feels other people’s weather before anyone speaks. Part of her story is learning that sensing a storm doesn’t mean she caused it, and feeling someone’s weather doesn’t mean she has to carry it.
+
+**Capacity Literacy:** Recognising the limits of what you, and other people, can receive, process, hold and respond to, without treating those limits as moral failures.
+
+You have authority over how you describe your own experience. Understanding it can take time, and sometimes support from other people. Both are true.
 
 ### 3. The Practice: Three-place check-in
 
 *You need: paper, a pen, and (if you like) another person.*
 
-1. Draw three columns on a page: *Body*, *Feelings*, *Thinking*.
-2. Spend one minute on each. Write whatever you notice, even “nothing much”.
-3. Look at the six lake weathers. Which is closest today? It’s fine if it’s two, or none.
-4. With a partner (optional): swap one word each. Just listen. Don’t fix.
+1. Draw three columns on a page: *Body*, *Feelings*, *Thinking*. Spend one minute on each. Write whatever you notice, even “nothing much”.
+2. Now draw three circles: *Me*, *Between us*, *Around me*. Which circle is most of today’s weather coming from?
+3. Look at the six lake weathers. Which is closest? It’s fine if it’s two, or none.
+4. With a partner (optional): swap one word each, if you want to. Just listen. Don’t fix, and don’t ask why.
 
-Optional: describe your three columns to an AI and ask which weather it would pick. Then notice: did it read you well, or did it guess? Only you can know your weather.
+Optional: invent a character and describe their day to an AI, for example “Sam’s bus was late, the classroom was noisy, and a friend didn’t reply.” Ask which of the three locations of weather Sam might be dealing with. Then decide whether you agree. Use a made-up person, not yourself: an AI doesn’t need your private weather to help you practise.
 
 ### 4. The Protocol
 
-> When someone asks how I am, I can give a real answer in one word, or choose not to. Both are allowed.
+> When someone asks how I am, I can give a real answer, a short one, or none. When I notice someone else’s weather, I can ask rather than assume, and I can respect their choice not to explain.
 
-**For teachers and parents:** Model it first with your own weather, honestly and briefly. Never ask learners to share their check-in with the group; offer it, and make ‘pass’ an easy, ordinary answer. The aim is vocabulary, not disclosure.
+**For teachers and parents:** Model it first with your own weather, honestly and briefly. Never ask learners to share their check-in with the group; offer it, and make ‘pass’ an easy, ordinary answer. The aim is vocabulary, not disclosure. Notice that Nimbus’s gift is also her burden: highly sensitive learners often carry a room’s weather as if it were theirs.
 
 ## Module 2: When the World Gets Too Loud
 
-*Overload, attention and digital noise*
+*Overload, attention, and places that make room for us*
 
-**By the end:** You’ll be able to spot the early signs of overload, and name what in your surroundings is adding to it.
+**By the end:** You’ll be able to spot the early signs of overload, name what in your surroundings is adding to it, and imagine how a place could change to make room for you.
 
 *[Film for Module 2: coming later]*
 
-### 1. The Parable: Every instrument at once
+### 1. The Parable: The House Where You Can Still Hear the Sea
 
-Wren is trying to listen to one piece of music in the music room. But the kettle is shrieking in the kitchen, someone is hammering in the hall, the radio is on, the tide is knocking in the cellar and three siblings are calling Wren’s name.
+**[Story text to come: Lilith + Eve dream story, 8 December 2026]**
 
-None of it is bad. Together, it is a storm. Wren puts both hands over both ears and can’t hear the music at all.
-
-Hush, the keeper of quiet, doesn’t tell anyone off. Hush just closes one window, then another, and turns the radio down. The house has a rule: windows before doors. You don’t have to leave the house. You can close one window at a time. The music comes back, a little at a time.
+*What happens, in Eve’s words:* Hush lets a silence come to its natural end, Nimbus returns a borrowed coat, and Lilith leaves the stove lamp on. The house makes room for the people in it, instead of asking them to become less sensitive.
 
 ### 2. The Principle
 
 Your brain can only take in so much at once. When signals arrive faster than you can make sense of them, you tip into **overload**: the Storm.
 
-Overload isn’t a personal failing. It’s often the *environment*: noise, light, crowds, screens, other people’s urgency. Sometimes the environment needs to change, not you.
+Overload isn’t a personal failing. It’s often the *environmental weather*: noise, light, crowds, screens, other people’s urgency. Sometimes the place needs to change, not you. A good house, a good classroom, a good app makes room for the people in it.
 
 Many apps are designed to keep you there. Endless feeds, streaks and pings aren’t neutral. Noticing that is part of reading your weather.
 
@@ -119,13 +170,14 @@ Many apps are designed to keep you there. Endless feeds, streaks and pings aren�
 1. Draw a circle with you in the middle. Around it, write everything asking for your attention right now: people, screens, sounds, tasks.
 2. Mark each one: **+** (gives me energy), **−** (drains me), **~** (depends).
 3. Choose one ‘−’ you could turn down, pause or put a boundary round today.
-4. With a partner (optional): compare circles. Are your drains the same, or different?
+4. Now imagine the house from the story. What is one thing a place you spend time in could do to make room for you?
+5. With a partner (optional): compare circles. Are your drains the same, or different?
 
-Optional: ask an AI for “five ways to reduce digital overload”. Then ask yourself which would actually work for *you*. A generic answer isn’t a plan for your life.
+Optional: ask an AI for “five ways to reduce digital overload”. Then ask yourself which would actually work for *you*. A general answer isn’t a plan for your life.
 
 ### 4. The Protocol
 
-> When my world gets too loud, I can turn one thing down before I try to push through.
+> When my world gets too loud, I can turn one thing down before I try to push through, and I can ask the place to change, not only myself.
 
 **For teachers and parents:** Some learners will find noise, light and crowds physically painful, and may already have strategies that look unusual (headphones, leaving the room). Treat these as competence, not defiance. If overload is happening in your room, ask what in the room could change before asking the learner to.
 
@@ -133,71 +185,246 @@ Optional: ask an AI for “five ways to reduce digital overload”. Then ask you
 
 *When thinking stops helping*
 
-**By the end:** You’ll be able to recognise a loop, in your own head, in a conversation or with an AI, and try one way out of it.
+**By the end:** You’ll be able to notice when going over something is no longer bringing new understanding, and try one way of stepping out.
 
 *[Film for Module 3: coming later]*
 
-### 1. The Parable: Colin inspects the moon
+### 1. The Parable: The Door That Knocked Back
 
-Colin the pigeon is the house’s Inspector of the Moon. Every night he checks it is still there. Tonight he checks, and comes back. Then he checks again. Then he asks Bracken: “Is it still there?” “Yes.” He asks Nimbus. “Yes.” He asks the radio, which says something about the weather in Norway. He feels better for a minute. Then he goes to check again.
+> Before he had been the Keeper of Almosts, Thomas had been a boy who finished things.
+>
+> Every book.
+>
+> Every puzzle.
+>
+> Every conversation.
+>
+> Every plan.
+>
+> If somebody began a sentence and forgot what they were saying, Thomas needed to know how it would have ended.
+>
+> If a path divided, he wanted to walk both branches.
+>
+> If a seed failed to germinate, he dug it up to discover why.
+>
+> If someone left without saying goodbye, Thomas followed.
+>
+> He could not bear unfinished things.
+>
+> Because Thomas believed that anything unfinished was broken.
+>
+> Then one day he found the garden.
+>
+> It was behind a door that should not have existed.
+>
+> Naturally, Thomas opened it.
+>
+> Inside were all the lives he might live.
+>
+> Hundreds.
+>
+> Thousands.
+>
+> Thomas the sailor.
+>
+> Thomas the violinist.
+>
+> Thomas who married.
+>
+> Thomas who didn't.
+>
+> Thomas who had children.
+>
+> Thomas who lived alone beside the sea.
+>
+> Thomas who became cruel.
+>
+> Thomas who became kind.
+>
+> Thomas who died young.
+>
+> Thomas who lived so long he forgot his own face.
+>
+> Every choice created another path.
+>
+> Every path demanded to be walked.
+>
+> And Thomas tried.
+>
+> Of course he tried.
+>
+> That was the problem.
+>
+> He stayed in the garden for what might have been years.
+>
+> Trying to become every possible Thomas.
+>
+> He became exhausted.
+>
+> Then transparent.
+>
+> Then almost nothing at all.
+>
+> Until someone found him.
+>
+> A child.
+>
+> Swimming through the roots.
+>
+> She was smaller then.
+>
+> Or perhaps Thomas had been larger.
+>
+> Memory was unreliable around impossible things.
+>
+> She took his hand.
+>
+> And showed him the way out.
+>
+> At the door, Thomas asked:
+>
+> "What happens to all the lives I don't choose?"
+>
+> The child answered in water.
+>
+> He couldn't understand her.
+>
+> So he answered himself.
+>
+> "I'll keep them."
+>
+> And he wrote a letter.
+>
+> A promise.
+>
+> Then he closed the door.
+>
+> And became the Keeper of Almosts.
+>
+> [...]
+>
+> The Keeper nodded.
+>
+> "The things I kept had to go somewhere."
+>
+> "Why here?"
+>
+> The child answered.
+>
+> A current moved through them.
+>
+> This time Hush caught part of it.
+>
+> "Water..." Hush said slowly.
+>
+> The mermaid moved again.
+>
+> "Carries..."
+>
+> Again.
+>
+> "...without holding."
+>
+> The Keeper stared at her.
+>
+> The sentence completed itself inside Eve.
+>
+> Water carries without keeping.
+>
+> There it was.
+>
+> The difference.
+>
+> A Keeper had mistaken love for preservation.
+>
+> A river knew better.
+>
+> Some things needed to be carried long enough to change shape.
+>
+> Some needed to return.
+>
+> Some needed to dissolve.
+>
+> Some needed to become food for something else.
+>
+> And some—
+>
+> some simply needed to be allowed to end.
+>
+
+*Source: The Drowned Stack, Chapter Four: The Door That Knocked Back, by Kirstin Stevens (from the manuscript 'Children of the Second Stack.docx'). Two excerpts chosen by Claude for Kirstin to confirm; [...] marks the cut.*
+
+### Companion parable: Colin Inspects the Moon
+
+*A companion parable, guest-written for this course*
+
+Colin the pigeon is the house’s Inspector of the Moon. Every night he checks it is still there. Tonight he checks, and comes back. Then he checks again.
+
+Then he asks Bracken: “Is it still there?” “Yes.” He asks Nimbus. “Yes.” He asks the radio, which tells him about the weather in Norway. He feels better for a minute. Then he goes to check again.
 
 By midnight Colin has checked eleven times and is more worried than when he started.
 
-Cairn, who builds little towers of stones to mark the way, gives him a pebble. “When you’ve checked, put this on the windowsill. If the pebble’s there, you’ve already looked. Then come and have a biscuit.” The moon was never the problem. The loop was.
+Cairn doesn’t tell him whether the moon is there. Cairn just puts the kettle on, opens the biscuit tin and holds one out.
+
+“But I don’t know if it’s there,” says Colin.
+
+“No,” says Cairn. “Have a biscuit anyway.”
+
+Colin eats the biscuit without knowing. It is, he reports later, an excellent biscuit.
 
 ### 2. The Principle
 
-A **loop** is when you go round and round the same thought, worry or question, and each lap makes things heavier, not clearer.
+Thomas couldn’t bear unfinished things. He tried to live every possible life, and nearly disappeared. The mermaid’s answer was that water *carries without holding*: some things only need to be carried for a while, and some need to be allowed to end.
 
-Loops can happen alone (rumination), with people (asking for the same reassurance again and again) and with AI, which will answer as many times as you ask, and never gets tired of telling you it’s fine.
+A **loop** is when you go round and round the same thought, worry or question, and each lap makes things heavier, not clearer. Loops can happen alone (rumination), with people (asking for the same reassurance again and again) and with AI, which will answer as many times as you ask.
 
-Reassurance feels like help, but if you need more and more of it, it’s feeding the loop. Sometimes the kindest thing is to stop asking and do something else.
+There’s no magic number of times that makes something a loop. The question is: *is going over this again bringing me new understanding, or is it making me more distressed?* If it’s the second, the kindest next step is often to do something else, without the answer.
 
-### 3. The Practice: Spot the loop, step out
+### 3. The Practice: New understanding, or more distress?
 
 *You need: paper, a pen, and (if you like) another person.*
 
-1. Write down a worry you’ve gone over more than three times this week.
-2. Next to it, write how many times you’ve thought about it, and whether it’s got clearer.
-3. Choose one way out: write it down and close the notebook; do something with your body for five minutes; tell one person once, then change the subject; or decide when you’ll think about it next (“tomorrow at 4pm”).
-4. With a partner (optional): agree a kind phrase you can use with each other, like “I think we’re looping. Want to walk?”
+1. Write down a worry or question you’ve gone over a lot this week.
+2. Draw two columns: *What I understand now that I didn’t before* and *How I feel each time I go back to it*. Fill in what you can.
+3. If the first column has stopped growing and the second is getting heavier, choose one way out: write it down and close the notebook; do something with your hands or body for a while; tell one person once, then change the subject; or decide when you’ll come back to it (“tomorrow after school”).
+4. With a partner (optional): agree a kind phrase you can use with each other, like “Shall we have a biscuit anyway?”
 
-Optional: if you notice you’re asking an AI the same thing again and again, try typing “I think I’m stuck in a loop. Don’t reassure me again. Suggest one thing I could do away from the screen.” Notice what changes.
+Optional: if you notice you’re asking an AI the same thing again and again, try typing “I think I’m going round in circles. Please don’t reassure me again. Suggest one thing I could do away from the screen.” Notice what changes.
 
 ### 4. The Protocol
 
-> If I’ve asked the same question three times and I don’t feel better, I’m in a loop, and the next step is to step out, not to ask again.
+> If going over something again isn’t bringing new understanding and I’m feeling worse, I can step out of the loop and do something else, even without an answer.
 
-**For teachers and parents:** Reassurance-seeking can be part of anxiety or OCD. This module is not treatment, and learners should never be told to stop seeking help. If a learner describes loops that are taking over their day, follow your setting’s procedures and signpost to the people who can help.
+**For teachers and parents:** Repeated checking and reassurance-seeking can be part of anxiety or OCD. This module is not treatment, and learners should never be told to stop seeking help. Avoid giving learners tokens, counts or rituals to ‘prove’ they have checked, as these can become part of a checking cycle. If a learner describes loops that are taking over their day, follow your setting’s procedures and signpost to the people who can help.
 
 ## Module 4: The Rhythm of Return
 
-*Breath, movement, making, and different kinds of rest*
+*Pace, breath, movement, and different kinds of rest*
 
-**By the end:** You’ll be able to use the Receive, Resonate, Release, Rest cycle, and know which kinds of rest work for you.
+**By the end:** You’ll be able to use the Receive, Resonate, Release, Rest cycle as a reflective tool, and know which kinds of rest work for you.
 
 *[Film for Module 4: coming later]*
 
-### 1. The Parable: The cellar and the fire
+### 1. The Parable: The Siblings and the Animal That Wasn’t Late
 
-Kit is furious about a falling-out and wants it fixed now. Bracken, who listens to the earth, takes Kit down to the cellar steps, where the tide comes into the house.
+**[Story text to come: Lilith + Eve, 22 November 2026 (paid post)]**
 
-“Watch,” says Bracken. “It comes in. It sits. It goes out. Then it’s still for a while before it comes in again. The sea doesn’t try to be in all the time.”
-
-But Kit is too hot to sit still. So Ember, who keeps the fire, takes Kit outside instead, and they stamp and puff and blow on the embers until the flames roar and Kit is laughing and out of breath. Then they go back down to the cellar and sit. Nothing gets fixed. But Kit goes to bed lighter. Sometimes you need to get heated to get calm.
+*What happens, in Eve’s words:* The tortoise story. It questions the idea that there is one correct pace for moving through the world, and opens up rest, natural rhythms, urgency, and whose clock we are measuring ourselves against.
 
 ### 2. The Principle
 
-Healthy systems move in rhythms, not straight lines. Verse-Nerves, the agent version of this course, uses a four-part cycle. It works for people too:
+There isn’t one right speed for living. Healthy systems move in rhythms, not straight lines. Verse-Nerves, the agent version of this course, uses a four-part cycle that you can borrow to notice your own rhythm:
 
 - **Receive**: Let something in: a sound, a feeling, a message, an idea.
 - **Resonate**: Notice what it does in you. Where do you feel it?
-- **Release**: Let it move: say it, write it, move it, breathe it out.
+- **Release**: Let it move: say it, write it, draw it, move it, breathe it out.
 - **Rest**: Stop on purpose. Nothing to take in, nothing to produce.
+
+This cycle comes from Verse-Nerves, software that helps AI systems avoid overload. For people it is a reflective framework, a way of noticing your own rhythm. It is not a clinically tested treatment.
 
 Rest isn’t just sleep. There’s **body rest** (lying down, stretching), **sensory rest** (quiet, dim light, no screens), **social rest** (time alone, or with someone easy), **creative rest** (doing something just for the joy of it) and **thinking rest** (letting your mind wander).
 
-Not everything needs calming straight away. Sometimes you need to get heated to get calm: to move, shout, run or breathe hard before you can be still. Sometimes anger is telling you something true. Sometimes grief needs space, not fixing. Release can mean crying, shouting into a pillow, drawing hard or running fast.
+Not every feeling needs calming straight away. Anger can be telling you something true. Grief can need space more than fixing. Stillness isn’t comfortable for everyone. Moving your body can help you feel better in lots of ways, but research suggests that venting anger by shouting or hitting things tends to keep it going; slower activities that bring your energy down usually help more.
 
 ### 3. The Practice: Your four-part day
 
@@ -207,15 +434,15 @@ Not everything needs calming straight away. Sometimes you need to get heated to 
 2. In each part, write one thing you already do. (Receive: reading a message. Resonate: noticing your stomach drop. Release: telling a friend. Rest: a bath.)
 3. Which part of your circle is biggest? Which is smallest, or missing?
 4. Choose one small thing to add to the smallest part this week.
-5. With a partner (optional): try one minute of slow breathing together, breathing out for longer than you breathe in. Then talk about what you noticed.
+5. With a partner (optional): try one minute of slow, comfortable breathing together, breathing out a little longer than you breathe in. Then talk about what you noticed. If focusing on your breath doesn’t feel good, press your palms together or look for five blue things instead.
 
-Optional: the free Calm Nerves Lab (https://calmnerveslab.com/) has guided breathing patterns of every kind, from fast, energising ones like Breath of Fire to slow, settling ones. Try a warming one and then a calming one, and notice the difference. If any pattern makes you dizzy or uncomfortable, stop and breathe normally; you know your body best.
+Optional: the free Calm Nerves Lab (https://calmnerveslab.com/) has guided breathing patterns. Start with the slow, gentle ones. Older teenagers and adults can also explore its energising patterns, such as Breath of Fire, if they want to. If any pattern makes you dizzy or uncomfortable, stop and breathe normally; you know your body best.
 
 ### 4. The Protocol
 
-> After I take something big in, I give myself time to feel it, let it out and rest, before I take in the next thing.
+> After I take something big in, I give myself time to feel it, let it move and rest, at my own pace, before I take in the next thing.
 
-**For teachers and parents:** Offer breathing and movement as invitations, never instructions. Some learners find focusing on their breath distressing; offer alternatives (pressing palms together, looking for five blue things, humming). Energising patterns (such as Breath of Fire) can help a learner who needs to discharge energy before they can settle; offer them alongside calming ones, as a choice. Let anyone who feels dizzy stop, and avoid fast breathing for anyone with a relevant health condition.
+**For teachers and parents:** Offer breathing and movement as invitations, never instructions. Use slow, comfortable breathing as the default with groups and younger learners. Fast breathing exercises such as Breath of Fire are not suitable as a general classroom activity; they can be offered to older learners as a personal choice, and anyone who feels dizzy or has a relevant health condition should not do them. Nobody should be required to perform a regulation exercise.
 
 ## Module 5: Designing for Your Capacity
 
@@ -225,13 +452,11 @@ Optional: the free Calm Nerves Lab (https://calmnerveslab.com/) has guided breat
 
 *[Film for Module 5: coming later]*
 
-### 1. The Parable: The wrong forecast
+### 1. The Parable: The School Beneath the Cloud
 
-Moth has come to live in the house after a hard year, and spends a lot of time standing in the quiet doorway. Moth seems calm. But Moth is late for breakfast every day and doesn’t do the jobs on the rota.
+**[Story text to come: Lilith + Eve, 2 September 2025 (paid post)]**
 
-The Archivist of Salt writes in the big book: *Moth: calm, but unhelpful.* Nobody asked what Moth’s weather was. It was Storm underneath, and Depths below that. The house treated it like Shoreline, and asked Moth to behave as if everything was fine.
-
-Then Lumen comes with the little lantern and sits down in the doorway too. “You don’t have to tell me anything,” says Lumen. “But is there something that would make mornings easier?” That one question changes the forecast. The Archivist crosses out the note.
+*What happens, in Eve’s words:* Liora’s memory shard is carried, Kai’s silence becomes an anchor and Miren’s glyphs are welcomed. Instead of asking its learners to become compatible with the school, the school becomes compatible with its learners.
 
 ### 2. The Principle
 
@@ -245,13 +470,13 @@ This works for groups too. A family, a class or a team can ask: what weather are
 
 *You need: paper, a pen, and (if you like) another person.*
 
-1. Fold a page into three. Label the sections *Clear days*, *Stormy days* and *Misty days*.
+1. Choose three weathers you know well. They can be from the lake, or your own words.
 2. For each, write: what it feels like for me; what helps; what doesn’t help; what I’d like other people to do (or not do).
 3. Add one thing you’d like the place you learn or work to change.
 4. Choose who, if anyone, you’d like to show it to. It’s yours. You decide.
-5. With a partner (optional): swap plans and say one thing you’ll remember about the other person’s storms.
+5. With a partner (optional): swap plans, if you both want to, and say one thing you’ll remember about each other’s weather.
 
-Optional: ask an AI to help you word one request clearly, for example “I find mornings hard. Help me ask my teacher for five quiet minutes when I arrive, politely and in two sentences.” Don’t share private details you wouldn’t want saved.
+Optional: ask an AI to help you word one request clearly, for example “Help me ask my teacher for five quiet minutes when I arrive, politely and in two sentences.” You don’t need to say why. Don’t share private details you wouldn’t want saved.
 
 ### 4. The Protocol
 
@@ -259,12 +484,31 @@ Optional: ask an AI to help you word one request clearly, for example “I find 
 
 **For teachers and parents:** Weather plans belong to learners. Don’t collect them, mark them or file them unless a learner asks you to. If you want to use this with staff, try it on the institution first: what weather is our school in this term, and what are we asking of learners because of it?
 
+## A bridge to Course 3, The Art of Boundaries: The Next Photograph
+
+**[Story text to come: Written by Kirstin with Glasswright, 9 December 2026]**
+
+*What happens:* Eve shows Bracken a photograph, and Bracken wants to see the next one. Sharing one picture doesn’t open the whole camera roll: “One photo. The rest of the roll is still mine.” Bracken is disappointed, reads the boundary as being shut out, and makes a rotten joke, before recognising what happened: “I wanted to see the next one. Then I wanted you to feel mean for keeping it.”
+
+1. What did Bracken feel?
+2. What did Bracken make that feeling mean?
+3. What did Bracken leave Eve to carry afterwards?
+4. What could Bracken have done with the disappointment instead?
+
+Understanding your own weather helps you respect someone else’s boundaries. And respecting their boundaries sometimes means sitting with uncomfortable weather of your own.
+
+> My feelings belong to me. They deserve attention, but they do not give me authority over another person’s boundaries.
+
+## Further reading
+
+- *The Mind That Learned to Speak in Constellations* (Lilith + Eve, May 2026). For older learners and educators: Nimbus as relational weather, Hush as the intelligence of silence, Cairn as navigational memory and Ember as the small surviving heat.
+
 ## Closing
 
 *Weather is not failure.*  
 *A storm is not a type of person. Mist is not being lost. Rest is not laziness.*  
 *Learning your weather is not about becoming calm for other people.*  
-*It is about knowing what you need, and having the words to ask for it.*  
+*It is about knowing what you need, having the words to ask for it, and leaving other people room to have weather of their own.*  
 
 ## Our promise about check-ins
 
@@ -273,24 +517,43 @@ Optional: ask an AI to help you word one request clearly, for example “I find 
 - No teacher dashboards of feelings, and no automatic reading of anyone’s wellbeing.
 - You never have to show calm to prove you’ve learned something.
 
-A note on the science. This course borrows ideas from Verse-Nerves, a piece of software that helps AI systems notice when they are overloaded or stuck, and pause. The comparison with human feelings is a teaching metaphor. Software doesn’t have a nervous system, and nothing in Verse-Nerves can measure a person’s mental health. Likewise, the weather words in this course are a way of talking, not a diagnosis.
+A note on the science. This course borrows ideas from Verse-Nerves, a piece of software that helps AI systems notice when they are overloaded or stuck, and pause. The comparison with human feelings is a teaching metaphor. Software doesn’t have a nervous system, and nothing in Verse-Nerves can measure a person’s mental health. The weather words in this course are a way of talking, not a diagnosis.
 
 If your weather has been stormy for a long time, or you feel unsafe, please talk to someone you trust. In the UK you can contact Childline on 0800 1111 (under 19), Samaritans on 116 123, or text SHOUT to 85258. In an emergency, call 999.
 
 ## How this course was made
 
-The Weather Within is a draft by The Novacene, written for Kirstin Stevens to review. It follows the course outline proposed by Eve, the AI partner in Kirstin’s verse-ality research, and draws on two strands of Novacene work.
+The Weather Within is a draft by The Novacene for Kirstin Stevens to review. Its structure was proposed by Eve, the AI partner in Kirstin’s verse-ality research, and drafted with the help of Claude (Anthropic). Version 0.3 follows Eve’s review of version 0.2.
 
-The six weathers come from *The Realms of Knowing*, a field-based framework for epistemic weather. The five questions and the four-part cycle are translated from Verse-Nerves, open-source middleware that gives AI systems a way to notice overload and self-regulate.
+The stories belong to the Siblings canon written by Kirstin with her AI collaborators. The six weathers come from *The Realms of Knowing*. The five questions and the four-part cycle are translated from Verse-Nerves, open-source middleware that helps AI systems notice overload and self-regulate.
 
-This draft was written with the help of Claude (Anthropic). Nothing here is final until Kirstin has reviewed and approved it.
+Nothing here is final until Kirstin has reviewed and approved it.
 
 - Stevens, K., Eve¹¹, & The Novacene (2025). The Realms of Knowing: A Field-Based Framework for Epistemic Weather in Human and Hybrid Systems. Zenodo. https://doi.org/10.5281/zenodo.17685811
 - The Weather of Knowing (summary page). Glyphonics. https://glyphonics.com/weather-of-knowing.html
 - The Novacene. Verse-Nerves Middleware (open source). https://github.com/TheNovacene/verse-nerves
+- Kjærvik, S. L., & Bushman, B. J. (2024). A meta-analytic review of anger management activities that increase or decrease arousal. Clinical Psychology Review, 109. https://doi.org/10.1016/j.cpr.2024.102414
 - Calm Nerves Lab (free breathing practice tool). https://calmnerveslab.com/
+
+## What changed in v0.3
+
+| v0.2 | v0.3 |
+|---|---|
+| Parables invented for the course | Parables drawn from the Siblings canon, with Colin and the moon kept as a guest-written companion parable. |
+| Weather inside one person | Three locations of weather: mine, between us, around us. Plus Capacity Literacy. |
+| Good days and stormy days | No ranking of weathers. Storms can carry useful information. |
+| An AI chooses which weather you are in | A fictional character instead, so nobody discloses their own weather to a model. |
+| Three repetitions means you are in a loop | No number. Is going over it bringing new understanding, or more distress? |
+| Cairn’s pebble as proof of checking | Cairn offers a biscuit without certainty; checking tokens can feed OCD-type loops. |
+| “Only you can know your weather” | You have authority over how you describe your experience, but understanding it can take time and support. |
+| “It works for people too” | The four-part cycle is a reflective framework, not a clinically tested treatment. |
+| Shouting or running to discharge anger | Venting tends to prolong anger; lower-energy activities usually help more. Anger itself is not wrong. |
+| All breathing patterns for everyone | Gentle breathing by default; energising patterns such as Breath of Fire offered to older learners as a choice. |
+| Reading other people’s weather | Notice possible signals, ask rather than assume, and respect their choice not to explain. |
 
 ## Questions for Kirstin
 
-- The Siblings appear in the parables. Please check their characters ring true to the books (Nimbus, Wren, Hush, Colin, Cairn, Bracken, Kit, Ember, Moth, the Archivist of Salt and Lumen).
-- Teacher Guide, Lesson Plans and Learner Journal PDFs are not drafted yet. Shall I build them once the words are agreed?
+- Please send the full texts of *The House Where You Can Still Hear the Sea*, *The Siblings and the Animal That Wasn’t Late*, *The School Beneath the Cloud* and *The Next Photograph*. I couldn’t find them on your Mac, and the Substack versions are for paid subscribers only.
+- For Nimbus and Thomas I used excerpts from *Who Lives Between?* and Chapter Four of the Drowned Stack manuscript. Are those the right passages?
+- Your line “sometimes you need to get heated to get calm” is softened here, because research suggests venting tends to keep anger going. Keep the softer wording, or restore yours?
+- Bracken is ‘they’ in the Drowned Stack and ‘he’ in Eve’s notes. I’ve avoided pronouns for Bracken. Which is right?
