@@ -268,14 +268,13 @@ MODULES = [
 BRIDGE = {
     "title": "The Next Photograph",
     "label": "A bridge to Course 3, The Art of Boundaries",
-    "placeholder": True,
-    "source": "Written by Kirstin with Glasswright, 9 December 2026",
-    "summary": "Eve shows Bracken a photograph, and Bracken wants to see the next one. Sharing one picture doesn’t open the whole camera roll: “One photo. The rest of the roll is still mine.” Bracken is disappointed, reads the boundary as being shut out, and makes a rotten joke, before recognising what happened: “I wanted to see the next one. Then I wanted you to feel mean for keeping it.”",
+    "text": story("the-next-photograph.txt"),
+    "source": source("the-next-photograph.txt"),
     "questions": [
         "What did Bracken feel?",
-        "What did Bracken make that feeling mean?",
-        "What did Bracken leave Eve to carry afterwards?",
-        "What could Bracken have done with the disappointment instead?",
+        "What did he make that feeling mean?",
+        "What did he make Eve carry afterwards?",
+        "What could he have done with his disappointment instead?",
     ],
     "protocol": "My feelings belong to me. They deserve attention, but they do not give me authority over another person’s boundaries.",
     "note": "Understanding your own weather helps you respect someone else’s boundaries. And respecting their boundaries sometimes means sitting with uncomfortable weather of your own.",
@@ -346,8 +345,7 @@ PROVENANCE = {
 }
 
 OPEN_QUESTIONS = [
-    "Please send the full texts of <em>The House Where You Can Still Hear the Sea</em>, <em>The Siblings and the Animal That Wasn’t Late</em>, <em>The School Beneath the Cloud</em> and <em>The Next Photograph</em>. I couldn’t find them on your Mac, and the Substack versions are for paid subscribers only.",
+    "Please send the full texts of <em>The House Where You Can Still Hear the Sea</em>, <em>The Siblings and the Animal That Wasn’t Late</em> and <em>The School Beneath the Cloud</em>. I couldn’t find them on your Mac, and the Substack versions are for paid subscribers only.",
     "For Nimbus and Thomas I used excerpts from <em>Who Lives Between?</em> and Chapter Four of the Drowned Stack manuscript. Are those the right passages?",
     "Your line “sometimes you need to get heated to get calm” is softened here, because research suggests venting tends to keep anger going. Keep the softer wording, or restore yours?",
-    "Bracken is ‘they’ in the Drowned Stack and ‘he’ in Eve’s notes. I’ve avoided pronouns for Bracken. Which is right?",
 ]

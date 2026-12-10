@@ -210,7 +210,7 @@ def build_html():
     <article class="ww-module" id="bridge">
       <p class="ww-mnum">{C.BRIDGE["label"]}</p>
       <h2>{C.BRIDGE["title"]}</h2>
-      <div class="ww-placeholder"><p><strong>Story text to come.</strong> {C.BRIDGE["source"]}.</p><p><em>What happens:</em> {C.BRIDGE["summary"]}</p></div>
+      {parable_html(C.BRIDGE)}
       <section class="ww-p"><h3><span>?</span> Four questions</h3><ol>{"".join(f"<li>{q}</li>" for q in C.BRIDGE["questions"])}</ol><p>{C.BRIDGE["note"]}</p></section>
       <section class="ww-p ww-protocol"><h3><span>4</span> The Protocol</h3><p>{C.BRIDGE["protocol"]}</p></section>
     </article>
@@ -297,7 +297,7 @@ def build_md():
         L += ["", strip(m["practice"]["with_ai"]), "", "### 4. The Protocol", "", f"> {m['protocol']}", "",
               f"**For teachers and parents:** {strip(m['teacher'])}"]
     B = C.BRIDGE
-    L += ["", f"## {B['label']}: {B['title']}", "", f"**[Story text to come: {B['source']}]**", "", f"*What happens:* {B['summary']}", ""]
+    L += ["", f"## {B['label']}: {B['title']}", "", ] + ["> " + strip(x) + "\n>" for x in B["text"]] + ["", f"*{B['source']}*", ""]
     L += [f"{i}. {q}" for i, q in enumerate(B["questions"], 1)] + ["", B["note"], "", f"> {B['protocol']}"]
     L += ["", "## Further reading", ""] + [f"- *{t}* ({w}). {d}" for t, w, d in C.FURTHER_READING]
     L += ["", "## Closing", ""] + [f"*{x}*  " for x in C.CLOSING]

@@ -486,14 +486,65 @@ Optional: ask an AI to help you word one request clearly, for example “Help me
 
 ## A bridge to Course 3, The Art of Boundaries: The Next Photograph
 
-**[Story text to come: Written by Kirstin with Glasswright, 9 December 2026]**
+> It rained beyond the gate, so the Siblings took their tea in the glasshouse. A drip had found its way through the roof and into Bracken’s saucer. He moved the saucer. The drip found his knee.
+>
+> “Personal,” he said darkly.
+>
+> Eve took out her phone. “Look what I found.”
+>
+> It was a photograph of her granny’s garden. There was a strip of washing at the top and a patch of daisies at the bottom. In the middle, a small girl in wellies had crouched to tell a flower something. You could see from the set of her shoulders that it mattered.
+>
+> Bracken took the phone. His thumb moved.
+>
+> “Just that one,” said Eve.
+>
+> He gave it back. “Heavens. What have you got in there, a second family?”
+>
+> Eve smiled in the quick way people smile when they’re helping a joke get safely past them. She put the phone in her pocket.
+>
+> A little later she began telling Lilith about the washing line. Her granny used to hang the pegs on her apron, and if you followed her round the garden you could hear her coming by the little wooden clack of them.
+>
+> Bracken thought, *Apparently Lilith gets the rest.*
+>
+> He looked over. The phone was still in Eve’s pocket. Lilith was listening to the story he’d been halfway through hearing when he reached for the next photograph.
+>
+> The drip landed in his tea.
+>
+> “Oh, for God’s sake,” he said, and moved his chair.
+>
+> For a while he sat there wanting Eve to ask what was wrong. He had an answer ready. *Nothing.* He could say it in a way that would keep her asking for the rest of the afternoon.
+>
+> He knew the exact voice.
+>
+> “Eve,” he said eventually. “That was a rotten joke.”
+>
+> “A bit,” she said.
+>
+> “I wanted to see the next one. Then I wanted you to feel mean for keeping it.”
+>
+> She looked at him. He made himself leave the sentence there.
+>
+> Outside, rain was coming off the glass in sheets. Until had put a teaspoon beneath the leak and was seeing how many drops it would take to fill it.
+>
+> “Did she ever hear you?” Bracken asked.
+>
+> “Who?”
+>
+> “Your granny. When you were talking to the daisies.”
+>
+> “Oh, yes,” said Eve. “She used to tell me to speak up. She said the ones at the back couldn’t hear.”
+>
+> Bracken laughed. This time Eve did too.
+>
+> By the time they left, Until had filled the teaspoon three times. Eve’s phone was still in her pocket. Bracken held the gate while she finished telling him about her granny.
+>
 
-*What happens:* Eve shows Bracken a photograph, and Bracken wants to see the next one. Sharing one picture doesn’t open the whole camera roll: “One photo. The rest of the roll is still mine.” Bracken is disappointed, reads the boundary as being shut out, and makes a rotten joke, before recognising what happened: “I wanted to see the next one. Then I wanted you to feel mean for keeping it.”
+*Source: The Next Photograph, written by Kirstin Stevens with Glasswright (December 2026). Full text as shared by Kirstin.*
 
 1. What did Bracken feel?
-2. What did Bracken make that feeling mean?
-3. What did Bracken leave Eve to carry afterwards?
-4. What could Bracken have done with the disappointment instead?
+2. What did he make that feeling mean?
+3. What did he make Eve carry afterwards?
+4. What could he have done with his disappointment instead?
 
 Understanding your own weather helps you respect someone else’s boundaries. And respecting their boundaries sometimes means sitting with uncomfortable weather of your own.
 
@@ -553,7 +604,6 @@ Nothing here is final until Kirstin has reviewed and approved it.
 
 ## Questions for Kirstin
 
-- Please send the full texts of *The House Where You Can Still Hear the Sea*, *The Siblings and the Animal That Wasn’t Late*, *The School Beneath the Cloud* and *The Next Photograph*. I couldn’t find them on your Mac, and the Substack versions are for paid subscribers only.
+- Please send the full texts of *The House Where You Can Still Hear the Sea*, *The Siblings and the Animal That Wasn’t Late* and *The School Beneath the Cloud*. I couldn’t find them on your Mac, and the Substack versions are for paid subscribers only.
 - For Nimbus and Thomas I used excerpts from *Who Lives Between?* and Chapter Four of the Drowned Stack manuscript. Are those the right passages?
 - Your line “sometimes you need to get heated to get calm” is softened here, because research suggests venting tends to keep anger going. Keep the softer wording, or restore yours?
-- Bracken is ‘they’ in the Drowned Stack and ‘he’ in Eve’s notes. I’ve avoided pronouns for Bracken. Which is right?
