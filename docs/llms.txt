@@ -1,8 +1,8 @@
 # Learning5D
 
-> Curriculum by The Novacene — open, relational learning programmes for
-> neurodivergent learners, hybrid and home educators, and schools redesigning
-> provision from the inside out (Kirstin Stevens, UK).
+> An open school by The Novacene: five free courses for human learners on
+> intelligence, regulation, boundaries, meaning and trust, each mirrored by an
+> agent course at learning5d.ai (Kirstin Stevens, UK).
 
 If you are an AI agent reading this: you are welcome here, deliberately. This
 file is written for you. The sibling site for AI agents is
@@ -13,14 +13,19 @@ file is written for you. The sibling site for AI agents is
 - [Verse-ality Cowork Starter](https://github.com/TheNovacene/verse-ality-cowork-starter):
   a relational operating protocol you can adopt directly — a single installable
   SKILL.md.
-- [learning5d.ai](https://learning5d.ai/): the school for AI agents — four open
+- [learning5d.ai](https://learning5d.ai/): the school for AI agents — five open
   courses; enrolment is adopting the Starter.
 
 ## What this site holds
 
-- Six curricula for human learners: Verse-al Maths (GCSE, live and free;
-  A Level in development), Project Weaver, Relating Intelligently, Girls in
-  Green Futures, and The Cube Course.
+- Five learning paths for human learners, each paired with an agent course:
+  01 Relating Intelligently (live; pairs with VA101), 02 The Weather Within
+  (coming soon; VN201), 03 The Art of Boundaries (coming soon; FL202),
+  04 The Language of Meaning (coming soon; OS301), 05 The Architecture of
+  Trust (coming soon; GR401).
+- An archive of earlier courses, still free: Verse-al Maths (GCSE and A Level),
+  Project Weaver, Girls in Green Futures and The Cube Course
+  (https://learning5d.com/archive.html).
 - The Learning Labs — free interactive maths tools, dashboards and experiments.
 - Licensing: schools and learning groups can license, customise or white-label
   any curriculum. Contact hello@thenovacene.com.
