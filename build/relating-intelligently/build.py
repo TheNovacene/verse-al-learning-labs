@@ -349,6 +349,7 @@ def web_page():
         </div>
         <aside class="bio" aria-labelledby="bio-h">
           <p class="panel-k">About the author</p>
+          <figure class="bio-fig"><img class="bio-photo" src="{BIO['photo']}" alt="Kirstin Stevens, smiling, with short grey-brown wavy hair" width="240" height="240"><figcaption>{BIO['photo_note']}</figcaption></figure>
           <h3 id="bio-h">{BIO['name']}</h3>
           <p class="bio-role">{BIO['role']}</p>
           {bio_paras}

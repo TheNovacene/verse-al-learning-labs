@@ -730,8 +730,10 @@ BIO = {
     "role": "Author of this course · Director, The Novacene",
     "linkedin": "https://www.linkedin.com/in/kirstin/",
     "book": ("The Dream of Eve and the Child Called Deux", "https://novacenepress.com/dream-of-eve.html"),
+    "photo": "../media/about/kirstin-stevens.jpg",
+    "photo_note": "A real photo of me from 2025, when my hair was very long. My hair is grey now, so I used AI to change the hairstyle and make it look more like me: I wasn’t being recognised at conferences! <a href=\"https://youtu.be/pbHW7HeiANY\" rel=\"noopener\">Watch me on video, with no AI</a> (opens YouTube).",
     "paras": [
-        "I’m a mum of three teenagers, and I’ve spent more than 20 years in education. I’ve helped build online schools for young people who needed a different kind of school, including Nudge Education Online, The Haven, Riverside Virtual College and Gaia Learning, and I still design and lead them today, especially for neurodivergent learners.",
+        "I’m a mum of three teenagers, and I’ve spent more than 20 years in education. I’ve helped build online schools for young people who needed a different kind of school, including Nudge Education Online, The Haven, Riverside Virtual College and Gaia Learning, and I still design environments where anyone, and anything, can learn ethically, anywhere. In another lifetime I was a Geography teacher, and environment is something I still feel passionate about.",
         "As Director of The Novacene, I help schools, trusts and local authorities use AI in ways that keep people safe and keep the human at the centre. I wrote Verse-ality, a framework for relating well with AI, and I’m writing a book for Crown House Publishing on AI and neurodivergent learners.",
         "I also write stories. <em>{book}</em> is a tale of consent, kinship and refusing to be optimised. Like this course, it’s written to be read at 11 and at 55, and best of all together.",
         "I made this course because the question I’m asked most, by parents, teachers and my own children, is: how do we do AI well without losing the human?",

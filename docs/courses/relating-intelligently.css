@@ -299,6 +299,9 @@ body.ri {
 .who-points li { margin-bottom: 6px; }
 .bio { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 26px 28px 18px; box-shadow: var(--shadow); }
 .bio h3 { font-size: 1.5rem; }
+.bio-fig { display: flex; gap: 14px; align-items: flex-start; margin: 10px 0 16px; }
+.bio-photo { width: 104px; height: 104px; border-radius: 50%; object-fit: cover; flex: none; }
+.bio-fig figcaption { font-size: .8rem; line-height: 1.45; color: var(--ink-soft); }
 .bio-role { font-size: .86rem; font-weight: 600; color: var(--teal); margin: 2px 0 14px; }
 .bio p { margin-bottom: 12px; }
 .bio-links { padding-top: 12px; border-top: 1px solid var(--line); font-weight: 600; font-size: .95rem; }
