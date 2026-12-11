@@ -294,7 +294,7 @@ body.ri {
 .who h2 { font-size: clamp(1.8rem, 3.4vw, 2.4rem); }
 .who-grid { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 36px; margin-top: 20px; align-items: start; }
 .who-lead { font-size: 1.08rem; margin-bottom: 18px; max-width: 60ch; }
-.who .film video { aspect-ratio: 16 / 9; }
+.who .film video { aspect-ratio: 9 / 16; max-width: 340px; margin: 0 auto; background: #1d1a2e; }
 .who-points { margin: 18px 0 0 20px; color: var(--ink-soft); }
 .who-points li { margin-bottom: 6px; }
 .bio { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 26px 28px 18px; box-shadow: var(--shadow); }

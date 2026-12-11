@@ -272,7 +272,7 @@ def web_page():
   <meta property="og:description" content="How to think, feel and stay human, with people and with AI. Five short films, free guides, ages 11 to adult.">
   <meta property="og:image" content="https://learning5d.com/media/relating-intelligently/module-1-poster.jpg">
   <link rel="stylesheet" href="../styles.css">
-  <link rel="stylesheet" href="relating-intelligently.css?v={COURSE['version']}">
+  <link rel="stylesheet" href="relating-intelligently.css?v={COURSE['version']}.1">
   <link rel="icon" type="image/svg+xml" href="../assets/novacene-logo.svg">
 </head>
 <body class="ri">

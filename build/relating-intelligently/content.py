@@ -716,11 +716,11 @@ _m5["lesson"]["steps"][-1] = ("Closing anchor: leave no harm, and leave freely",
 AVATAR = {
     "video": "../media/about/ai-avatar-and-consent",
     "page": "../ai-and-synthetic-media.html",
-    "duration": "2:18",
+    "duration": "2:42",
     "lead": "The person presenting the films looks and sounds like me, Kirstin. It isn’t a recording of me. It’s an AI-generated avatar made from my likeness and voice. I wrote and approved every word, and this short film explains why I use it and how.",
     "points": [
         "It doesn’t know you’re watching, and it can’t make you promises.",
-        "Realistic is no longer the same as real. Spotting synthetic media is part of staying safe.",
+        "Familiarity is not authentication, and realistic is not necessarily real. Spotting synthetic media is part of staying safe.",
         "AI can make us faster. It can’t make us less accountable.",
     ],
 }
