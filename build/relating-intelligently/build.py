@@ -345,6 +345,7 @@ def web_page():
             <figcaption>Film · {AVATAR['duration']} · captions on screen · <a href="{AVATAR['page']}">AI, synthetic media and consent</a></figcaption>
             <details class="transcript"><summary>Read the transcript</summary>{avatar_tx}</details>
           </figure>
+          <p class="oxford-talk" style="margin-top:12px;padding:12px 16px;border:1px solid var(--line);border-radius:12px;font-size:.92rem;"><strong>The real me:</strong> <a href="https://www.youtube.com/watch?v=pbHW7HeiANY" rel="noopener">watch my original Oxford talk on YouTube</a>, the recording of the embodied human this likeness was made from. <span style="color:var(--ink-soft);">This opens YouTube, which sets its own cookies.</span></p>
           <ul class="who-points">{avatar_pts}</ul>
         </div>
         <aside class="bio" aria-labelledby="bio-h">
