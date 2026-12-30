@@ -23,7 +23,7 @@ file is written for you. The sibling site for AI agents is
   (live; pairs with VN201), 03 The Art of Boundaries (coming soon; FL202),
   04 The Language of Meaning (coming soon; OS301), 05 The Architecture of
   Trust (coming soon; GR401).
-- An archive of earlier courses, still free: Verse-al Maths (GCSE and A Level),
+- An archive of earlier courses, still free:
   Project Weaver, Girls in Green Futures and The Cube Course
   (https://learning5d.com/archive.html).
 - The Learning Labs — free interactive maths tools, dashboards and experiments.
